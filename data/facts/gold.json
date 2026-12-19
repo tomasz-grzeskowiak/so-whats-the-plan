@@ -1,0 +1,1693 @@
+{
+ "sample": [
+  {
+   "id": "wikivoyage/Løve's",
+   "name": "Løve's",
+   "seats": [
+    "yes"
+   ],
+   "activity": [
+    "none"
+   ],
+   "food": [
+    "drinks"
+   ],
+   "date": [
+    "good"
+   ],
+   "children": [
+    "bad",
+    "ok"
+   ]
+  },
+  {
+   "id": "wikivoyage/Aarhus Theater",
+   "name": "Aarhus Theater",
+   "seats": [
+    "not_food"
+   ],
+   "activity": [
+    "see"
+   ],
+   "food": [
+    "none"
+   ],
+   "date": [
+    "ok",
+    "good"
+   ],
+   "children": [
+    "ok"
+   ]
+  },
+  {
+   "id": "wikivoyage/RaceHall",
+   "name": "RaceHall",
+   "seats": [
+    "not_food"
+   ],
+   "activity": [
+    "play"
+   ],
+   "food": [
+    "none"
+   ],
+   "date": [
+    "ok"
+   ],
+   "children": [
+    "good"
+   ]
+  },
+  {
+   "id": "node/12913506592",
+   "name": "Møf",
+   "seats": [
+    "yes"
+   ],
+   "activity": [
+    "none"
+   ],
+   "food": [
+    "nordic"
+   ],
+   "date": [
+    "good"
+   ],
+   "children": [
+    "bad"
+   ]
+  },
+  {
+   "id": "wikivoyage/Ceres Park & Arena",
+   "name": "Ceres Park & Arena",
+   "seats": [
+    "not_food"
+   ],
+   "activity": [
+    "show"
+   ],
+   "food": [
+    "none"
+   ],
+   "date": [
+    "ok"
+   ],
+   "children": [
+    "ok",
+    "good"
+   ]
+  },
+  {
+   "id": "wikivoyage/Moesgaard landscape",
+   "name": "Moesgaard landscape",
+   "seats": [
+    "not_food"
+   ],
+   "activity": [
+    "outside"
+   ],
+   "food": [
+    "none"
+   ],
+   "date": [
+    "good",
+    "ok"
+   ],
+   "children": [
+    "good",
+    "ok"
+   ]
+  },
+  {
+   "id": "relation/12695640",
+   "name": "Moesgaard",
+   "seats": [
+    "not_food"
+   ],
+   "activity": [
+    "see"
+   ],
+   "food": [
+    "none"
+   ],
+   "date": [
+    "good"
+   ],
+   "children": [
+    "good",
+    "ok"
+   ]
+  },
+  {
+   "id": "node/12815652534",
+   "name": "Green Neighbour Banken",
+   "seats": [
+    "yes"
+   ],
+   "activity": [
+    "none"
+   ],
+   "food": [
+    "vegetarian",
+    "mixed"
+   ],
+   "date": [
+    "ok",
+    "bad"
+   ],
+   "children": [
+    "ok"
+   ]
+  },
+  {
+   "id": "node/2733230775",
+   "name": "MASH Århus",
+   "seats": [
+    "yes"
+   ],
+   "activity": [
+    "none"
+   ],
+   "food": [
+    "steak"
+   ],
+   "date": [
+    "good"
+   ],
+   "children": [
+    "ok",
+    "bad"
+   ]
+  },
+  {
+   "id": "wikivoyage/Lyngbygaard Golf",
+   "name": "Lyngbygaard Golf",
+   "seats": [
+    "not_food"
+   ],
+   "activity": [
+    "play"
+   ],
+   "food": [
+    "none"
+   ],
+   "date": [
+    "ok"
+   ],
+   "children": [
+    "ok"
+   ]
+  },
+  {
+   "id": "node/13083770278",
+   "name": "Salling ROOFTOP",
+   "seats": [
+    "not_food",
+    "yes"
+   ],
+   "activity": [
+    "see"
+   ],
+   "food": [
+    "none",
+    "mixed"
+   ],
+   "date": [
+    "good"
+   ],
+   "children": [
+    "ok",
+    "good"
+   ]
+  },
+  {
+   "id": "node/654137662",
+   "name": "L'estragon",
+   "seats": [
+    "yes"
+   ],
+   "activity": [
+    "none"
+   ],
+   "food": [
+    "french"
+   ],
+   "date": [
+    "good"
+   ],
+   "children": [
+    "bad"
+   ]
+  },
+  {
+   "id": "node/571130882",
+   "name": "Restaurant Mellemrum",
+   "seats": [
+    "yes"
+   ],
+   "activity": [
+    "none"
+   ],
+   "food": [
+    "vegetarian"
+   ],
+   "date": [
+    "good"
+   ],
+   "children": [
+    "bad",
+    "ok"
+   ]
+  },
+  {
+   "id": "node/1885346131",
+   "name": "Svalegangen",
+   "seats": [
+    "not_food"
+   ],
+   "activity": [
+    "show"
+   ],
+   "food": [
+    "none"
+   ],
+   "date": [
+    "good"
+   ],
+   "children": [
+    "ok"
+   ]
+  },
+  {
+   "id": "node/9276343764",
+   "name": "Miro Vin",
+   "seats": [
+    "yes"
+   ],
+   "activity": [
+    "none"
+   ],
+   "food": [
+    "nordic"
+   ],
+   "date": [
+    "good"
+   ],
+   "children": [
+    "bad"
+   ]
+  },
+  {
+   "id": "node/2123629612",
+   "name": "Jumbo bakery & eatery",
+   "seats": [
+    "yes"
+   ],
+   "activity": [
+    "none"
+   ],
+   "food": [
+    "cafe"
+   ],
+   "date": [
+    "good",
+    "ok"
+   ],
+   "children": [
+    "ok",
+    "good"
+   ]
+  },
+  {
+   "id": "node/3957253541",
+   "name": "Lava",
+   "seats": [
+    "yes"
+   ],
+   "activity": [
+    "none"
+   ],
+   "food": [
+    "mixed",
+    "drinks"
+   ],
+   "date": [
+    "good",
+    "ok"
+   ],
+   "children": [
+    "ok",
+    "bad"
+   ]
+  },
+  {
+   "id": "node/4090134348",
+   "name": "Sharks Diner",
+   "seats": [
+    "yes"
+   ],
+   "activity": [
+    "none",
+    "play"
+   ],
+   "food": [
+    "burgers"
+   ],
+   "date": [
+    "ok",
+    "bad"
+   ],
+   "children": [
+    "ok",
+    "bad"
+   ]
+  },
+  {
+   "id": "node/9279143975",
+   "name": "A.C. Perchs Tearoom",
+   "seats": [
+    "yes"
+   ],
+   "activity": [
+    "none"
+   ],
+   "food": [
+    "cafe"
+   ],
+   "date": [
+    "good"
+   ],
+   "children": [
+    "ok",
+    "bad"
+   ]
+  },
+  {
+   "id": "wikivoyage/St. Pauls Apothek",
+   "name": "St. Pauls Apothek",
+   "seats": [
+    "yes"
+   ],
+   "activity": [
+    "none"
+   ],
+   "food": [
+    "drinks",
+    "nordic"
+   ],
+   "date": [
+    "good"
+   ],
+   "children": [
+    "bad"
+   ]
+  },
+  {
+   "id": "node/565561919",
+   "name": "Peder Wessel",
+   "seats": [
+    "yes"
+   ],
+   "activity": [
+    "none"
+   ],
+   "food": [
+    "drinks"
+   ],
+   "date": [
+    "ok"
+   ],
+   "children": [
+    "bad"
+   ]
+  },
+  {
+   "id": "node/1777238191",
+   "name": "Café Paradis",
+   "seats": [
+    "yes"
+   ],
+   "activity": [
+    "none",
+    "show"
+   ],
+   "food": [
+    "drinks"
+   ],
+   "date": [
+    "ok",
+    "bad"
+   ],
+   "children": [
+    "bad"
+   ]
+  },
+  {
+   "id": "node/7711589698",
+   "name": "YI·EAST",
+   "seats": [
+    "yes"
+   ],
+   "activity": [
+    "none"
+   ],
+   "food": [
+    "asian"
+   ],
+   "date": [
+    "good",
+    "ok"
+   ],
+   "children": [
+    "ok",
+    "good"
+   ]
+  },
+  {
+   "id": "node/4435972837",
+   "name": "Cafe LYNfabrikken",
+   "seats": [
+    "yes"
+   ],
+   "activity": [
+    "none"
+   ],
+   "food": [
+    "cafe"
+   ],
+   "date": [
+    "good",
+    "ok"
+   ],
+   "children": [
+    "ok"
+   ]
+  },
+  {
+   "id": "relation/16464523",
+   "name": "PARK13 – Danmarks Japanske Have",
+   "seats": [
+    "not_food"
+   ],
+   "activity": [
+    "outside",
+    "see"
+   ],
+   "food": [
+    "none"
+   ],
+   "date": [
+    "good",
+    "ok"
+   ],
+   "children": [
+    "ok"
+   ]
+  },
+  {
+   "id": "node/3957253548",
+   "name": "Restaurant ET",
+   "seats": [
+    "yes"
+   ],
+   "activity": [
+    "none"
+   ],
+   "food": [
+    "french",
+    "danish",
+    "nordic"
+   ],
+   "date": [
+    "good"
+   ],
+   "children": [
+    "bad",
+    "ok"
+   ]
+  },
+  {
+   "id": "way/87686132",
+   "name": "VoxHall",
+   "seats": [
+    "not_food"
+   ],
+   "activity": [
+    "show"
+   ],
+   "food": [
+    "none"
+   ],
+   "date": [
+    "good",
+    "ok"
+   ],
+   "children": [
+    "ok",
+    "bad"
+   ]
+  },
+  {
+   "id": "wikivoyage/CinemaxX",
+   "name": "CinemaxX",
+   "seats": [
+    "not_food"
+   ],
+   "activity": [
+    "show"
+   ],
+   "food": [
+    "none"
+   ],
+   "date": [
+    "good",
+    "ok"
+   ],
+   "children": [
+    "ok",
+    "good"
+   ]
+  },
+  {
+   "id": "node/4460697860",
+   "name": "Vikingemuseet",
+   "seats": [
+    "not_food"
+   ],
+   "activity": [
+    "see"
+   ],
+   "food": [
+    "none"
+   ],
+   "date": [
+    "ok",
+    "good"
+   ],
+   "children": [
+    "good",
+    "ok"
+   ]
+  },
+  {
+   "id": "wikivoyage/Bar' Hapla",
+   "name": "Bar' Hapla",
+   "seats": [
+    "yes"
+   ],
+   "activity": [
+    "none"
+   ],
+   "food": [
+    "spanish"
+   ],
+   "date": [
+    "good"
+   ],
+   "children": [
+    "ok",
+    "bad"
+   ]
+  },
+  {
+   "id": "wikivoyage/Bar3",
+   "name": "Bar3",
+   "seats": [
+    "yes"
+   ],
+   "activity": [
+    "none",
+    "show"
+   ],
+   "food": [
+    "drinks"
+   ],
+   "date": [
+    "ok",
+    "bad"
+   ],
+   "children": [
+    "bad"
+   ]
+  },
+  {
+   "id": "node/3997295960",
+   "name": "Restaurant Hærværk",
+   "seats": [
+    "yes"
+   ],
+   "activity": [
+    "none"
+   ],
+   "food": [
+    "nordic"
+   ],
+   "date": [
+    "good"
+   ],
+   "children": [
+    "bad"
+   ]
+  },
+  {
+   "id": "way/143766187",
+   "name": "Den Gamle By",
+   "seats": [
+    "not_food"
+   ],
+   "activity": [
+    "see",
+    "outside"
+   ],
+   "food": [
+    "none"
+   ],
+   "date": [
+    "good"
+   ],
+   "children": [
+    "good"
+   ]
+  },
+  {
+   "id": "node/489736058",
+   "name": "Havnens Perle",
+   "seats": [
+    "yes"
+   ],
+   "activity": [
+    "none"
+   ],
+   "food": [
+    "burgers",
+    "danish"
+   ],
+   "date": [
+    "bad",
+    "ok"
+   ],
+   "children": [
+    "ok",
+    "good"
+   ]
+  },
+  {
+   "id": "wikivoyage/Marselisborg Forests",
+   "name": "Marselisborg Forests",
+   "seats": [
+    "not_food"
+   ],
+   "activity": [
+    "outside"
+   ],
+   "food": [
+    "none"
+   ],
+   "date": [
+    "good",
+    "ok"
+   ],
+   "children": [
+    "good",
+    "ok"
+   ]
+  },
+  {
+   "id": "node/9276343755",
+   "name": "Keyser Aarhus",
+   "seats": [
+    "yes"
+   ],
+   "activity": [
+    "none"
+   ],
+   "food": [
+    "asian"
+   ],
+   "date": [
+    "good"
+   ],
+   "children": [
+    "ok",
+    "bad"
+   ]
+  },
+  {
+   "id": "node/679682774",
+   "name": "Pub'en",
+   "seats": [
+    "yes"
+   ],
+   "activity": [
+    "none",
+    "play"
+   ],
+   "food": [
+    "drinks"
+   ],
+   "date": [
+    "ok",
+    "bad"
+   ],
+   "children": [
+    "bad"
+   ]
+  },
+  {
+   "id": "way/146078600",
+   "name": "Mindeparken",
+   "seats": [
+    "not_food"
+   ],
+   "activity": [
+    "outside"
+   ],
+   "food": [
+    "none"
+   ],
+   "date": [
+    "good",
+    "ok"
+   ],
+   "children": [
+    "ok",
+    "good"
+   ]
+  },
+  {
+   "id": "way/45024409",
+   "name": "Aarhus Skøjtehal",
+   "seats": [
+    "not_food"
+   ],
+   "activity": [
+    "play"
+   ],
+   "food": [
+    "none"
+   ],
+   "date": [
+    "good",
+    "ok"
+   ],
+   "children": [
+    "good"
+   ]
+  },
+  {
+   "id": "node/4318695202",
+   "name": "AmoRoma",
+   "seats": [
+    "yes"
+   ],
+   "activity": [
+    "none"
+   ],
+   "food": [
+    "italian"
+   ],
+   "date": [
+    "good"
+   ],
+   "children": [
+    "ok"
+   ]
+  },
+  {
+   "id": "node/4084101684",
+   "name": "La Trattoria Cafe",
+   "seats": [
+    "yes"
+   ],
+   "activity": [
+    "none"
+   ],
+   "food": [
+    "italian"
+   ],
+   "date": [
+    "ok"
+   ],
+   "children": [
+    "ok",
+    "good"
+   ]
+  },
+  {
+   "id": "node/6704331499",
+   "name": "Museum Ovartaci",
+   "seats": [
+    "not_food"
+   ],
+   "activity": [
+    "see"
+   ],
+   "food": [
+    "none"
+   ],
+   "date": [
+    "good",
+    "ok"
+   ],
+   "children": [
+    "ok",
+    "bad"
+   ]
+  },
+  {
+   "id": "wikivoyage/Brabrand Lake",
+   "name": "Brabrand Lake",
+   "seats": [
+    "not_food"
+   ],
+   "activity": [
+    "outside"
+   ],
+   "food": [
+    "none"
+   ],
+   "date": [
+    "good",
+    "ok"
+   ],
+   "children": [
+    "ok",
+    "good"
+   ]
+  },
+  {
+   "id": "way/23889972",
+   "name": "Forstbotanisk Have",
+   "seats": [
+    "not_food"
+   ],
+   "activity": [
+    "outside"
+   ],
+   "food": [
+    "none"
+   ],
+   "date": [
+    "good",
+    "ok"
+   ],
+   "children": [
+    "ok"
+   ]
+  },
+  {
+   "id": "node/5418045884",
+   "name": "Faour",
+   "seats": [
+    "yes"
+   ],
+   "activity": [
+    "none"
+   ],
+   "food": [
+    "middle_eastern",
+    "vegetarian"
+   ],
+   "date": [
+    "ok"
+   ],
+   "children": [
+    "ok"
+   ]
+  },
+  {
+   "id": "way/1207965791",
+   "name": "Aarhus Watersports Complex",
+   "seats": [
+    "not_food"
+   ],
+   "activity": [
+    "play"
+   ],
+   "food": [
+    "none"
+   ],
+   "date": [
+    "ok",
+    "good"
+   ],
+   "children": [
+    "ok",
+    "good"
+   ]
+  },
+  {
+   "id": "wikivoyage/Eventpark Aarhus",
+   "name": "Eventpark Aarhus",
+   "seats": [
+    "not_food"
+   ],
+   "activity": [
+    "play"
+   ],
+   "food": [
+    "none"
+   ],
+   "date": [
+    "ok",
+    "bad"
+   ],
+   "children": [
+    "good"
+   ]
+  },
+  {
+   "id": "way/269262855",
+   "name": "DGI-Huset Aarhus",
+   "seats": [
+    "not_food"
+   ],
+   "activity": [
+    "play"
+   ],
+   "food": [
+    "none"
+   ],
+   "date": [
+    "ok"
+   ],
+   "children": [
+    "good"
+   ]
+  },
+  {
+   "id": "node/9251576932",
+   "name": "Mor Anna",
+   "seats": [
+    "no"
+   ],
+   "activity": [
+    "none"
+   ],
+   "food": [
+    "cafe"
+   ],
+   "date": [
+    "bad",
+    "ok"
+   ],
+   "children": [
+    "ok"
+   ]
+  },
+  {
+   "id": "way/160655418",
+   "name": "Frederikshøj",
+   "seats": [
+    "yes"
+   ],
+   "activity": [
+    "none"
+   ],
+   "food": [
+    "nordic",
+    "french"
+   ],
+   "date": [
+    "good"
+   ],
+   "children": [
+    "bad"
+   ]
+  }
+ ],
+ "seats": [
+  {
+   "id": "node/13585814869",
+   "name": "Bistrot Delizioso",
+   "seats": [
+    "yes"
+   ]
+  },
+  {
+   "id": "node/9277515470",
+   "name": "Salling Bager",
+   "seats": [
+    "few",
+    "no"
+   ]
+  },
+  {
+   "id": "node/4119844242",
+   "name": "Bone's Aarhus C",
+   "seats": [
+    "yes"
+   ]
+  },
+  {
+   "id": "wikivoyage/THA",
+   "name": "THA",
+   "seats": [
+    "few",
+    "no"
+   ]
+  },
+  {
+   "id": "node/4705473563",
+   "name": "Kiin Kiin Aarhus",
+   "seats": [
+    "yes"
+   ]
+  },
+  {
+   "id": "node/4286150055",
+   "name": "Madklubben Aarhus",
+   "seats": [
+    "yes"
+   ]
+  },
+  {
+   "id": "node/4556095410",
+   "name": "De Martino Pizza",
+   "seats": [
+    "yes"
+   ]
+  },
+  {
+   "id": "node/8092135383",
+   "name": "Plant Food",
+   "seats": [
+    "few",
+    "no"
+   ]
+  },
+  {
+   "id": "node/9251576932",
+   "name": "Mor Anna",
+   "seats": [
+    "no",
+    "few"
+   ]
+  }
+ ],
+ "fresh": [
+  {
+   "id": "node/4084111699",
+   "name": "Glad",
+   "seats": [
+    "yes"
+   ],
+   "activity": [
+    "none"
+   ],
+   "food": [
+    "cafe",
+    "vegetarian",
+    "mixed"
+   ],
+   "date": [
+    "ok",
+    "good"
+   ],
+   "children": [
+    "ok",
+    "good"
+   ]
+  },
+  {
+   "id": "way/97696735",
+   "name": "Lyseng svømmebad",
+   "seats": [
+    "not_food"
+   ],
+   "activity": [
+    "play"
+   ],
+   "food": [
+    "none"
+   ],
+   "date": [
+    "ok"
+   ],
+   "children": [
+    "good"
+   ]
+  },
+  {
+   "id": "wikivoyage/Frederiksbjerg",
+   "name": "Frederiksbjerg",
+   "seats": [
+    "not_food"
+   ],
+   "activity": [
+    "see"
+   ],
+   "food": [
+    "none"
+   ],
+   "date": [
+    "good",
+    "ok"
+   ],
+   "children": [
+    "ok"
+   ]
+  },
+  {
+   "id": "way/79306324",
+   "name": "Marselisborg Slotshave",
+   "seats": [
+    "not_food"
+   ],
+   "activity": [
+    "outside",
+    "see"
+   ],
+   "food": [
+    "none"
+   ],
+   "date": [
+    "good",
+    "ok"
+   ],
+   "children": [
+    "ok",
+    "good"
+   ]
+  },
+  {
+   "id": "node/4090134347",
+   "name": "Waxies",
+   "seats": [
+    "yes"
+   ],
+   "activity": [
+    "none"
+   ],
+   "food": [
+    "drinks"
+   ],
+   "date": [
+    "ok",
+    "bad"
+   ],
+   "children": [
+    "bad"
+   ]
+  },
+  {
+   "id": "way/307454908",
+   "name": "Badeanstalten Spanien",
+   "seats": [
+    "not_food"
+   ],
+   "activity": [
+    "play"
+   ],
+   "food": [
+    "none"
+   ],
+   "date": [
+    "good",
+    "ok"
+   ],
+   "children": [
+    "good"
+   ]
+  },
+  {
+   "id": "node/2273711692",
+   "name": "Pearl India",
+   "seats": [
+    "yes"
+   ],
+   "activity": [
+    "none"
+   ],
+   "food": [
+    "asian"
+   ],
+   "date": [
+    "good",
+    "ok"
+   ],
+   "children": [
+    "ok"
+   ]
+  },
+  {
+   "id": "node/10236302403",
+   "name": "Kalas",
+   "seats": [
+    "yes"
+   ],
+   "activity": [
+    "none"
+   ],
+   "food": [
+    "danish"
+   ],
+   "date": [
+    "good"
+   ],
+   "children": [
+    "ok"
+   ]
+  },
+  {
+   "id": "way/38168265",
+   "name": "Ballehage Strand",
+   "seats": [
+    "not_food"
+   ],
+   "activity": [
+    "outside"
+   ],
+   "food": [
+    "none"
+   ],
+   "date": [
+    "good"
+   ],
+   "children": [
+    "good",
+    "ok"
+   ]
+  },
+  {
+   "id": "node/4117759308",
+   "name": "Sushi Springtime",
+   "seats": [
+    "yes"
+   ],
+   "activity": [
+    "none"
+   ],
+   "food": [
+    "asian"
+   ],
+   "date": [
+    "good"
+   ],
+   "children": [
+    "ok"
+   ]
+  },
+  {
+   "id": "node/4084111705",
+   "name": "Die Kleine Bierstube",
+   "seats": [
+    "yes"
+   ],
+   "activity": [
+    "none"
+   ],
+   "food": [
+    "drinks"
+   ],
+   "date": [
+    "ok",
+    "good"
+   ],
+   "children": [
+    "bad"
+   ]
+  },
+  {
+   "id": "node/8202570843",
+   "name": "Shen Mao",
+   "seats": [
+    "yes"
+   ],
+   "activity": [
+    "none"
+   ],
+   "food": [
+    "drinks"
+   ],
+   "date": [
+    "ok",
+    "bad"
+   ],
+   "children": [
+    "bad"
+   ]
+  },
+  {
+   "id": "wikivoyage/Aarhus University Park",
+   "name": "Aarhus University Park",
+   "seats": [
+    "not_food"
+   ],
+   "activity": [
+    "outside"
+   ],
+   "food": [
+    "none"
+   ],
+   "date": [
+    "good"
+   ],
+   "children": [
+    "ok",
+    "good"
+   ]
+  },
+  {
+   "id": "node/3941492876",
+   "name": "Den Lille Kro",
+   "seats": [
+    "yes"
+   ],
+   "activity": [
+    "none"
+   ],
+   "food": [
+    "danish"
+   ],
+   "date": [
+    "good"
+   ],
+   "children": [
+    "ok"
+   ]
+  },
+  {
+   "id": "node/9847665530",
+   "name": "Pind's Cafe",
+   "seats": [
+    "yes"
+   ],
+   "activity": [
+    "none"
+   ],
+   "food": [
+    "drinks"
+   ],
+   "date": [
+    "ok",
+    "bad"
+   ],
+   "children": [
+    "bad"
+   ]
+  },
+  {
+   "id": "relation/21395181",
+   "name": "Musikhuset Aarhus",
+   "seats": [
+    "not_food"
+   ],
+   "activity": [
+    "show"
+   ],
+   "food": [
+    "none"
+   ],
+   "date": [
+    "good",
+    "ok"
+   ],
+   "children": [
+    "ok"
+   ]
+  },
+  {
+   "id": "way/468357119",
+   "name": "Vor Frue Kirkeplads",
+   "seats": [
+    "not_food"
+   ],
+   "activity": [
+    "see"
+   ],
+   "food": [
+    "none"
+   ],
+   "date": [
+    "good",
+    "ok"
+   ],
+   "children": [
+    "ok"
+   ]
+  },
+  {
+   "id": "node/654136097",
+   "name": "Ris Ras Filliongongong",
+   "seats": [
+    "yes"
+   ],
+   "activity": [
+    "none"
+   ],
+   "food": [
+    "drinks"
+   ],
+   "date": [
+    "good",
+    "ok"
+   ],
+   "children": [
+    "bad"
+   ]
+  },
+  {
+   "id": "node/4114341321",
+   "name": "Europa Mad & Vinbar",
+   "seats": [
+    "yes"
+   ],
+   "activity": [
+    "none"
+   ],
+   "food": [
+    "danish"
+   ],
+   "date": [
+    "good",
+    "ok"
+   ],
+   "children": [
+    "ok",
+    "bad"
+   ]
+  },
+  {
+   "id": "node/8199084140",
+   "name": "Gedulgt",
+   "seats": [
+    "yes"
+   ],
+   "activity": [
+    "none"
+   ],
+   "food": [
+    "drinks"
+   ],
+   "date": [
+    "good"
+   ],
+   "children": [
+    "bad"
+   ]
+  },
+  {
+   "id": "wikivoyage/Aarhus Golf Club",
+   "name": "Aarhus Golf Club",
+   "seats": [
+    "not_food"
+   ],
+   "activity": [
+    "play"
+   ],
+   "food": [
+    "none"
+   ],
+   "date": [
+    "ok",
+    "good"
+   ],
+   "children": [
+    "ok"
+   ]
+  },
+  {
+   "id": "wikivoyage/Slagtehal 3",
+   "name": "Slagtehal 3",
+   "seats": [
+    "not_food"
+   ],
+   "activity": [
+    "show"
+   ],
+   "food": [
+    "none"
+   ],
+   "date": [
+    "ok",
+    "bad"
+   ],
+   "children": [
+    "bad"
+   ]
+  },
+  {
+   "id": "node/1472909349",
+   "name": "Under Masken",
+   "seats": [
+    "yes"
+   ],
+   "activity": [
+    "none"
+   ],
+   "food": [
+    "drinks"
+   ],
+   "date": [
+    "ok",
+    "bad"
+   ],
+   "children": [
+    "bad"
+   ]
+  },
+  {
+   "id": "wikivoyage/Varna Palace",
+   "name": "Varna Palace",
+   "seats": [
+    "not_food"
+   ],
+   "activity": [
+    "see"
+   ],
+   "food": [
+    "none"
+   ],
+   "date": [
+    "good",
+    "ok"
+   ],
+   "children": [
+    "ok"
+   ]
+  },
+  {
+   "id": "node/9924885399",
+   "name": "Kødstadens Burger Joint",
+   "seats": [
+    "yes"
+   ],
+   "activity": [
+    "none"
+   ],
+   "food": [
+    "burgers"
+   ],
+   "date": [
+    "bad",
+    "ok"
+   ],
+   "children": [
+    "ok",
+    "good"
+   ]
+  },
+  {
+   "id": "node/574742776",
+   "name": "Train",
+   "seats": [
+    "not_food"
+   ],
+   "activity": [
+    "show"
+   ],
+   "food": [
+    "none"
+   ],
+   "date": [
+    "good",
+    "ok"
+   ],
+   "children": [
+    "ok",
+    "bad"
+   ]
+  },
+  {
+   "id": "node/13011475687",
+   "name": "Mundo",
+   "seats": [
+    "yes"
+   ],
+   "activity": [
+    "none"
+   ],
+   "food": [
+    "spanish"
+   ],
+   "date": [
+    "good"
+   ],
+   "children": [
+    "ok",
+    "bad"
+   ]
+  },
+  {
+   "id": "wikivoyage/Barstart",
+   "name": "Barstart",
+   "seats": [
+    "yes"
+   ],
+   "activity": [
+    "none"
+   ],
+   "food": [
+    "drinks"
+   ],
+   "date": [
+    "good"
+   ],
+   "children": [
+    "bad"
+   ]
+  },
+  {
+   "id": "node/5681137268",
+   "name": "Harmonien",
+   "seats": [
+    "yes"
+   ],
+   "activity": [
+    "none"
+   ],
+   "food": [
+    "drinks"
+   ],
+   "date": [
+    "bad",
+    "ok"
+   ],
+   "children": [
+    "bad"
+   ]
+  },
+  {
+   "id": "node/10922053417",
+   "name": "Le Bleu",
+   "seats": [
+    "yes"
+   ],
+   "activity": [
+    "none"
+   ],
+   "food": [
+    "french"
+   ],
+   "date": [
+    "good"
+   ],
+   "children": [
+    "ok",
+    "bad"
+   ]
+  }
+ ]
+}
