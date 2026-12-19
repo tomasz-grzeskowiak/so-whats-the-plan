@@ -2,7 +2,13 @@
 
 **You have a free evening and somebody to spend it with. What do you do, in which order, and will it be open?** This project plans an outing in Aarhus, Denmark, for a date, friends or a family with children. A plan is 2 to 4 stops that are open for the whole visit and a short walk apart.
 
-**Status:** the planner and its tests are ready. There is no website yet.
+The website draws its own map of the city and moves the light and the shadows with the real sun, so you see what the evening looks like when you get to each stop.
+
+![The same outing at 17:00, 19:45 and 21:15 in June, and another one after dark in December](docs/light.jpg)
+
+You can change the company, the day, the hours and the budget, swap one stop for another, ask for a different plan, and share any plan as a link.
+
+**[Open the website](https://tomasz-grzeskowiak.github.io/so-whats-the-plan/)** or start with [a June date with light until ten](https://tomasz-grzeskowiak.github.io/so-whats-the-plan/#2027-06-17/17-22/date/medium).
 
 ## Example
 
@@ -10,10 +16,10 @@ A date in Aarhus, Thursday 17:00-22:00, medium budget:
 
 | Time | Stop | |
 |---|---|---|
-| 17:00-18:00 | Salling ROOFTOP | the view from the roof of a department store |
-| 18:10-19:25 | Den Lille Kro | traditional Danish dinner, 10 minutes' walk |
-| 19:35-20:35 | Herr Bartels | a drink, 10 minutes' walk |
-| 20:45-22:00 | Gedulgt | a hidden cocktail bar, 6 minutes' walk |
+| 17:00-18:15 | Den Lille Kro | traditional Danish dinner |
+| 18:30-19:30 | Salling ROOFTOP | the view from the roof of a department store, 11 minutes' walk |
+| 19:35-20:35 | Herr Bartels | a drink, 5 minutes' walk |
+| 20:45-22:00 | Gedulgt | a hidden cocktail bar, 8 minutes' walk |
 
 ## Does it work?
 
@@ -40,6 +46,8 @@ The AI assistant that helped to write the program also judged the plans, so this
 2. **Facts.** A language model (qwen3:8b, run locally) reads each of the 173 descriptions once: can you sit down, what kind of food, is it good for a date or for children. The planner itself never calls a model.
 3. **Checked hours.** The hours of 54 places were looked up on their own websites. `data/checked.json` keeps the page and the date.
 4. **Plan.** The program tries sequences such as "museum, dinner, drink" and keeps the best one that fits the time, the budget, the opening hours and walks of at most 15 minutes.
+5. **Website.** Everything runs in the browser: there is no server and no account, and the page sends nothing anywhere. One file holds 362 places in the city centre, the map, the streets and the walking times between places.
+6. **Light.** The height and direction of the sun are calculated for the chosen minute. Every house throws its own shadow. OpenStreetMap knows the height of about 1,800 of the 6,000 houses; the others are drawn four floors high, sheds lower.
 
 ## Run it
 
@@ -47,24 +55,29 @@ Needs Node 24 or newer.
 
 ```
 npm install
+npm run dev       # the website, on http://localhost:5194
+npm run build     # the finished website in dist/
 npm run trial     # plans for the twelve situations of round 4
 npm test
 npm run check     # types
 ```
 
-`npm run fetch` and `npm run build:data` download the map and the guide again. `node scripts/read-facts.ts` reads the descriptions again and needs [Ollama](https://ollama.com) with `qwen3:8b`.
+`npm run fetch` and `npm run build:data` download the places and the guide again. `node scripts/fetch-map.ts` and `npm run build:site-data` do the same for the map on the website. `node scripts/read-facts.ts` reads the descriptions again and needs [Ollama](https://ollama.com) with `qwen3:8b`.
 
 ## Limits
 
 - Only Aarhus. The planner knows nothing about the city itself, but the data and the checked hours do.
 - Most places have no description, so the plans use a small group of well-known ones.
 - Hours were checked on 19 December 2026. Look at the place's website before you go.
-- Walking times are estimated from straight lines.
+- Walking times follow the real streets at 80 metres a minute. The four trial rounds still used straight lines.
+- The 54 places that plans use most have a short description, based on the guide. A place without one shows the first sentence of the guide, or only its kind.
+- Very long shadows are cut at 90 metres, and hills are not counted.
+- Nothing is booked. On public holidays the website only warns that hours may differ.
 
 ## Data and licences
 
 - Map data © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, available under the Open Database License (ODbL).
 - Descriptions from [Wikivoyage](https://en.wikivoyage.org/wiki/Aarhus), CC BY-SA 4.0. The files in `data/` contain parts of both, so these licences apply to them.
-- The code is under the [MIT License](LICENSE). It uses [opening_hours.js](https://github.com/opening-hours/opening_hours.js) (LGPL-3.0).
+- The code is under the [MIT License](LICENSE). It uses [opening_hours.js](https://github.com/opening-hours/opening_hours.js) (LGPL-3.0), and the font [Schibsted Grotesk](https://github.com/schibsted/schibsted-grotesk) (SIL Open Font License).
 
 Built with AI-assisted development.
