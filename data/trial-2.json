@@ -1,0 +1,536 @@
+[
+ {
+  "n": 13,
+  "occasion": "date",
+  "day": "Tue",
+  "from": "17:30",
+  "to": "21:30",
+  "budget": "medium",
+  "stops": [
+   {
+    "id": "node/4084101684",
+    "name": "La Trattoria Cafe",
+    "role": "coffee",
+    "from": "17:30",
+    "to": "18:10",
+    "walk": 0,
+    "website": "https://latrattoria.dk/"
+   },
+   {
+    "id": "way/23568150",
+    "name": "ARoS Kunstmuseum",
+    "role": "see",
+    "from": "18:25",
+    "to": "19:40",
+    "walk": 13,
+    "website": "https://www.aros.dk/"
+   },
+   {
+    "id": "node/9276343764",
+    "name": "Miro Vin",
+    "role": "dinner",
+    "from": "19:45",
+    "to": "21:30",
+    "walk": 3,
+    "website": "https://www.mirovin.dk/"
+   }
+  ]
+ },
+ {
+  "n": 14,
+  "occasion": "date",
+  "day": "Thu",
+  "from": "18:00",
+  "to": "23:00",
+  "budget": "high",
+  "stops": [
+   {
+    "id": "node/13083770278",
+    "name": "Salling ROOFTOP",
+    "role": "see",
+    "from": "18:00",
+    "to": "19:00",
+    "walk": 0,
+    "website": "https://salling.dk/oplev-salling/salling-rooftop-aarhus/"
+   },
+   {
+    "id": "node/1364324506",
+    "name": "Atelier 33",
+    "role": "dinner",
+    "from": "19:15",
+    "to": "20:30",
+    "walk": 13,
+    "website": "https://atelier33.dk/"
+   },
+   {
+    "id": "node/1116310143",
+    "name": "Peter Gift",
+    "role": "drink",
+    "from": "20:35",
+    "to": "21:35",
+    "walk": 2,
+    "website": "https://petergift.dk/"
+   },
+   {
+    "id": "node/8199084140",
+    "name": "Gedulgt",
+    "role": "drink",
+    "from": "21:45",
+    "to": "23:00",
+    "walk": 10,
+    "website": "https://gedulgt.dk/aarhus"
+   }
+  ]
+ },
+ {
+  "n": 15,
+  "occasion": "date",
+  "day": "Sat",
+  "from": "14:00",
+  "to": "20:00",
+  "budget": "medium",
+  "stops": [
+   {
+    "id": "node/4114341322",
+    "name": "Pinden",
+    "role": "lunch",
+    "from": "14:00",
+    "to": "15:00",
+    "walk": 0,
+    "website": "https://www.pinden.dk/"
+   },
+   {
+    "id": "node/13083770278",
+    "name": "Salling ROOFTOP",
+    "role": "see",
+    "from": "15:05",
+    "to": "17:05",
+    "walk": 5,
+    "website": "https://salling.dk/oplev-salling/salling-rooftop-aarhus/"
+   },
+   {
+    "id": "node/5685781419",
+    "name": "Klokken Aarhus",
+    "role": "dinner",
+    "from": "17:10",
+    "to": "18:25",
+    "walk": 5,
+    "website": "https://restaurantklokken.dk/"
+   },
+   {
+    "id": "node/8199084140",
+    "name": "Gedulgt",
+    "role": "drink",
+    "from": "18:30",
+    "to": "20:00",
+    "walk": 4,
+    "website": "https://gedulgt.dk/aarhus"
+   }
+  ]
+ },
+ {
+  "n": 16,
+  "occasion": "date",
+  "day": "Sun",
+  "from": "11:00",
+  "to": "14:30",
+  "budget": "low",
+  "stops": [
+   {
+    "id": "node/4435972837",
+    "name": "Cafe LYNfabrikken",
+    "role": "lunch",
+    "from": "11:00",
+    "to": "12:00",
+    "walk": 0,
+    "website": "https://www.lynfabrikken.dk/about-the-coffeebar"
+   },
+   {
+    "id": "way/107356030",
+    "name": "Kunsthal Aarhus",
+    "role": "see",
+    "from": "12:05",
+    "to": "13:05",
+    "walk": 5,
+    "website": "https://kunsthalaarhus.dk/"
+   },
+   {
+    "id": "way/468357119",
+    "name": "Vor Frue Kirkeplads",
+    "role": "outside",
+    "from": "13:15",
+    "to": "13:45",
+    "walk": 6,
+    "website": "http://www.aarhusvorfrue.dk"
+   },
+   {
+    "id": "node/7829314235",
+    "name": "Caffè Ispirazione",
+    "role": "coffee",
+    "from": "13:50",
+    "to": "14:30",
+    "walk": 3,
+    "website": "https://www.caffe.dk/"
+   }
+  ]
+ },
+ {
+  "n": 17,
+  "occasion": "friends",
+  "day": "Wed",
+  "from": "18:00",
+  "to": "23:00",
+  "budget": "medium",
+  "stops": [
+   {
+    "id": "node/13083770278",
+    "name": "Salling ROOFTOP",
+    "role": "see",
+    "from": "18:00",
+    "to": "19:00",
+    "walk": 0,
+    "website": "https://salling.dk/oplev-salling/salling-rooftop-aarhus/"
+   },
+   {
+    "id": "node/4112104222",
+    "name": "Teater Bodega",
+    "role": "dinner",
+    "from": "19:10",
+    "to": "20:25",
+    "walk": 6,
+    "website": "https://teaterbodega.dk/"
+   },
+   {
+    "id": "node/4084111705",
+    "name": "Die Kleine Bierstube",
+    "role": "play",
+    "from": "20:35",
+    "to": "21:35",
+    "walk": 9,
+    "website": "https://www.kleine-bierstube.dk/"
+   },
+   {
+    "id": "node/8140434512",
+    "name": "Mundhæld",
+    "role": "drink",
+    "from": "21:45",
+    "to": "23:00",
+    "walk": 7,
+    "website": "https://www.mundhaeld.dk/"
+   }
+  ]
+ },
+ {
+  "n": 18,
+  "occasion": "friends",
+  "day": "Sat",
+  "from": "18:00",
+  "to": "25:00",
+  "budget": "medium",
+  "stops": [
+   {
+    "id": "node/3941492876",
+    "name": "Den Lille Kro",
+    "role": "dinner",
+    "from": "18:00",
+    "to": "19:15",
+    "walk": 0,
+    "website": "https://www.denlillekro.dk/"
+   },
+   {
+    "id": "node/8140434512",
+    "name": "Mundhæld",
+    "role": "drink",
+    "from": "19:20",
+    "to": "20:35",
+    "walk": 4,
+    "website": "https://www.mundhaeld.dk/"
+   },
+   {
+    "id": "node/4084111705",
+    "name": "Die Kleine Bierstube",
+    "role": "play",
+    "from": "20:45",
+    "to": "22:45",
+    "walk": 7,
+    "website": "https://www.kleine-bierstube.dk/"
+   },
+   {
+    "id": "node/4577770742",
+    "name": "Mig & Ølsnedkeren",
+    "role": "drink",
+    "from": "23:00",
+    "to": "01:00",
+    "walk": 11,
+    "website": "https://www.facebook.com/migogolsnedkeren/"
+   }
+  ]
+ },
+ {
+  "n": 19,
+  "occasion": "friends",
+  "day": "Thu",
+  "from": "16:00",
+  "to": "20:00",
+  "budget": "low",
+  "stops": [
+   {
+    "id": "node/4435972837",
+    "name": "Cafe LYNfabrikken",
+    "role": "coffee",
+    "from": "16:00",
+    "to": "16:40",
+    "walk": 0,
+    "website": "https://www.lynfabrikken.dk/about-the-coffeebar"
+   },
+   {
+    "id": "node/8140434512",
+    "name": "Mundhæld",
+    "role": "drink",
+    "from": "16:45",
+    "to": "17:45",
+    "walk": 1,
+    "website": "https://www.mundhaeld.dk/"
+   },
+   {
+    "id": "node/13083770278",
+    "name": "Salling ROOFTOP",
+    "role": "see",
+    "from": "17:55",
+    "to": "18:55",
+    "walk": 9,
+    "website": "https://salling.dk/oplev-salling/salling-rooftop-aarhus/"
+   },
+   {
+    "id": "node/4084111705",
+    "name": "Die Kleine Bierstube",
+    "role": "play",
+    "from": "19:00",
+    "to": "20:00",
+    "walk": 4,
+    "website": "https://www.kleine-bierstube.dk/"
+   }
+  ]
+ },
+ {
+  "n": 20,
+  "occasion": "friends",
+  "day": "Mon",
+  "from": "18:00",
+  "to": "22:00",
+  "budget": "low",
+  "stops": [
+   {
+    "id": "node/13083770278",
+    "name": "Salling ROOFTOP",
+    "role": "see",
+    "from": "18:00",
+    "to": "19:00",
+    "walk": 0,
+    "website": "https://salling.dk/oplev-salling/salling-rooftop-aarhus/"
+   },
+   {
+    "id": "node/2273711692",
+    "name": "Pearl India",
+    "role": "dinner",
+    "from": "19:05",
+    "to": "20:20",
+    "walk": 5,
+    "website": "http://www.pearlindia.dk/"
+   },
+   {
+    "id": "node/4084111705",
+    "name": "Die Kleine Bierstube",
+    "role": "drink",
+    "from": "20:30",
+    "to": "22:00",
+    "walk": 6,
+    "website": "https://www.kleine-bierstube.dk/"
+   }
+  ]
+ },
+ {
+  "n": 21,
+  "occasion": "family",
+  "day": "Fri",
+  "from": "14:30",
+  "to": "18:30",
+  "budget": "medium",
+  "stops": [
+   {
+    "id": "way/307454908",
+    "name": "Badeanstalten Spanien",
+    "role": "play",
+    "from": "14:30",
+    "to": "15:30",
+    "walk": 0,
+    "website": "https://vigirbyenpuls.dk/svoemmehaller/badeanstalten-spanien/"
+   },
+   {
+    "id": "way/522108012",
+    "name": "Kloden: Det Varme Syd",
+    "role": "outside",
+    "from": "15:35",
+    "to": "16:05",
+    "walk": 4,
+    "website": null
+   },
+   {
+    "id": "node/5668983951",
+    "name": "Aarhus Hovedbibliotek",
+    "role": "see",
+    "from": "16:10",
+    "to": "17:10",
+    "walk": 1,
+    "website": "https://www.aakb.dk/hovedbiblioteket"
+   },
+   {
+    "id": "node/5685781419",
+    "name": "Klokken Aarhus",
+    "role": "dinner",
+    "from": "17:15",
+    "to": "18:30",
+    "walk": 4,
+    "website": "https://restaurantklokken.dk/"
+   }
+  ]
+ },
+ {
+  "n": 22,
+  "occasion": "family",
+  "day": "Sat",
+  "from": "13:00",
+  "to": "17:00",
+  "budget": "low",
+  "stops": [
+   {
+    "id": "node/2123629612",
+    "name": "Jumbo bakery & eatery",
+    "role": "lunch",
+    "from": "13:00",
+    "to": "14:00",
+    "walk": 0,
+    "website": "https://www.jumboaarhus.com"
+   },
+   {
+    "id": "way/307454908",
+    "name": "Badeanstalten Spanien",
+    "role": "play",
+    "from": "14:05",
+    "to": "15:05",
+    "walk": 4,
+    "website": "https://vigirbyenpuls.dk/svoemmehaller/badeanstalten-spanien/"
+   },
+   {
+    "id": "node/13083770278",
+    "name": "Salling ROOFTOP",
+    "role": "see",
+    "from": "15:15",
+    "to": "16:15",
+    "walk": 7,
+    "website": "https://salling.dk/oplev-salling/salling-rooftop-aarhus/"
+   },
+   {
+    "id": "node/9277515470",
+    "name": "Salling Bager",
+    "role": "coffee",
+    "from": "16:20",
+    "to": "17:00",
+    "walk": 1,
+    "website": null
+   }
+  ]
+ },
+ {
+  "n": 23,
+  "occasion": "family",
+  "day": "Sun",
+  "from": "11:00",
+  "to": "16:00",
+  "budget": "medium",
+  "stops": [
+   {
+    "id": "node/5668983951",
+    "name": "Aarhus Hovedbibliotek",
+    "role": "see",
+    "from": "11:00",
+    "to": "12:00",
+    "walk": 0,
+    "website": "https://www.aakb.dk/hovedbiblioteket"
+   },
+   {
+    "id": "node/5685781419",
+    "name": "Klokken Aarhus",
+    "role": "lunch",
+    "from": "12:05",
+    "to": "13:05",
+    "walk": 4,
+    "website": "https://restaurantklokken.dk/"
+   },
+   {
+    "id": "way/307454908",
+    "name": "Badeanstalten Spanien",
+    "role": "play",
+    "from": "13:10",
+    "to": "14:55",
+    "walk": 4,
+    "website": "https://vigirbyenpuls.dk/svoemmehaller/badeanstalten-spanien/"
+   },
+   {
+    "id": "node/9277515470",
+    "name": "Salling Bager",
+    "role": "coffee",
+    "from": "15:05",
+    "to": "16:00",
+    "walk": 7,
+    "website": null
+   }
+  ]
+ },
+ {
+  "n": 24,
+  "occasion": "family",
+  "day": "Tue",
+  "from": "09:30",
+  "to": "13:00",
+  "budget": "low",
+  "stops": [
+   {
+    "id": "way/307454908",
+    "name": "Badeanstalten Spanien",
+    "role": "play",
+    "from": "09:30",
+    "to": "10:30",
+    "walk": 0,
+    "website": "https://vigirbyenpuls.dk/svoemmehaller/badeanstalten-spanien/"
+   },
+   {
+    "id": "node/4460697860",
+    "name": "Vikingemuseet",
+    "role": "see",
+    "from": "10:40",
+    "to": "11:40",
+    "walk": 10,
+    "website": "https://www.vikingemuseet.dk/"
+   },
+   {
+    "id": "node/9279143975",
+    "name": "A.C. Perchs Tearoom",
+    "role": "coffee",
+    "from": "11:45",
+    "to": "12:25",
+    "walk": 3,
+    "website": "https://perchstearoom.dk/"
+   },
+   {
+    "id": "way/468357119",
+    "name": "Vor Frue Kirkeplads",
+    "role": "outside",
+    "from": "12:30",
+    "to": "13:00",
+    "walk": 4,
+    "website": "http://www.aarhusvorfrue.dk"
+   }
+  ]
+ }
+]
