@@ -19,6 +19,8 @@ export type Plan = { stops: Stop[]; score: number };
 export type Role = "see" | "play" | "outside" | "lunch" | "coffee" | "dinner" | "drink";
 /** True only when every source that gives hours says the place is open from start to end. */
 export type IsOpen = (p: Place, from: Date, to: Date) => boolean;
+/** Minutes on foot between two places. */
+export type Walk = (a: Place, b: Place) => number;
 
 export const MAX_WALK = 15;
 const MIN = 60_000;
@@ -171,42 +173,61 @@ function chance(text: string) {
   h = Math.imul(h ^ (h >>> 15), 2246822507);
   return ((h ^ (h >>> 13)) >>> 0) / 2 ** 32;
 }
-const LUCK = 2, TOP = 10; // TOP: more than any place can score, used to stop hopeless searches early
+const SEEN = 4; // what a place loses when it was in a plan the person did not want
+/** For children some places have other hours than for adults. */
+const forChildren = (p: Place): Place => p.checked?.children ? { ...p, checked: { ...p.checked, hours: p.checked.children } } : p;
+const LUCK = 2;
 const EMPTY_WINDOW = 45; // at most this many unplanned minutes at the end
-export function makePlan(places: Place[], r: Request, isOpen: IsOpen, options = { perRole: 45 }): Plan | null {
-  if (r.occasion === "family") places = places.map((p) => p.checked?.children ? { ...p, checked: { ...p.checked, hours: p.checked.children } } : p);
+export function makePlan(places: Place[], r: Request, isOpen: IsOpen, options: { perRole?: number; walk?: Walk; avoid?: Set<string> } = {}): Plan | null {
+  const { perRole = 45, walk: minutes = walkMinutes, avoid } = options;
+  if (r.occasion === "family") places = places.map(forChildren);
   const roles = [...new Set(recipes(r).flat())];
   const candidates = new Map(roles.map((role) => [role, places
     .map((p) => ({ p, s: rate(p, role, r) })).filter((x) => x.s > 1)
-    .map(({ p, s }) => ({ p, s: s + LUCK * chance(`${p.id}${r.occasion}${r.from.getTime()}`) }))
-    .filter((x) => x.p.hours || x.p.checked?.hours || role === "outside").sort((a, b) => b.s - a.s).slice(0, options.perRole)]));
-  const open = new Map<string, boolean>();
+    .map(({ p, s }) => ({ p, s: s + LUCK * chance(`${p.id}${r.occasion}${r.from.getTime()}`) - (avoid?.has(p.id) ? SEEN : 0) }))
+    .filter((x) => x.p.hours || x.p.checked?.hours || role === "outside").sort((a, b) => b.s - a.s).slice(0, perRole)]));
+  // whole numbers as keys: this is asked hundreds of thousands of times
+  const start = r.from.getTime(), number = new Map([...new Set([...candidates.values()].flat().map((x) => x.p))].map((p, i) => [p, i]));
+  const open = new Map<number, boolean>();
   const check = (p: Place, from: number, to: number) => {
-    const key = `${p.id}|${from}|${to}`; let v = open.get(key);
+    const key = (number.get(p)! * 2000 + (from - start) / MIN) * 2000 + (to - start) / MIN; let v = open.get(key);
     if (v === undefined) open.set(key, (v = isOpen(p, new Date(from), new Date(to))));
     return v;
   };
   const end = r.to.getTime(); let best: Plan | null = null;
-  const hourOf = (t: number) => { const d = new Date(t); return d.getHours() + d.getMinutes() / 60; };
+  const first = r.from.getHours() + r.from.getMinutes() / 60, hourOf = (t: number) => (first + (t - r.from.getTime()) / 3_600_000) % 24;
+  const walks = new Map<number, number>();
+  const onFoot = (a: Place, b: Place) => { const k = number.get(a)! * 2000 + number.get(b)!; let v = walks.get(k); if (v === undefined) walks.set(k, (v = minutes(a, b))); return v; };
 
-  for (const recipe of recipes(r)) {
+  // the best a recipe could reach, so that good ones come first and hopeless ones are never tried
+  const top = (role: Role) => candidates.get(role)![0]?.s ?? -Infinity;
+  const bonus = (recipe: Role[]) => recipe.length * 0.25 + new Set(recipe).size * 0.3;
+  const ideal = (recipe: Role[]) => recipe.reduce((n, x) => n + top(x), 0) / recipe.length + bonus(recipe);
+  for (const recipe of recipes(r).sort((a, b) => ideal(b) - ideal(a))) {
+    const extra = bonus(recipe), rest = recipe.map((_, i) => recipe.slice(i).reduce((n, x) => n + top(x), 0));
     const spare = recipe.map((_, i) => recipe.slice(i + 1).reduce((n, x) => n + LENGTH[x][0], 0) * MIN);
+    const seen = new Map<number, number[]>();
     const step = (i: number, at: number, stops: Stop[], score: number) => {
+      if (i > 1) { // three better ways to be here at this time are enough
+        const lunch = stops.find((x) => x.role === "lunch"), here = ((i * 2000 + number.get(stops.at(-1)!.place)!) * 2000 + (at - start) / MIN) * 2000 + (lunch ? (lunch.to.getTime() - start) / MIN : 1999), others = seen.get(here) ?? [];
+        if (others.length >= 3 && others[2] >= score) return;
+        seen.set(here, [...others, score].sort((a, b) => b - a).slice(0, 3));
+      }
       if (i === recipe.length) {
         const idle = (end - at) / MIN;
         if (idle > EMPTY_WINDOW) return;
-        const total = score / recipe.length + recipe.length * 0.25 + new Set(recipe).size * 0.3 - idle / 60;
+        const total = score / recipe.length + extra - idle / 60;
         if (!best || total > best.score) best = { stops: [...stops], score: total };
         return;
       }
       const role = recipe[i], window = WINDOW[role], last = stops.at(-1)?.place;
       const limit = best ? (best as Plan).score : -Infinity;
-      const ceiling = (score + (recipe.length - i) * TOP) / recipe.length + recipe.length * 0.55;
+      const ceiling = (score + rest[i]) / recipe.length + extra;
       if (ceiling <= limit) return;
       for (const { p, s } of candidates.get(role)!) {
-        if ((score + s + (recipe.length - i - 1) * TOP) / recipe.length + recipe.length * 0.55 <= limit) break;
+        if ((score + s + (rest[i + 1] ?? 0)) / recipe.length + extra <= limit) break;
         if (stops.some((x) => x.place.id === p.id)) continue;
-        const walk = last ? walkMinutes(last, p) : 0;
+        const walk = last ? onFoot(last, p) : 0;
         if (walk > MAX_WALK) continue;
         const lunch = role === "dinner" ? stops.find((x) => x.role === "lunch") : undefined;
         if (lunch && lunch.place.facts?.food === p.facts?.food) continue;
@@ -226,4 +247,31 @@ export function makePlan(places: Place[], r: Request, isOpen: IsOpen, options = 
     step(0, r.from.getTime(), [], 0);
   }
   return best;
+}
+
+/** Other places for one stop of a plan, the best first. The other stops stay and keep their end; only walks and starts change. */
+export function otherStops(plan: Stop[], at: number, places: Place[], r: Request, isOpen: IsOpen, minutes: Walk = walkMinutes): Stop[][] {
+  if (r.occasion === "family") places = places.map(forChildren);
+  const { role } = plan[at], used = new Set(plan.map((s) => s.place.id));
+  const roles = DO.includes(role) ? DO : [role]; // something to see can become something to do
+  const list = places.filter((p) => !used.has(p.id)).map((p) => roles.filter((x) => p.hours || p.checked?.hours || x === "outside").map((x) => ({ p, role: x, s: rate(p, x, r) })).sort((a, b) => b.s - a.s)[0]).filter((x) => x?.s > 1);
+  return list.sort((a, b) => b.s - a.s).flatMap(({ p, role }) => {
+    const next = retime(plan.map((s, i) => (i === at ? { ...s, place: p, role } : s)), r, isOpen, minutes);
+    return next ? [next] : [];
+  });
+}
+
+/** Works out the walks and the start of every stop again. Null when something no longer fits. */
+export function retime(stops: Stop[], r: Request, isOpen: IsOpen, minutes: Walk = walkMinutes): Stop[] | null {
+  const out: Stop[] = [];
+  for (const s of stops) {
+    const last = out.at(-1), walk = last ? minutes(last.place, s.place) : 0, step = 5 * MIN;
+    const from = last ? new Date(Math.ceil((last.to.getTime() + walk * MIN) / step) * step) : r.from;
+    const long = (s.to.getTime() - from.getTime()) / MIN;
+    // five minutes less than usual is fine when a longer walk takes them
+    if (walk > MAX_WALK || long < lengthOf(s.place, s.role)[0] - 5 || !isOpen(r.occasion === "family" ? forChildren(s.place) : s.place, from, new Date(+s.to + (BEFORE_CLOSING[s.role] ?? 0) * MIN))) return null;
+    out.push({ ...s, from, walk });
+  }
+  const foods = out.filter((s) => s.role === "lunch" || s.role === "dinner").map((s) => s.place.facts?.food);
+  return foods.length === 2 && foods[0] === foods[1] ? null : out;
 }

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>So, What's the Plan? An outing in Aarhus, stop by stop</title>
+<meta name="description" content="Say when you are free and who you are with. Get two to four places in Aarhus, open when you get there and close enough to walk.">
+<meta name="theme-color" content="#e6ecf0">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main>
+  <section class="stage" aria-label="The plan on a map">
+    <canvas id="map"></canvas>
+    <svg id="over" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+    <header>
+      <h1>So, What's the Plan?</h1>
+      <form id="ask">
+        <select id="who" aria-label="Who is coming"><option value="date">With a date</option><option value="friends">With friends</option><option value="family">With the kids</option></select>
+        <input id="day" type="date" aria-label="Day" required>
+        <select id="from" aria-label="Start"></select>
+        <select id="to" aria-label="End"></select>
+        <select id="budget" aria-label="Budget"><option value="low">Cheap</option><option value="medium">Mid-price</option><option value="high">Fancy</option></select>
+      </form>
+    </header>
+    <div class="sun"><b id="clock"></b><span id="where"></span></div>
+    <div class="time"><input id="hour" type="range" aria-label="Time of the outing" disabled></div>
+  </section>
+  <div class="bar"><p id="say" role="status">Making a plan…</p><button id="again" type="button">Another plan</button><button id="share" type="button">Share</button></div>
+  <ol id="list"></ol>
+</main>
+<footer>
+  <p>Aarhus is the first city. Hours marked as checked were read on each place's own website; the others come from the map or the guide, so look before you go. Hours can change on holidays.</p>
+  <p>Shadows follow the real sun over Aarhus. Where the map does not know how high a house is, it is drawn four floors high, and very long shadows are cut short.</p>
+  <p>Map and places © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors (ODbL). Descriptions and prices are based on <a href="https://en.wikivoyage.org/wiki/Aarhus">Wikivoyage</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>). <a href="https://github.com/tomasz-grzeskowiak/so-whats-the-plan">How it works, and the code</a>. <a href="licences.txt">Licences of the parts used</a>.</p>
+</footer>
+<script type="module" src="./main.ts"></script>
+</body>
+</html>

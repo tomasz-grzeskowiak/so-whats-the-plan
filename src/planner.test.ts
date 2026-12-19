@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { hasSeats, makePlan, priceLevel, rate, walkMinutes, MAX_WALK, type Facts, type Place, type Request } from "./planner.ts";
+import { hasSeats, makePlan, otherStops, priceLevel, rate, walkMinutes, MAX_WALK, type Facts, type Place, type Request } from "./planner.ts";
 import { closedOn, openChecker } from "./open.ts";
 
 let n = 0;
@@ -91,4 +91,17 @@ test("an expensive dinner takes at least two hours", () => {
   const plan = makePlan([museum, fine], wednesday(17, 22, { budget: "high" }), isOpen)!;
   const dinner = plan.stops.find((s) => s.place === fine)!;
   assert.ok(dinner.to.getTime() - dinner.from.getTime() >= 120 * 60_000);
+});
+test("a stop can be changed and the times follow", () => {
+  const other = place("restaurant", "Mo-Su 17:00-22:00", { guide: guide("Eat / Mid-range") }), shut = place("restaurant", "Mo 17:00-22:00", { guide: guide("Eat / Mid-range") });
+  const r = wednesday(17, 22), all = [museum, dinner, bar, other, shut], plan = makePlan([museum, dinner, bar], r, isOpen)!;
+  const at = plan.stops.findIndex((s) => s.place === dinner), options = otherStops(plan.stops, at, all, r, isOpen);
+  assert.deepEqual(options.map((o) => o[at].place), [other], "open, and not in the plan yet");
+  for (const [i, s] of options[0].entries()) { assert.equal(+s.to, +plan.stops[i].to); if (i) assert.ok(+s.from >= +options[0][i - 1].to + s.walk * 60_000); }
+});
+test("another plan leaves out what was already shown", () => {
+  const second = place("museum", "We 10:00-20:00", { guide: guide("See / Museums") }), r = wednesday(17, 20), all = [museum, second, dinner];
+  const first = makePlan(all, r, isOpen)!.stops.find((s) => s.role === "see")!.place;
+  const next = makePlan(all, r, isOpen, { avoid: new Set([first.id]) })!.stops.find((s) => s.role === "see")!.place;
+  assert.notEqual(first.id, next.id);
 });
