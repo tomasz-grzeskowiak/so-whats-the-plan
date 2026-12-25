@@ -1,0 +1,7806 @@
+[
+ {
+  "id": "node/10076883318",
+  "name": "FitnessX",
+  "lat": 56.148095,
+  "lon": 10.1899952,
+  "kind": "fitness_centre",
+  "edited": "2025-01-01",
+  "tags": {},
+  "hours": "Mo-Fr 05:00-23:00; Sa-Su 07:00-23:00",
+  "hoursFrom": "OpenStreetMap",
+  "website": "https://fitnessx.dk/find-center/aarhus-c-ankersgade/",
+  "guide": null
+ },
+ {
+  "id": "node/10076928119",
+  "name": "FitnessX",
+  "lat": 56.1575315,
+  "lon": 10.1926224,
+  "kind": "fitness_centre",
+  "edited": "2022-10-05",
+  "tags": {},
+  "hours": "Mo-Fr 05:00-23:00; Sa-Su 07:00-23:00",
+  "hoursFrom": "OpenStreetMap",
+  "website": "https://fitnessx.dk/find-center/aarhus-c-prismet/",
+  "guide": null
+ },
+ {
+  "id": "node/10080334619",
+  "name": "Kjerlig",
+  "lat": 56.1470796,
+  "lon": 10.2030773,
+  "kind": "second_hand",
+  "edited": "2022-10-06",
+  "tags": {},
+  "hours": "Mo-Th 12:00-17:00; Fr 13:30-17:00; Sa 12:00-15:00",
+  "hoursFrom": "OpenStreetMap",
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/10124807698",
+  "name": "Rigtig Kaffe A/S",
+  "lat": 56.1826137,
+  "lon": 10.1244672,
+  "kind": "coffee",
+  "edited": "2024-05-27",
+  "tags": {},
+  "hours": "Mo-Fr 09:00-17:00; Sa 10:00-14:00",
+  "hoursFrom": "OpenStreetMap",
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/10132779749",
+  "name": "Havet",
+  "lat": 56.1574795,
+  "lon": 10.1344101,
+  "kind": "sculpture",
+  "edited": "2022-10-27",
+  "tags": {
+   "artist_name": "Bendt Sørensen",
+   "artwork_type": "sculpture"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/10176124542",
+  "name": "Nicoline Koch",
+  "lat": 56.1644776,
+  "lon": 10.2219111,
+  "kind": "statue",
+  "edited": "2023-01-31",
+  "tags": {
+   "artist_name": "Liné Ringtved Thordarson",
+   "artwork_type": "statue",
+   "description": "Skolebestyreinde på Kochs Skole 1916-1932"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/10201750366",
+  "name": "Antikkælderen",
+  "lat": 56.1458572,
+  "lon": 10.2044241,
+  "kind": "second_hand",
+  "edited": "2025-06-11",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://antikkaelderen.dk/",
+  "guide": null
+ },
+ {
+  "id": "node/10207746658",
+  "name": "Europa Kaffe & Te",
+  "lat": 56.148133,
+  "lon": 10.202852,
+  "kind": "coffee",
+  "edited": "2025-06-09",
+  "tags": {},
+  "hours": "Mo-Th 10:00-18:00; Fr 10:00-19:00; Sa-Su 10:00-15:00",
+  "hoursFrom": "OpenStreetMap",
+  "website": "https://europakaffeogte.dk/",
+  "guide": null
+ },
+ {
+  "id": "node/10212824390",
+  "name": "Bog & idé",
+  "lat": 56.1490859,
+  "lon": 10.2055782,
+  "kind": "books",
+  "edited": "2026-05-15",
+  "tags": {},
+  "hours": "Mo-Fr 10:00-20:00; Sa-Su 10:00-18:00",
+  "hoursFrom": "OpenStreetMap",
+  "website": "https://www.bog-ide.dk/pages/butikker/bog-id-aarhus-bruuns-galleri",
+  "guide": null
+ },
+ {
+  "id": "node/10217039240",
+  "name": "Moesgaard Shop",
+  "lat": 56.0889573,
+  "lon": 10.2231024,
+  "kind": "gift",
+  "edited": "2025-07-23",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/10221436081",
+  "name": "Bogbiksen",
+  "lat": 56.1460862,
+  "lon": 10.1938971,
+  "kind": "books",
+  "edited": "2025-06-09",
+  "tags": {},
+  "hours": "Mo-Fr 10:30-16:30; Sa 10:30-14:00",
+  "hoursFrom": "OpenStreetMap",
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/10221518081",
+  "name": "8000 Lopper",
+  "lat": 56.1477922,
+  "lon": 10.195828,
+  "kind": "second_hand",
+  "edited": "2025-04-20",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/1036716407",
+  "name": "Grisebrønden",
+  "lat": 56.1530336,
+  "lon": 10.2026059,
+  "kind": "statue",
+  "edited": "2025-05-06",
+  "tags": {
+   "artist_name": "Mogens Kruse Bøggild",
+   "artwork_type": "statue"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/10536879130",
+  "name": "Sophus Bauditz",
+  "lat": 56.1600865,
+  "lon": 10.1912857,
+  "kind": "bust",
+  "edited": "2023-06-19",
+  "tags": {
+   "artist_name": "Axel Hansen",
+   "artwork_type": "bust"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/10612236773",
+  "name": "Power House Aarhus",
+  "lat": 56.1650703,
+  "lon": 10.2231456,
+  "kind": "fitness_centre",
+  "edited": "2025-06-16",
+  "tags": {
+   "sport": "fitness"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://powerhouseaarhus.dk/",
+  "guide": null
+ },
+ {
+  "id": "node/10693308638",
+  "name": "Homo Sedens",
+  "lat": 56.1470135,
+  "lon": 10.1991804,
+  "kind": "statue",
+  "edited": "2026-04-03",
+  "tags": {
+   "artist_name": "Jan Balling",
+   "artwork_type": "statue"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": "http://janballing.net/projekter-2/homo-sedens/",
+  "guide": null
+ },
+ {
+  "id": "node/10749079179",
+  "name": "Løve's Antikvariat",
+  "lat": 56.1633308,
+  "lon": 10.20762,
+  "kind": "books",
+  "edited": "2025-03-21",
+  "tags": {},
+  "hours": "Mo-We,Fr 11:00-17:00; Th 10:00-16:00; Sa-Su off",
+  "hoursFrom": "OpenStreetMap",
+  "website": "https://www.loeves.dk",
+  "guide": null
+ },
+ {
+  "id": "node/10754485490",
+  "name": "Multishops",
+  "lat": 56.11332,
+  "lon": 10.208437,
+  "kind": "second_hand",
+  "edited": "2023-03-22",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/10766703923",
+  "name": "Danmission genbrugsbutik",
+  "lat": 56.1533618,
+  "lon": 10.1034983,
+  "kind": "second_hand",
+  "edited": "2023-03-27",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/10770185106",
+  "name": "Vinterhimlen i observatoriet",
+  "lat": 56.1267959,
+  "lon": 10.1971818,
+  "kind": "mural",
+  "edited": "2023-03-29",
+  "tags": {
+   "artist_name": "Ekaterina Poliakova",
+   "artwork_type": "mural",
+   "start_date": "2022"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/10770185107",
+  "name": "Sommerhimlen i observatoriet",
+  "lat": 56.1270227,
+  "lon": 10.1978879,
+  "kind": "mural",
+  "edited": "2023-03-29",
+  "tags": {
+   "artist_name": "Ekaterina Poliakova",
+   "artwork_type": "mural",
+   "start_date": "2022"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/10807053654",
+  "name": "Atalante",
+  "lat": 56.1511524,
+  "lon": 10.2014271,
+  "kind": "statue",
+  "edited": "2026-06-09",
+  "tags": {
+   "artist_name": "Einar Utzon-Frank",
+   "artwork_type": "statue",
+   "start_date": "1919",
+   "wheelchair": "limited"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/10807240363",
+  "name": "Gongen",
+  "lat": 56.153731,
+  "lon": 10.2147208,
+  "kind": "sculpture",
+  "edited": "2026-07-12",
+  "tags": {
+   "artist_name": "Kirstine Roepstorff",
+   "artwork_type": "sculpture",
+   "start_date": "2015"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/10807240364",
+  "name": "Magic Mushrooms",
+  "lat": 56.1535548,
+  "lon": 10.2144714,
+  "kind": "installation",
+  "edited": "2026-07-11",
+  "tags": {
+   "artist_name": "Elmgreen & Dragset",
+   "artwork_type": "installation",
+   "start_date": "2015"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/10813033543",
+  "name": "Origin",
+  "lat": 56.1560564,
+  "lon": 10.1941774,
+  "kind": "sculpture",
+  "edited": "2025-04-19",
+  "tags": {
+   "artist_name": "KWY.studio",
+   "artwork_type": "sculpture"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/10822084763",
+  "name": "Beautiful Age",
+  "lat": 56.1518703,
+  "lon": 10.2141958,
+  "kind": "mural",
+  "edited": "2026-04-26",
+  "tags": {
+   "artist_name": "Hendrik Beikirch",
+   "artwork_type": "mural"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/10822084764",
+  "name": "Untitled",
+  "lat": 56.156497,
+  "lon": 10.219923,
+  "kind": "mural",
+  "edited": "2026-08-01",
+  "tags": {
+   "artist_name": "Hendrik Beikirch",
+   "artwork_type": "mural",
+   "start_date": "2017"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/10833640575",
+  "name": "Loppegal",
+  "lat": 56.1593346,
+  "lon": 10.2100722,
+  "kind": "antiques",
+  "edited": "2023-04-23",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://loppegal.dk",
+  "guide": null
+ },
+ {
+  "id": "node/10922736026",
+  "name": "PureGym",
+  "lat": 56.1820928,
+  "lon": 10.123928,
+  "kind": "fitness_centre",
+  "edited": "2024-05-27",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/10944346985",
+  "name": "Minervas Ugle",
+  "lat": 56.1532981,
+  "lon": 10.1916236,
+  "kind": "sculpture",
+  "edited": "2026-05-11",
+  "tags": {
+   "artist_name": "Jette Vohlert",
+   "artwork_type": "sculpture",
+   "start_date": "1995"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/10946691693",
+  "name": "Snublesten",
+  "lat": 56.1570314,
+  "lon": 10.1974822,
+  "kind": "memorial",
+  "edited": "2026-08-29",
+  "tags": {
+   "memorial": "stolperstein"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/10946834672",
+  "name": "Form & Styrke",
+  "lat": 56.1299736,
+  "lon": 10.1619155,
+  "kind": "fitness_centre",
+  "edited": "2023-06-12",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/10956854091",
+  "name": "Genbrugsen Viby",
+  "lat": 56.1290924,
+  "lon": 10.1653997,
+  "kind": "second_hand",
+  "edited": "2023-06-05",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/10959881158",
+  "name": "Patriotgraven",
+  "lat": 56.1601969,
+  "lon": 10.1820478,
+  "kind": "memorial",
+  "edited": "2023-06-15",
+  "tags": {
+   "description:en": "Memorial to 5 resistance fighters who died in the Versen bei Meppen concentration camp",
+   "description": "Mindeplads for 5 frihedskæmpere, der døde i koncentrationslejren Versen bei Meppen",
+   "memorial": "war_memorial"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/10959881159",
+  "name": "4. juli monumentet",
+  "lat": 56.1599649,
+  "lon": 10.1820622,
+  "kind": "memorial",
+  "edited": "2023-06-16",
+  "tags": {
+   "description": "Gravsted og mindesmærke for 13 omkomne ved 4. juli katastrofen i 1944, hvor en tysk ammunitionslægter sprang i luften i Aarhus Havn.",
+   "memorial": "plaque"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/10964871427",
+  "name": "On our way",
+  "lat": 56.1535895,
+  "lon": 10.2186409,
+  "kind": "mural",
+  "edited": "2024-06-04",
+  "tags": {
+   "artist_name": "Telmo Pieper,  Miel Krutzmann",
+   "artwork_type": "mural",
+   "description:en": "The work is based on UN Sustainable Development Goal 17 \"Partnerships for Action\".",
+   "description": "Værket tager afsæt i FN's verdensmål nr. 17 \"Partnerskaber for handling\".",
+   "start_date": "2023"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/10965749810",
+  "name": "Engel",
+  "lat": 56.1668159,
+  "lon": 10.2153216,
+  "kind": "statue",
+  "edited": "2026-05-24",
+  "tags": {
+   "artist_name": "Hans Krull",
+   "artwork_type": "statue"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/10973615976",
+  "name": "Flodhesteungen Frederikke",
+  "lat": 56.1555166,
+  "lon": 10.2055731,
+  "kind": "statue",
+  "edited": "2026-04-27",
+  "tags": {
+   "artist_name": "Aage Bruun Jespersen",
+   "artwork_type": "statue"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/10979178300",
+  "name": "Mindemuren",
+  "lat": 56.1611674,
+  "lon": 10.1811691,
+  "kind": "memorial",
+  "edited": "2023-06-15",
+  "tags": {
+   "description:en": "The memorial wall for 15 Aarhus citizens who died in German concentration camps.",
+   "description": "Mindemuren for 15 aarhusborgere, der døde i tyske koncentrationslejre.",
+   "memorial": "war_memorial"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/10980594344",
+  "name": "Blå Sol",
+  "lat": 56.1475879,
+  "lon": 10.1976905,
+  "kind": "mural",
+  "edited": "2023-06-16",
+  "tags": {
+   "artist_name": "Ester Uth Lauritzen, Alma Feline Junker",
+   "artwork_type": "mural"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/10983752331",
+  "name": "Danmarks udsendte",
+  "lat": 56.1301785,
+  "lon": 10.2038998,
+  "kind": "memorial",
+  "edited": "2026-07-12",
+  "tags": {
+   "memorial": "stone"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/10991531120",
+  "name": "Science Museerne - Væksthusene",
+  "lat": 56.1602989,
+  "lon": 10.1933255,
+  "kind": "gift",
+  "edited": "2026-08-02",
+  "tags": {
+   "wheelchair": "yes"
+  },
+  "hours": "Mo-Fr 09:00-16:00; Sa,Su,PH 10:00-16:00",
+  "hoursFrom": "OpenStreetMap",
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/10994962312",
+  "name": "Mindesten for Jakob Jensen",
+  "lat": 56.1650856,
+  "lon": 10.188355,
+  "kind": "memorial",
+  "edited": "2025-07-25",
+  "tags": {
+   "memorial": "stone"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/11002824611",
+  "name": "Mindesten for faldne krigere 1848-50 og 1864",
+  "lat": 56.15106,
+  "lon": 10.2009135,
+  "kind": "memorial",
+  "edited": "2026-05-22",
+  "tags": {
+   "memorial": "war_memorial"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/1103112194",
+  "name": "Superægget",
+  "lat": 56.1282396,
+  "lon": 10.2023344,
+  "kind": "sculpture",
+  "edited": "2024-11-27",
+  "tags": {
+   "artist_name": "Piet Hein",
+   "artwork_type": "sculpture"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/11038599237",
+  "name": "Uffe Hin Spage",
+  "lat": 56.1644519,
+  "lon": 10.2087358,
+  "kind": "statue",
+  "edited": "2025-05-06",
+  "tags": {
+   "artist_name": "Johannes Clausen Bjerg",
+   "artwork_type": "statue"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/11038599243",
+  "name": "Victor Albeck",
+  "lat": 56.1670394,
+  "lon": 10.205947,
+  "kind": "memorial",
+  "edited": "2025-06-26",
+  "tags": {
+   "memorial": "grave"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/11038599260",
+  "name": "Stigning og fald",
+  "lat": 56.168893,
+  "lon": 10.1986493,
+  "kind": "sculpture",
+  "edited": "2025-04-19",
+  "tags": {
+   "artist_name": "Erik Heide",
+   "artwork_type": "sculpture",
+   "start_date": "2001"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/11040033466",
+  "name": "Marathonløberen",
+  "lat": 56.1333366,
+  "lon": 10.1960875,
+  "kind": "sculpture",
+  "edited": "2024-11-27",
+  "tags": {
+   "artist_name": "Viggo Jarl",
+   "artwork_type": "sculpture"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/11053456815",
+  "name": "Haven",
+  "lat": 56.1543071,
+  "lon": 10.2092669,
+  "kind": "place_of_worship",
+  "edited": "2023-07-18",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://haven-aarhus.dk/",
+  "guide": null
+ },
+ {
+  "id": "node/11061916534",
+  "name": "Skraberen",
+  "lat": 56.133062,
+  "lon": 10.196393,
+  "kind": "statue",
+  "edited": "2026-08-25",
+  "tags": {
+   "artwork_type": "statue"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/11061922199",
+  "name": "En Milepæl",
+  "lat": 56.1264972,
+  "lon": 10.1985568,
+  "kind": "sculpture",
+  "edited": "2024-11-27",
+  "tags": {
+   "artist_name": "Inge-Lise Koefoed",
+   "artwork_type": "sculpture"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/11061926486",
+  "name": "Knælende dreng",
+  "lat": 56.1266717,
+  "lon": 10.2044761,
+  "kind": "sculpture",
+  "edited": "2024-11-27",
+  "tags": {
+   "artist_name": "Hanne Varming",
+   "artwork_type": "sculpture"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/11061928735",
+  "name": "Konfutze møder H.C. Andersen",
+  "lat": 56.12829,
+  "lon": 10.201161,
+  "kind": "sculpture",
+  "edited": "2024-11-27",
+  "tags": {
+   "artist_name": "Xia Dewu og Bjørn Nørgaard",
+   "artwork_type": "sculpture"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/11061928950",
+  "name": "Tête-à-tête",
+  "lat": 56.1267917,
+  "lon": 10.199625,
+  "kind": "sculpture",
+  "edited": "2024-11-27",
+  "tags": {
+   "artist_name": "Poul Isbak",
+   "artwork_type": "sculpture"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/11061932747",
+  "name": "Le Grand Couple",
+  "lat": 56.1264304,
+  "lon": 10.1990208,
+  "kind": "sculpture",
+  "edited": "2024-11-27",
+  "tags": {
+   "artist_name": "Henri Etienne-Martin",
+   "artwork_type": "sculpture"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/11061949606",
+  "name": "Stele",
+  "lat": 56.1265362,
+  "lon": 10.1996803,
+  "kind": "sculpture",
+  "edited": "2023-12-17",
+  "tags": {
+   "artist_name": "Per Kirkeby",
+   "artwork_type": "sculpture"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/11061953069",
+  "name": "Åbent Hjerte",
+  "lat": 56.1266715,
+  "lon": 10.2010721,
+  "kind": "sculpture",
+  "edited": "2024-11-27",
+  "tags": {
+   "artist_name": "H.K.H. Prinsgemalen",
+   "artwork_type": "sculpture"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/11096608858",
+  "name": "Christian Jacobsen Drakensberg",
+  "lat": 56.1547376,
+  "lon": 10.2093597,
+  "kind": "memorial",
+  "edited": "2023-08-07",
+  "tags": {
+   "memorial": "plaque"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/11111669944",
+  "name": "Blå Kors Genbrug",
+  "lat": 56.1711481,
+  "lon": 10.1862696,
+  "kind": "second_hand",
+  "edited": "2026-04-30",
+  "tags": {},
+  "hours": "Sa 10:00-14:00; Mo-Th 11:00-17:00; Fr 11:00-16:00",
+  "hoursFrom": "OpenStreetMap",
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/11121775494",
+  "name": "PopCultGang",
+  "lat": 56.1601009,
+  "lon": 10.2086543,
+  "kind": "second_hand",
+  "edited": "2025-02-02",
+  "tags": {
+   "wheelchair": "no"
+  },
+  "hours": "Mo-Fr 11:00-17:30; Sa 11:00-16:00",
+  "hoursFrom": "OpenStreetMap",
+  "website": "https://popcultgang.dk/",
+  "guide": null
+ },
+ {
+  "id": "node/11229896778",
+  "name": "Børneloppen",
+  "lat": 56.1810008,
+  "lon": 10.09803,
+  "kind": "second_hand",
+  "edited": "2026-09-30",
+  "tags": {},
+  "hours": "Mo-Fr 10:00-19:00; Sa, Su 10:00-17:00",
+  "hoursFrom": "OpenStreetMap",
+  "website": "https://www.boerneloppen.dk",
+  "guide": null
+ },
+ {
+  "id": "node/11248519227",
+  "name": "ARoS Shoppen",
+  "lat": 56.1539896,
+  "lon": 10.1997598,
+  "kind": "gift",
+  "edited": "2025-08-05",
+  "tags": {
+   "wheelchair": "yes"
+  },
+  "hours": "Mo off; Tu-Fr 10:00-21:00; Sa-Su 10:00-17:00",
+  "hoursFrom": "OpenStreetMap",
+  "website": "https://www.aros.dk/da/besoeg/aros-shoppen/",
+  "guide": null
+ },
+ {
+  "id": "node/11248977186",
+  "name": "PureGym",
+  "lat": 56.1526562,
+  "lon": 10.1967074,
+  "kind": "fitness_centre",
+  "edited": "2025-09-13",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://www.puregym.dk/find-center/aarhus-c-scandinavian",
+  "guide": null
+ },
+ {
+  "id": "node/11248977189",
+  "name": "YO Studios",
+  "lat": 56.1527868,
+  "lon": 10.1959065,
+  "kind": "fitness_centre",
+  "edited": "2023-10-09",
+  "tags": {
+   "sport": "yoga"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://www.yostudios.dk",
+  "guide": null
+ },
+ {
+  "id": "node/11251464670",
+  "name": "Fitness X",
+  "lat": 56.1530012,
+  "lon": 10.2062336,
+  "kind": "fitness_centre",
+  "edited": "2026-09-27",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/11251578936",
+  "name": "Rules Boxing Club",
+  "lat": 56.152668,
+  "lon": 10.196606,
+  "kind": "fitness_centre",
+  "edited": "2023-10-10",
+  "tags": {
+   "sport": "boxing"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://rulesboxingclub.com",
+  "guide": null
+ },
+ {
+  "id": "node/11264015841",
+  "name": "The Bird",
+  "lat": 56.1550359,
+  "lon": 10.1932668,
+  "kind": "sculpture",
+  "edited": "2025-09-16",
+  "tags": {
+   "artist_name": "Mehdi Yarmohammadi",
+   "artwork_type": "sculpture",
+   "description": "From the 2011 Sculpture by the Sea exhibition",
+   "wheelchair": "limited"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/11266139288",
+  "name": "Spinchy",
+  "lat": 56.159026,
+  "lon": 10.2081035,
+  "kind": "coffee",
+  "edited": "2026-08-02",
+  "tags": {
+   "wheelchair": "no"
+  },
+  "hours": "Mo-Fr 10:00-18:00; Sa 10:00-16:00",
+  "hoursFrom": "OpenStreetMap",
+  "website": "https://spinchy.com",
+  "guide": null
+ },
+ {
+  "id": "node/11274919461",
+  "name": "Fitness X",
+  "lat": 56.1636417,
+  "lon": 10.2105597,
+  "kind": "fitness_centre",
+  "edited": "2023-10-19",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/11279798398",
+  "name": "Arktos",
+  "lat": 56.1668076,
+  "lon": 10.2055091,
+  "kind": "sculpture",
+  "edited": "2025-05-02",
+  "tags": {
+   "artist_name": "Thorbjørn Laustens",
+   "artwork_type": "sculpture",
+   "description": "Den skråtstillede trekant monteret på den lodrette del, har en hældning på 56,2 grader, hvilket er Auditoriehusets præcise geografiske placering."
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/11293381364",
+  "name": "Lauras Håndplukket",
+  "lat": 56.1613456,
+  "lon": 10.20365,
+  "kind": "second_hand",
+  "edited": "2023-10-27",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/11300294816",
+  "name": "Grisk",
+  "lat": 56.149834,
+  "lon": 10.1963527,
+  "kind": "mural",
+  "edited": "2026-12-05",
+  "tags": {
+   "artist_name": "Peter Birk",
+   "artwork_type": "mural"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/11300294817",
+  "name": "David Bowie",
+  "lat": 56.1499484,
+  "lon": 10.1964553,
+  "kind": "mural",
+  "edited": "2026-12-05",
+  "tags": {
+   "artist_name": "Jesper Kikkenborg",
+   "artwork_type": "mural"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/11303960500",
+  "name": "Fugle",
+  "lat": 56.1561195,
+  "lon": 10.2064113,
+  "kind": "mural",
+  "edited": "2026-04-28",
+  "tags": {
+   "artist_name": "Mikkel T. Jessen",
+   "artwork_type": "mural"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/11303960501",
+  "name": "Drømmen om det gode liv i byen",
+  "lat": 56.1625175,
+  "lon": 10.2066138,
+  "kind": "mural",
+  "edited": "2024-11-27",
+  "tags": {
+   "artist_name": "Thomas Kruse",
+   "artwork_type": "mural"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/11303960502",
+  "name": "Learning",
+  "lat": 56.1592159,
+  "lon": 10.2089239,
+  "kind": "mural",
+  "edited": "2025-07-20",
+  "tags": {
+   "artist_name": "Millo",
+   "artwork_type": "mural",
+   "description:en": "Interpretation of UN Sustainable Development Goal 8: Decent work and economic growth.",
+   "description": "Værket tager afsæt i FN's verdensmål nr. 8: Anstændige jobs og økonomisk vækst.",
+   "start_date": "2024"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/11324080993",
+  "name": "ACT Gym",
+  "lat": 56.1524395,
+  "lon": 10.1768158,
+  "kind": "fitness_centre",
+  "edited": "2023-11-05",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://actgym.dk/",
+  "guide": null
+ },
+ {
+  "id": "node/11328063393",
+  "name": "Djævlerokke",
+  "lat": 56.154852,
+  "lon": 10.206859,
+  "kind": "mural",
+  "edited": "2026-04-23",
+  "tags": {
+   "artist_name": "Eske Touborg",
+   "artwork_type": "mural",
+   "start_date": "2024"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/11366394213",
+  "name": "The Same for Everyone",
+  "lat": 56.150934,
+  "lon": 10.213928,
+  "kind": "sculpture",
+  "edited": "2023-11-21",
+  "tags": {
+   "artist_name": "Nathan Coley",
+   "artwork_type": "sculpture"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/11417863226",
+  "name": "Adam Kadmon",
+  "lat": 56.1582019,
+  "lon": 10.2083526,
+  "kind": "statue",
+  "edited": "2023-12-14",
+  "tags": {
+   "artist_name": "Christian Lemmertz",
+   "artwork_type": "statue",
+   "start_date": "2000"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/11586736010",
+  "name": "Fontænen på Frue Kirkeplads",
+  "lat": 56.1577586,
+  "lon": 10.2046736,
+  "kind": "fountain",
+  "edited": "2024-02-05",
+  "tags": {
+   "artist_name": "Jens-Flemming Sørensen",
+   "start_date": "1979"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/11644822843",
+  "name": "Gavefabrikken Aarhus - Showroom",
+  "lat": 56.188414,
+  "lon": 10.188444,
+  "kind": "gift",
+  "edited": "2024-02-20",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/11816526433",
+  "name": "Overcast",
+  "lat": 56.1507896,
+  "lon": 10.2000327,
+  "kind": "mural",
+  "edited": "2024-06-25",
+  "tags": {
+   "artist_name": "Bogdan Scutaru",
+   "artwork_type": "mural",
+   "description:en": "Interpretation of UN Sustainable Development Goal 15: Life on Land.",
+   "description": "Værket tager afsæt i FN's verdensmål nr. 15: Livet på land.",
+   "start_date": "2024"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/11825689756",
+  "name": "Faucet of life",
+  "lat": 56.1528043,
+  "lon": 10.211989,
+  "kind": "mural",
+  "edited": "2024-06-04",
+  "tags": {
+   "artist_name": "Ron Muralist",
+   "artwork_type": "mural",
+   "description:en": "Interpretation of UN Sustainable Development Goal 6: Clean water and sanitation..",
+   "description": "Værket tager afsæt i FN's verdensmål nr. 6: Rent vand og sanitet.",
+   "start_date": "2024"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/11835768491",
+  "name": "Bruuns Antikvariat",
+  "lat": 56.1730506,
+  "lon": 10.2157172,
+  "kind": "books",
+  "edited": "2026-06-23",
+  "tags": {},
+  "hours": "Tu,We,Fr 12:00-16:00; Th 12:00-17:30",
+  "hoursFrom": "OpenStreetMap",
+  "website": "https://bruunsantikvariat.dk",
+  "guide": null
+ },
+ {
+  "id": "node/11901809247",
+  "name": "Right Through My Fingers",
+  "lat": 56.1526435,
+  "lon": 10.2124751,
+  "kind": "mural",
+  "edited": "2024-05-13",
+  "tags": {
+   "artist_name": "BKFOXX",
+   "artwork_type": "mural",
+   "description:en": "Interpretation of UN Sustainable Development Goal 6: Clean water and sanitation..",
+   "description": "Værket tager afsæt i FN's verdensmål nr. 14: Livet i havet",
+   "start_date": "2024"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/11909350522",
+  "name": "Fra vugge til grav",
+  "lat": 56.1483573,
+  "lon": 10.2057582,
+  "kind": "mural",
+  "edited": "2026-04-29",
+  "tags": {
+   "artist_name": "Eske Touborg",
+   "artwork_type": "mural",
+   "start_date": "2024"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/11916263762",
+  "name": "Life on the edge",
+  "lat": 56.155251,
+  "lon": 10.205747,
+  "kind": "mural",
+  "edited": "2024-06-04",
+  "tags": {
+   "artist_name": "Youri Cansell aka Mantra",
+   "artwork_type": "mural",
+   "description:en": "Interpretation of UN Sustainable Development Goal 10: Reduce inequality between countries.",
+   "description": "Værket tager afsæt i FN's verdensmål nr. 10: Reducer ulighed mellem lande."
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/11918244686",
+  "name": "Fra jord til bord",
+  "lat": 56.1594323,
+  "lon": 10.2105439,
+  "kind": "mural",
+  "edited": "2024-05-20",
+  "tags": {
+   "artist_name": "malakkai",
+   "artwork_type": "mural",
+   "description:en": "Interpretation of UN Sustainable Development Goal 12: Responsible Consumption and Production",
+   "description": "Værket tager afsæt i FN's verdensmål nr. 12: Ansvarlig forbrug og produktion.",
+   "start_date": "2024"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/11918295460",
+  "name": "Vitality",
+  "lat": 56.1576009,
+  "lon": 10.2053612,
+  "kind": "mural",
+  "edited": "2024-06-04",
+  "tags": {
+   "artist_name": "Marat Morik",
+   "artwork_type": "mural",
+   "description:en": "Interpretation of UN Sustainable Development Goal 3: Good health and well-being.",
+   "description": "Værket tager afsæt i FN's verdensmål nr. 3: Sundhed og trivsel.",
+   "start_date": "2024"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/11922966217",
+  "name": "LOOP Fitness",
+  "lat": 56.126042,
+  "lon": 10.1570305,
+  "kind": "fitness_centre",
+  "edited": "2026-12-01",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/11942513459",
+  "name": "Deja Vu",
+  "lat": 56.1564356,
+  "lon": 10.2014499,
+  "kind": "mural",
+  "edited": "2025-03-12",
+  "tags": {
+   "artist_name": "Cristian Blanxer",
+   "artwork_type": "mural",
+   "description:en": "Interpretation of UN Sustainable Development Goal 9: Industry, Innovation, and Infrastructure.",
+   "description": "Værket tager afsæt i FN's verdensmål nr. 9: Industri, innovation og infrastuktur.",
+   "start_date": "2024"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/11958110969",
+  "name": "Fitness X",
+  "lat": 56.1092407,
+  "lon": 10.0782882,
+  "kind": "fitness_centre",
+  "edited": "2024-06-05",
+  "tags": {},
+  "hours": "Mo-Fr 05:00-22:00; Sa-Su 07:00-22:00",
+  "hoursFrom": "OpenStreetMap",
+  "website": "https://fitnessx.dk/fitness/fitness-aarhus/fitness-aarhus-hasselager-kolt-ostervej-25/",
+  "guide": null
+ },
+ {
+  "id": "node/11977695519",
+  "name": "The white circle",
+  "lat": 56.1588412,
+  "lon": 10.2122746,
+  "kind": "mural",
+  "edited": "2024-06-13",
+  "tags": {
+   "artist_name": "David de la Mano",
+   "artwork_type": "mural",
+   "description:en": "Interpretation of UN Sustainable Development Goal 7: Affordable and Clean Energy.",
+   "description": "Værket tager afsæt i FN's verdensmål nr. 7: Bæredygtig energi.",
+   "start_date": "2024"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/11985864827",
+  "name": "The flight of the swallow",
+  "lat": 56.1565595,
+  "lon": 10.2019408,
+  "kind": "mural",
+  "edited": "2024-06-25",
+  "tags": {
+   "artist_name": "Jade Rivera",
+   "artwork_type": "mural",
+   "description:en": "Interpretation of UN Sustainable Development Goal 4: Quality Education",
+   "description": "Værket tager afsæt i FN's verdensmål nr. 4: Kvalitetsuddannelse.",
+   "start_date": "2024"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/11987956716",
+  "name": "Let us in",
+  "lat": 56.1570918,
+  "lon": 10.2126039,
+  "kind": "mural",
+  "edited": "2026-04-23",
+  "tags": {
+   "artist_name": "Hera",
+   "artwork_type": "mural",
+   "description:en": "Interpretation of UN Sustainable Development Goal 5: Gender equality",
+   "description": "Værket tager afsæt i FN's verdensmål nr. 5: Ligestilling mellem kønnene",
+   "start_date": "2024"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/11990121211",
+  "name": "Shared seas",
+  "lat": 56.1527344,
+  "lon": 10.2087257,
+  "kind": "mural",
+  "edited": "2024-06-25",
+  "tags": {
+   "artist_name": "Mariana Santos",
+   "artwork_type": "mural",
+   "description:en": "Interpretation of UN Sustainable Development Goal 1: No Poverty",
+   "description": "Værket tager afsæt i FN's verdensmål nr. 1: Afskaf fattigdom",
+   "start_date": "2024"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/11990130578",
+  "name": "Untitled",
+  "lat": 56.1598273,
+  "lon": 10.2031702,
+  "kind": "mural",
+  "edited": "2026-04-23",
+  "tags": {
+   "artist_name": "Axel Void",
+   "artwork_type": "mural",
+   "description:en": "Interpretation of UN Sustainable Development Goal 2: Zero hunger",
+   "description": "Værket tager afsæt i FN's verdensmål nr. 82: Stop sult",
+   "start_date": "2024"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/12009953437",
+  "name": "The Arches of Peace",
+  "lat": 56.1585507,
+  "lon": 10.2026831,
+  "kind": "mural",
+  "edited": "2025-03-13",
+  "tags": {
+   "artist_name": "Monkey Bird Crew",
+   "artwork_type": "mural",
+   "description:en": "Interpretation of UN Sustainable Development Goal 16: Peace, justice and  strong institutions",
+   "description": "Værket tager afsæt i FN's verdensmål nr. 16: Fred, retfærdighed og stærke institutioner.",
+   "start_date": "2024"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/12042298812",
+  "name": "Kristensamfundet",
+  "lat": 56.1759581,
+  "lon": 10.2004991,
+  "kind": "place_of_worship",
+  "edited": "2026-09-24",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/12046459902",
+  "name": "Mirror",
+  "lat": 56.1564221,
+  "lon": 10.2119957,
+  "kind": "mural",
+  "edited": "2026-04-22",
+  "tags": {
+   "artist_name": "Fintan Magee",
+   "artwork_type": "mural",
+   "description:en": "Interpretation of UN Sustainable Development Goal 13: Climate action",
+   "description": "Værket tager afsæt i FN's verdensmål nr. 13: Klimaindsats"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/12057724045",
+  "name": "Legendegavlen",
+  "lat": 56.1488076,
+  "lon": 10.2019206,
+  "kind": "mural",
+  "edited": "2024-11-27",
+  "tags": {
+   "artist_name": "Eske Touborg",
+   "artwork_type": "mural",
+   "start_date": "2024"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/12063608550",
+  "name": "Ole Rømer",
+  "lat": 56.1566281,
+  "lon": 10.2116852,
+  "kind": "memorial",
+  "edited": "2025-04-21",
+  "tags": {
+   "memorial": "plaque"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/12099160458",
+  "name": "Sejl i Havn",
+  "lat": 56.1521612,
+  "lon": 10.2136711,
+  "kind": "sculpture",
+  "edited": "2025-03-21",
+  "tags": {
+   "artist_name": "Erik Heide",
+   "artwork_type": "sculpture"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/12125204096",
+  "name": "Livstræet",
+  "lat": 56.2385495,
+  "lon": 10.0859366,
+  "kind": "sculpture",
+  "edited": "2024-08-21",
+  "tags": {
+   "artist_name": "Magnus Krogh Andersen",
+   "artwork_type": "sculpture",
+   "start_date": "2004"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://favrskov.dk/borger/oplevelser-i-natur-og-kultur/udendoers-kunst-i-favrskov/magnusstenen-og-livstraeet",
+  "guide": null
+ },
+ {
+  "id": "node/12151793411",
+  "name": "Takenow",
+  "lat": 56.2108551,
+  "lon": 10.2794113,
+  "kind": "second_hand",
+  "edited": "2026-12-13",
+  "tags": {},
+  "hours": "Mo-Fr 10:00-18:00; Sa-Su 10:00-17:00",
+  "hoursFrom": "OpenStreetMap",
+  "website": "https://takenow.dk/ega/",
+  "guide": null
+ },
+ {
+  "id": "node/12194943720",
+  "name": "Det skal nok bliver rart i gaden",
+  "lat": 56.1609468,
+  "lon": 10.2085155,
+  "kind": "mural",
+  "edited": "2026-07-14",
+  "tags": {
+   "artist_name": "Ulrik Myrtue",
+   "artwork_type": "mural"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/12212505908",
+  "name": "Yogastudiet",
+  "lat": 56.2180976,
+  "lon": 10.2930571,
+  "kind": "fitness_centre",
+  "edited": "2026-04-17",
+  "tags": {
+   "sport": "yoga"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/1233003166",
+  "name": "Bog & idé",
+  "lat": 56.1550397,
+  "lon": 10.2070832,
+  "kind": "books",
+  "edited": "2025-04-06",
+  "tags": {
+   "wheelchair": "yes"
+  },
+  "hours": "Mo-Th 09:30-18:00; Fr 09:30-19:00; Sa 09:30-17:00; Su 11:00-16:00",
+  "hoursFrom": "OpenStreetMap",
+  "website": "https://www.bog-ide.dk",
+  "guide": null
+ },
+ {
+  "id": "node/12337046229",
+  "name": "Hinnerup Fitness",
+  "lat": 56.2481184,
+  "lon": 10.0721617,
+  "kind": "fitness_centre",
+  "edited": "2024-11-13",
+  "tags": {},
+  "hours": "Mo-Su 05:00-23:00",
+  "hoursFrom": "OpenStreetMap",
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/1241692865",
+  "name": "Oktober",
+  "lat": 56.1643255,
+  "lon": 10.2012155,
+  "kind": "books",
+  "edited": "2023-10-18",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": "http://www.oktobernet.dk/",
+  "guide": null
+ },
+ {
+  "id": "node/12417367330",
+  "name": "Refashion Factory",
+  "lat": 56.1584111,
+  "lon": 10.2104524,
+  "kind": "second_hand",
+  "edited": "2024-12-12",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://refashionfactory.com/",
+  "guide": null
+ },
+ {
+  "id": "node/12419048269",
+  "name": "Loop",
+  "lat": 56.2311896,
+  "lon": 10.2412375,
+  "kind": "fitness_centre",
+  "edited": "2024-12-13",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/12461566703",
+  "name": "Careful",
+  "lat": 56.1538776,
+  "lon": 10.2089289,
+  "kind": "mural",
+  "edited": "2024-12-29",
+  "tags": {
+   "artist_name": "Esker Touborg",
+   "artwork_type": "mural",
+   "start_date": "2022"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/12508936079",
+  "name": "Sapienta",
+  "lat": 56.1897497,
+  "lon": 10.1680158,
+  "kind": "sculpture",
+  "edited": "2025-01-17",
+  "tags": {
+   "artist_name": "Bjørn Nørgaard",
+   "artwork_type": "sculpture"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/12543965001",
+  "name": "Reshoppit.dk",
+  "lat": 56.156035,
+  "lon": 10.1809287,
+  "kind": "second_hand",
+  "edited": "2026-12-17",
+  "tags": {},
+  "hours": "Mo-Fr 10:00-18:00; Sa-Su 10:00-17:00",
+  "hoursFrom": "OpenStreetMap",
+  "website": "https://reshoppit.dk/",
+  "guide": null
+ },
+ {
+  "id": "node/12559011205",
+  "name": "Sorg Er Kærlighed Som Består",
+  "lat": 56.1481429,
+  "lon": 10.197726,
+  "kind": "mural",
+  "edited": "2026-04-27",
+  "tags": {
+   "artwork_type": "mural"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/12663543015",
+  "name": "Mor med legende barn",
+  "lat": 56.1515862,
+  "lon": 10.1975574,
+  "kind": "statue",
+  "edited": "2025-04-15",
+  "tags": {
+   "artist_name": "Valdemar Foersom Hegndal",
+   "artwork_type": "statue"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/12686770284",
+  "name": "Objekt",
+  "lat": 56.1618565,
+  "lon": 10.2108155,
+  "kind": "sculpture",
+  "edited": "2025-06-17",
+  "tags": {
+   "artist_name": "Ole Marcussen",
+   "artwork_type": "sculpture",
+   "description": "Århus Å's bugtede forløb ud mod havet.",
+   "start_date": "1987"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/12698453257",
+  "name": "New Ark",
+  "lat": 56.1533452,
+  "lon": 10.1923324,
+  "kind": "installation",
+  "edited": "2025-03-25",
+  "tags": {
+   "artist_name": "Simon Strøyer, Tideland Studio, Rasmus Romme Brick Maabjerg, Rumgehør Studio, Ajarose Stinee Solvild",
+   "artwork_type": "installation",
+   "start_date": "2023"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/12745370788",
+  "name": "Klostertorv Boogie Woogie",
+  "lat": 56.1584039,
+  "lon": 10.205673,
+  "kind": "sculpture",
+  "edited": "2026-05-30",
+  "tags": {
+   "artist_name": "Ruth Campau",
+   "artwork_type": "sculpture"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/12749378661",
+  "name": "Niels Jensen",
+  "lat": 56.1694931,
+  "lon": 10.1999938,
+  "kind": "memorial",
+  "edited": "2025-09-27",
+  "tags": {
+   "artist_name": "Valdemar Foersom Hegndals",
+   "memorial": "plaque"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/12749412506",
+  "name": "Karl Verner",
+  "lat": 56.1576114,
+  "lon": 10.2059667,
+  "kind": "memorial",
+  "edited": "2025-04-12",
+  "tags": {
+   "memorial": "plaque"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/12752346299",
+  "name": "Mikrolit",
+  "lat": 56.1725716,
+  "lon": 10.2167522,
+  "kind": "books",
+  "edited": "2026-05-04",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://www.forlagetsilkefyret.dk/mikrolit",
+  "guide": null
+ },
+ {
+  "id": "node/12762181960",
+  "name": "Dansk Design Atelier",
+  "lat": 56.158384,
+  "lon": 10.208336,
+  "kind": "art",
+  "edited": "2025-04-17",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/12766573869",
+  "name": "Videnskabernes Træ",
+  "lat": 56.1708359,
+  "lon": 10.2008689,
+  "kind": "artwork",
+  "edited": "2025-04-18",
+  "tags": {
+   "artist_name": "Olaf Stæhr-Nielsen",
+   "artwork_type": "tilework"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/12766593894",
+  "name": "Fredsgavl",
+  "lat": 56.1621518,
+  "lon": 10.2050809,
+  "kind": "mural",
+  "edited": "2026-07-05",
+  "tags": {
+   "artist_name": "Thomas Kruse",
+   "artwork_type": "mural",
+   "start_date": "1985"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/12766630129",
+  "name": "Nada",
+  "lat": 56.1639363,
+  "lon": 10.210144,
+  "kind": "mural",
+  "edited": "2025-04-18",
+  "tags": {
+   "artist_name": "Frida Stiil Vium",
+   "artwork_type": "mural"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/12766663455",
+  "name": "Århus er en træt, gammel elefant",
+  "lat": 56.1496681,
+  "lon": 10.195831,
+  "kind": "mural",
+  "edited": "2026-12-05",
+  "tags": {
+   "artist_name": "Kristian Nordentoft, Magnus Damgaard",
+   "artwork_type": "mural",
+   "start_date": "2007"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/12769195958",
+  "name": "Don't look back in anger",
+  "lat": 56.1595503,
+  "lon": 10.2070188,
+  "kind": "mural",
+  "edited": "2025-04-19",
+  "tags": {
+   "artist_name": "Hendrik Beikirch",
+   "artwork_type": "mural"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/12770863549",
+  "name": "Den store stav",
+  "lat": 56.1705885,
+  "lon": 10.199456,
+  "kind": "sculpture",
+  "edited": "2025-04-20",
+  "tags": {
+   "artist_name": "Erik Heide",
+   "artwork_type": "sculpture",
+   "start_date": "2003"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/12772175026",
+  "name": "Nicolai Frederik Severin Grundtvig",
+  "lat": 56.1568846,
+  "lon": 10.2116909,
+  "kind": "memorial",
+  "edited": "2025-04-21",
+  "tags": {
+   "memorial": "plaque"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/12772190609",
+  "name": "August Krogh",
+  "lat": 56.156672,
+  "lon": 10.2116098,
+  "kind": "memorial",
+  "edited": "2025-04-21",
+  "tags": {
+   "memorial": "plaque"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/12772194502",
+  "name": "Ole Worm",
+  "lat": 56.1567548,
+  "lon": 10.2116413,
+  "kind": "memorial",
+  "edited": "2025-04-21",
+  "tags": {
+   "memorial": "plaque"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/12775806816",
+  "name": "Faldne studenter fra Aarhus Universitet (1939–1945)",
+  "lat": 56.1707291,
+  "lon": 10.2003304,
+  "kind": "memorial",
+  "edited": "2025-04-22",
+  "tags": {
+   "memorial": "plaque"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/12797915256",
+  "name": "Indsigt",
+  "lat": 56.1628993,
+  "lon": 10.2100008,
+  "kind": "sculpture",
+  "edited": "2025-04-29",
+  "tags": {
+   "artist_name": "Magnus Krogh Andersen",
+   "artwork_type": "sculpture",
+   "description": "Skænket af Altinex AS"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/12814153352",
+  "name": "Fugl fugl",
+  "lat": 56.1900793,
+  "lon": 10.1735586,
+  "kind": "sculpture",
+  "edited": "2025-05-06",
+  "tags": {
+   "artist_name": "Erik Heide",
+   "artwork_type": "sculpture"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/12818958987",
+  "name": "På Kanten",
+  "lat": 56.1573472,
+  "lon": 10.211181,
+  "kind": "statue",
+  "edited": "2025-05-08",
+  "tags": {
+   "artist_name": "Gudrun Steen-Andersen",
+   "artwork_type": "statue"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/12818973888",
+  "name": "The Serpentine Tunnel",
+  "lat": 56.1626842,
+  "lon": 10.1968037,
+  "kind": "installation",
+  "edited": "2025-05-08",
+  "tags": {
+   "artist_name": "Muto Muto Aps",
+   "artwork_type": "installation",
+   "description": "Sensordrevet lysinstallation som giver dynamisk pulserende effekt"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/12818994803",
+  "name": "Mermaid",
+  "lat": 56.157495,
+  "lon": 10.210035,
+  "kind": "statue",
+  "edited": "2025-05-08",
+  "tags": {
+   "artist_name": "Hans Krull",
+   "artwork_type": "statue"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/12818994804",
+  "name": "The Devil Game",
+  "lat": 56.157528,
+  "lon": 10.2100507,
+  "kind": "statue",
+  "edited": "2025-05-08",
+  "tags": {
+   "artist_name": "Hans Krull",
+   "artwork_type": "statue"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/12818994805",
+  "name": "The Recipient",
+  "lat": 56.1574606,
+  "lon": 10.2100202,
+  "kind": "statue",
+  "edited": "2025-05-08",
+  "tags": {
+   "artist_name": "Hans Krull",
+   "artwork_type": "statue"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/12819000138",
+  "name": "Politihånd",
+  "lat": 56.1572899,
+  "lon": 10.2110428,
+  "kind": "sculpture",
+  "edited": "2025-06-25",
+  "tags": {
+   "artist_name": "Jette Vohlert",
+   "artwork_type": "sculpture"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/12822989573",
+  "name": "What the hell are YOU? What the hell ARE you?",
+  "lat": 56.1551321,
+  "lon": 10.2024007,
+  "kind": "statue",
+  "edited": "2025-05-09",
+  "tags": {
+   "artist_name": "Søren Thilo Funder, Dutch’n’Dutch",
+   "artwork_type": "statue"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/12823831879",
+  "name": "Brugtvare Terminalen ApS",
+  "lat": 56.1145462,
+  "lon": 10.1349318,
+  "kind": "second_hand",
+  "edited": "2025-05-11",
+  "tags": {},
+  "hours": "We-Fr 11:00-18:00; Sa,Su 10:00-16:00",
+  "hoursFrom": "OpenStreetMap",
+  "website": "https://brugtvareterminalen.dk/butikken/",
+  "guide": null
+ },
+ {
+  "id": "node/12828078802",
+  "name": "Makeover",
+  "lat": 56.1520209,
+  "lon": 10.1988512,
+  "kind": "installation",
+  "edited": "2025-05-11",
+  "tags": {
+   "artist_name": "Ekaterina Poliakova",
+   "artwork_type": "installation"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/12849693998",
+  "name": "Poco Loco Chocolatería",
+  "lat": 56.1447042,
+  "lon": 10.1891751,
+  "kind": "chocolate",
+  "edited": "2025-05-19",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/12875266934",
+  "name": "Odin",
+  "lat": 56.1417277,
+  "lon": 10.1641659,
+  "kind": "sculpture",
+  "edited": "2025-05-30",
+  "tags": {
+   "artwork_type": "sculpture"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/12892765568",
+  "name": "Nicolai chokolade",
+  "lat": 56.1582528,
+  "lon": 10.207052,
+  "kind": "chocolate",
+  "edited": "2025-06-06",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://nicolaichokolade.dk/",
+  "guide": null
+ },
+ {
+  "id": "node/12907595962",
+  "name": "PR Mønter",
+  "lat": 56.1498823,
+  "lon": 10.2033593,
+  "kind": "second_hand",
+  "edited": "2025-06-11",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://ebuy.dk/",
+  "guide": null
+ },
+ {
+  "id": "node/12921057272",
+  "name": "Chokoladepigerne",
+  "lat": 56.1591301,
+  "lon": 10.2068938,
+  "kind": "statue",
+  "edited": "2025-06-17",
+  "tags": {
+   "artwork_type": "statue",
+   "description": "Til minde om de kvindelige medarbejdere på Elvirasminde",
+   "memorial": "bust"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/12951684272",
+  "name": "Mathilde Fibiger",
+  "lat": 56.157415,
+  "lon": 10.211071,
+  "kind": "memorial",
+  "edited": "2025-06-25",
+  "tags": {
+   "memorial": "grave"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/12954656830",
+  "name": "Etude",
+  "lat": 56.1520162,
+  "lon": 10.2005514,
+  "kind": "statue",
+  "edited": "2025-06-27",
+  "tags": {
+   "artist_name": "Anker Hoffmann",
+   "artwork_type": "statue"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/12958781723",
+  "name": "Movement",
+  "lat": 56.1451325,
+  "lon": 10.1985796,
+  "kind": "sculpture",
+  "edited": "2025-06-28",
+  "tags": {
+   "artist_name": "Grethe Sørensen",
+   "artwork_type": "sculpture",
+   "start_date": "2016"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://www.grethesorensen.dk/frederiksbjerg-skole-exterioer.html",
+  "guide": null
+ },
+ {
+  "id": "node/1297439719",
+  "name": "Faraos Cigarer",
+  "lat": 56.1527176,
+  "lon": 10.2053022,
+  "kind": "books",
+  "edited": "2025-04-18",
+  "tags": {
+   "wheelchair": "limited"
+  },
+  "hours": "Mo-Fr 10:00-18:00; Sa-Su 10:00-16:00",
+  "hoursFrom": "OpenStreetMap",
+  "website": "https://www.faraos.dk",
+  "guide": null
+ },
+ {
+  "id": "node/12979986818",
+  "name": "Til minde om ofrende for 4. juli katastrofen 1944",
+  "lat": 56.152362,
+  "lon": 10.218206,
+  "kind": "memorial",
+  "edited": "2025-07-22",
+  "tags": {
+   "memorial": "plaque",
+   "start_date": "2025-07-04"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/12993999306",
+  "name": "Sommerfugleporten",
+  "lat": 56.1388816,
+  "lon": 10.1813866,
+  "kind": "mural",
+  "edited": "2025-07-11",
+  "tags": {
+   "artist_name": "Lisbeth Eugenenie Christensen",
+   "artwork_type": "mural",
+   "start_date": "2025"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/12995811203",
+  "name": "Jorden bærer dit aftryk",
+  "lat": 56.1597612,
+  "lon": 10.2059362,
+  "kind": "installation",
+  "edited": "2025-07-12",
+  "tags": {
+   "artist_name": "Astrid Gjesing",
+   "artwork_type": "installation"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/12995829734",
+  "name": "Af vand er du kommet",
+  "lat": 56.1560501,
+  "lon": 10.2085286,
+  "kind": "installation",
+  "edited": "2025-07-12",
+  "tags": {
+   "artist_name": "Astrid Gjesing",
+   "artwork_type": "installation"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/12998728680",
+  "name": "Ole Rømer minderelief",
+  "lat": 56.1518283,
+  "lon": 10.2031394,
+  "kind": "memorial",
+  "edited": "2025-07-14",
+  "tags": {
+   "memorial": "relief"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/13030592497",
+  "name": "THEGYM Aarhus",
+  "lat": 56.1497988,
+  "lon": 10.1689593,
+  "kind": "fitness_centre",
+  "edited": "2025-07-27",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://thegymaarhus.dk/",
+  "guide": null
+ },
+ {
+  "id": "node/13076711009",
+  "name": "THESTUDIO Aarhus",
+  "lat": 56.1497921,
+  "lon": 10.1689231,
+  "kind": "fitness_centre",
+  "edited": "2025-08-17",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/13115822748",
+  "name": "Henri's Sten",
+  "lat": 56.1708746,
+  "lon": 10.1908079,
+  "kind": "memorial",
+  "edited": "2025-09-29",
+  "tags": {
+   "memorial": "plaque"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/13116689401",
+  "name": "Irisgalerie",
+  "lat": 56.1552509,
+  "lon": 10.2073193,
+  "kind": "art",
+  "edited": "2025-09-04",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/13163266065",
+  "name": "Warhammer",
+  "lat": 56.157711,
+  "lon": 10.2058973,
+  "kind": "games",
+  "edited": "2026-03-19",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/13165049758",
+  "name": "Digtsøjle",
+  "lat": 56.1703779,
+  "lon": 10.1996062,
+  "kind": "sculpture",
+  "edited": "2025-09-23",
+  "tags": {
+   "artist_name": "Toni Larsen",
+   "artwork_type": "sculpture",
+   "description": "Erhvervet med midler fra Ny Carlsbergsfondet 2014"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/13165329141",
+  "name": "Skjoldhøjbuen",
+  "lat": 56.1689592,
+  "lon": 10.1159498,
+  "kind": "sculpture",
+  "edited": "2025-09-23",
+  "tags": {
+   "artwork_type": "sculpture"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/13169390629",
+  "name": "Styrk",
+  "lat": 56.1720499,
+  "lon": 10.1899865,
+  "kind": "fitness_centre",
+  "edited": "2025-09-25",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/13250129736",
+  "name": "The Party Has Landed",
+  "lat": 56.1370372,
+  "lon": 10.2123464,
+  "kind": "sculpture",
+  "edited": "2025-11-09",
+  "tags": {
+   "artist_name": "Eske Touborg",
+   "artwork_type": "sculpture",
+   "start_date": "2025"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/13251448102",
+  "name": "Vandkunst",
+  "lat": 56.1652172,
+  "lon": 10.2030063,
+  "kind": "sculpture",
+  "edited": "2026-04-03",
+  "tags": {
+   "artist_name": "Jan Balling",
+   "artwork_type": "sculpture"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/13287833941",
+  "name": "Veri Center Boghandlen",
+  "lat": 56.1890778,
+  "lon": 10.2157022,
+  "kind": "books",
+  "edited": "2026-07-18",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/13291414658",
+  "name": "Ekko Monument",
+  "lat": 56.1400088,
+  "lon": 10.2074175,
+  "kind": "sculpture",
+  "edited": "2025-11-09",
+  "tags": {
+   "artist_name": "Karen Land Hansen",
+   "artwork_type": "sculpture"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/13317727399",
+  "name": "Improviseret orden og påvirkeligt stof",
+  "lat": 56.16849,
+  "lon": 10.205432,
+  "kind": "sculpture",
+  "edited": "2026-05-04",
+  "tags": {
+   "artist_name": "Pernille With Madsen",
+   "artwork_type": "sculpture",
+   "start_date": "2024"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/13368929762",
+  "name": "Industrigaarden",
+  "lat": 56.1589992,
+  "lon": 10.2120547,
+  "kind": "artwork",
+  "edited": "2025-12-11",
+  "tags": {
+   "artist_name": "Thomas Pålsson",
+   "artwork_type": "painting",
+   "start_date": "2021"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/13376222003",
+  "name": "Aarhus Vineyard",
+  "lat": 56.1683239,
+  "lon": 10.1909444,
+  "kind": "place_of_worship",
+  "edited": "2025-12-15",
+  "tags": {
+   "religion": "christian",
+   "wheelchair": "yes"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://aarhusvineyard.dk/gudstjenester/",
+  "guide": null
+ },
+ {
+  "id": "node/13482395743",
+  "name": "ICEFIT The Box",
+  "lat": 56.1508184,
+  "lon": 10.1668665,
+  "kind": "fitness_centre",
+  "edited": "2026-01-24",
+  "tags": {
+   "sport": "crossfit"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://icefitthebox.dk",
+  "guide": null
+ },
+ {
+  "id": "node/13505352427",
+  "name": "Friis Kaffe & Te no 2",
+  "lat": 56.1170854,
+  "lon": 10.2073162,
+  "kind": "coffee",
+  "edited": "2026-01-27",
+  "tags": {},
+  "hours": "Mo-Th 10:00-17:30; Fr 10:00-18:00; Sa 10:00-15:00; Su off",
+  "hoursFrom": "OpenStreetMap",
+  "website": "https://friiskaffeogte.dk/",
+  "guide": null
+ },
+ {
+  "id": "node/13620165967",
+  "name": "Den Svangre",
+  "lat": 56.1515611,
+  "lon": 10.2018365,
+  "kind": "statue",
+  "edited": "2026-03-05",
+  "tags": {
+   "artist_name": "Johannes Clausen Bjerg",
+   "artwork_type": "statue"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/13620189225",
+  "name": "Skulptur",
+  "lat": 56.1531679,
+  "lon": 10.199746,
+  "kind": "sculpture",
+  "edited": "2026-03-05",
+  "tags": {
+   "artist_name": "Erik Varming",
+   "artwork_type": "sculpture",
+   "start_date": "1984"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/13654103093",
+  "name": "iMusic",
+  "lat": 56.208855,
+  "lon": 10.2132966,
+  "kind": "music",
+  "edited": "2026-03-17",
+  "tags": {},
+  "hours": "Mo-Th 11:00-20:00; Fr 11:00-16:00; Sa 11:00-14:00",
+  "hoursFrom": "OpenStreetMap",
+  "website": "https://imusic.dk",
+  "guide": null
+ },
+ {
+  "id": "node/13696449311",
+  "name": "Morten Børup",
+  "lat": 56.1567154,
+  "lon": 10.2112893,
+  "kind": "memorial",
+  "edited": "2026-08-01",
+  "tags": {
+   "memorial": "war_memorial"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/13704002427",
+  "name": "Your Life's Circle",
+  "lat": 56.1553867,
+  "lon": 10.1996605,
+  "kind": "sculpture",
+  "edited": "2026-04-03",
+  "tags": {
+   "artist_name": "Jan Balling",
+   "artwork_type": "sculpture"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/13714373028",
+  "name": "Genforeningssten",
+  "lat": 56.1913852,
+  "lon": 10.2299735,
+  "kind": "memorial",
+  "edited": "2026-04-07",
+  "tags": {
+   "description": "To mindre sten: C IX -1864      C X -1920",
+   "memorial": "stone"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://graenseforeningen.dk/om-graenselandet/genforeningssten/risskov",
+  "guide": null
+ },
+ {
+  "id": "node/13714388874",
+  "name": "Genforeningssten",
+  "lat": 56.1694371,
+  "lon": 10.1615313,
+  "kind": "memorial",
+  "edited": "2026-04-07",
+  "tags": {
+   "memorial": "stone"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://graenseforeningen.dk/om-graenselandet/genforeningssten/hasle",
+  "guide": null
+ },
+ {
+  "id": "node/13714531733",
+  "name": "Genforeningssten",
+  "lat": 56.1585298,
+  "lon": 10.1925312,
+  "kind": "memorial",
+  "edited": "2026-04-07",
+  "tags": {
+   "memorial": "stone"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://graenseforeningen.dk/om-graenselandet/genforeningssten/den-gamle-aarhus",
+  "guide": null
+ },
+ {
+  "id": "node/13717918789",
+  "name": "DSB Centralværksted Mindesmærke",
+  "lat": 56.1493102,
+  "lon": 10.2067905,
+  "kind": "memorial",
+  "edited": "2026-04-09",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/13764038113",
+  "name": "The Crowd",
+  "lat": 56.1518258,
+  "lon": 10.214356,
+  "kind": "statue",
+  "edited": "2026-04-26",
+  "tags": {
+   "artist_name": "Jørgen Haugen Sørensen",
+   "artwork_type": "statue"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/13770529336",
+  "name": "1. Fuglen Pip ankommer til hovedbanegården",
+  "lat": 56.1505455,
+  "lon": 10.2046022,
+  "kind": "street_art",
+  "edited": "2026-09-12",
+  "tags": {
+   "artist_name": "Mikkel T. Jessen",
+   "artwork_type": "street_art",
+   "description": "Billede nr. 1 som er del af kunstrute for børn."
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/13770641251",
+  "name": "21. Fuglen Pip elsker kakao",
+  "lat": 56.1568562,
+  "lon": 10.206995,
+  "kind": "street_art",
+  "edited": "2026-04-28",
+  "tags": {
+   "artist_name": "Mikkel T. Jessen",
+   "artwork_type": "street_art",
+   "description": "Billede nr. 21 som del af kunstrute for børn."
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/13771193359",
+  "name": "Fabeldyr",
+  "lat": 56.1576351,
+  "lon": 10.2110006,
+  "kind": "artwork",
+  "edited": "2026-05-21",
+  "tags": {
+   "artist_name": "Ginette Wien",
+   "artwork_type": "tilework",
+   "start_date": "1999"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/13771658484",
+  "name": "20. Fuglen Pip vander planter",
+  "lat": 56.1574857,
+  "lon": 10.2074198,
+  "kind": "street_art",
+  "edited": "2026-04-28",
+  "tags": {
+   "artist_name": "Mikkel T. Jessen",
+   "artwork_type": "street_art",
+   "description": "Billede nr. 20 som er del af kunstrute for børn."
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/13771658485",
+  "name": "22. Fuglen Pip som skorstensfejer",
+  "lat": 56.156875,
+  "lon": 10.2068924,
+  "kind": "street_art",
+  "edited": "2026-04-28",
+  "tags": {
+   "artist_name": "Mikkel T. Jessen",
+   "artwork_type": "street_art",
+   "description": "Billede nr. 22 som er del af kunstrute for børn."
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/13771658486",
+  "name": "23. Fuglen Pip ved Busgaden",
+  "lat": 56.155753,
+  "lon": 10.2061552,
+  "kind": "street_art",
+  "edited": "2026-04-28",
+  "tags": {
+   "artist_name": "Mikkel T. Jessen",
+   "artwork_type": "street_art",
+   "description": "Billede nr. 23 som er del af kunstrute for børn."
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/13771658487",
+  "name": "24. Fuglen Pip med indkøbsvognen",
+  "lat": 56.154592,
+  "lon": 10.204477,
+  "kind": "street_art",
+  "edited": "2026-04-28",
+  "tags": {
+   "artist_name": "Mikkel T. Jessen",
+   "artwork_type": "street_art",
+   "description": "Billede nr. 24 som er del af kunstrute for børn."
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/13771658488",
+  "name": "25. Fuglen Pip og Kong Frederik",
+  "lat": 56.1543928,
+  "lon": 10.2040959,
+  "kind": "street_art",
+  "edited": "2026-04-28",
+  "tags": {
+   "artist_name": "Mikkel T. Jessen",
+   "artwork_type": "street_art",
+   "description": "Billede nr. 25 som er del af kunstrute for børn."
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/13771658489",
+  "name": "26. Fuglen Pip og væltepeter",
+  "lat": 56.1535849,
+  "lon": 10.2030985,
+  "kind": "street_art",
+  "edited": "2026-04-28",
+  "tags": {
+   "artist_name": "Mikkel T. Jessen",
+   "artwork_type": "street_art",
+   "description": "Billede nr. 26 som er del af kunstrute for børn."
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/13771658490",
+  "name": "27. Fuglen Pip på Rådhuspladsen",
+  "lat": 56.1531187,
+  "lon": 10.2027561,
+  "kind": "street_art",
+  "edited": "2026-04-28",
+  "tags": {
+   "artist_name": "Mikkel T. Jessen",
+   "artwork_type": "street_art",
+   "description": "Billede nr. 27 som er del af kunstrute for børn."
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/13771658491",
+  "name": "28. Fuglen Pip og de gamle fugle...",
+  "lat": 56.1529538,
+  "lon": 10.2035149,
+  "kind": "street_art",
+  "edited": "2026-04-28",
+  "tags": {
+   "artist_name": "Mikkel T. Jessen",
+   "artwork_type": "street_art",
+   "description": "Billede nr. 28 som er del af kunstrute for børn."
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/13771658492",
+  "name": "29. Fuglen Pip som vinduespudser",
+  "lat": 56.1525934,
+  "lon": 10.203586,
+  "kind": "street_art",
+  "edited": "2026-04-28",
+  "tags": {
+   "artist_name": "Mikkel T. Jessen",
+   "artwork_type": "street_art",
+   "description": "Billede nr. 29 som er del af kunstrute for børn."
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/13771658493",
+  "name": "30. Fuglen Pip er vendt hjem",
+  "lat": 56.1514338,
+  "lon": 10.2029925,
+  "kind": "street_art",
+  "edited": "2026-04-28",
+  "tags": {
+   "artist_name": "Mikkel T. Jessen",
+   "artwork_type": "street_art",
+   "description": "Billede nr. 30 som er del af kunstrute for børn."
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/13771675387",
+  "name": "2. Fuglen Pip ved starten af gågaden",
+  "lat": 56.1508359,
+  "lon": 10.2047986,
+  "kind": "street_art",
+  "edited": "2026-04-28",
+  "tags": {
+   "artist_name": "Mikkel T. Jessen",
+   "artwork_type": "street_art",
+   "description": "Billede nr. 2 som er del af kunstrute for børn."
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/13771675388",
+  "name": "3. Fuglen Pip på hjørnet af Rosenkrantzgade",
+  "lat": 56.1522645,
+  "lon": 10.2053109,
+  "kind": "street_art",
+  "edited": "2026-04-28",
+  "tags": {
+   "artist_name": "Mikkel T. Jessen",
+   "artwork_type": "street_art",
+   "description": "Billede nr. 3 som er del af kunstrute for børn."
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/13771675389",
+  "name": "4. Fuglen Pip på Sønder Allé",
+  "lat": 56.1529962,
+  "lon": 10.2055282,
+  "kind": "street_art",
+  "edited": "2026-04-28",
+  "tags": {
+   "artist_name": "Mikkel T. Jessen",
+   "artwork_type": "street_art",
+   "description": "Billede nr. 4 som er del af kunstrute for børn."
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/13771675390",
+  "name": "5. Fuglen Pip på Østergade",
+  "lat": 56.154259,
+  "lon": 10.206086,
+  "kind": "street_art",
+  "edited": "2026-04-28",
+  "tags": {
+   "artist_name": "Mikkel T. Jessen",
+   "artwork_type": "street_art",
+   "description": "Billede nr. 5 som er del af kunstrute for børn."
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/13771675391",
+  "name": "6. Fuglen Pip videre ned af Østergade",
+  "lat": 56.153915,
+  "lon": 10.2078014,
+  "kind": "street_art",
+  "edited": "2026-04-28",
+  "tags": {
+   "artist_name": "Mikkel T. Jessen",
+   "artwork_type": "street_art",
+   "description": "Billede nr. 6 som er del af kunstrute for børn."
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/13771675392",
+  "name": "7. Fuglen Pip og ægget",
+  "lat": 56.1537417,
+  "lon": 10.2085534,
+  "kind": "street_art",
+  "edited": "2026-04-28",
+  "tags": {
+   "artist_name": "Mikkel T. Jessen",
+   "artwork_type": "street_art",
+   "description": "Billede nr. 7 som er del af kunstrute for børn."
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/13771675393",
+  "name": "8. Fuglen Pip på Fredens Torv",
+  "lat": 56.1540721,
+  "lon": 10.2093514,
+  "kind": "street_art",
+  "edited": "2026-04-28",
+  "tags": {
+   "artist_name": "Mikkel T. Jessen",
+   "artwork_type": "street_art",
+   "description": "Billede nr. 8 som er del af kunstrute for børn."
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/13771675394",
+  "name": "9. Fuglen Pip videre på Fredens Torv",
+  "lat": 56.1541418,
+  "lon": 10.2097792,
+  "kind": "street_art",
+  "edited": "2026-04-28",
+  "tags": {
+   "artist_name": "Mikkel T. Jessen",
+   "artwork_type": "street_art",
+   "description": "Billede nr. 9 som er del af kunstrute for børn."
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/13771675395",
+  "name": "10. Fuglen Pip og Letbanen",
+  "lat": 56.1541003,
+  "lon": 10.2104745,
+  "kind": "street_art",
+  "edited": "2026-04-28",
+  "tags": {
+   "artist_name": "Mikkel T. Jessen",
+   "artwork_type": "street_art",
+   "description": "Billede nr. 10 som er del af kunstrute for børn."
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/13771675396",
+  "name": "11. Fuglen Pip ved Mindebrogade",
+  "lat": 56.1544029,
+  "lon": 10.2111629,
+  "kind": "street_art",
+  "edited": "2026-04-28",
+  "tags": {
+   "artist_name": "Mikkel T. Jessen",
+   "artwork_type": "street_art",
+   "description": "Billede nr. 11 som er del af kunstrute for børn."
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/13771675397",
+  "name": "12. Fuglen Pip ved Åboulevarden",
+  "lat": 56.155008,
+  "lon": 10.210505,
+  "kind": "street_art",
+  "edited": "2026-04-28",
+  "tags": {
+   "artist_name": "Mikkel T. Jessen",
+   "artwork_type": "street_art",
+   "description": "Billede nr. 12 som er del af kunstrute for børn."
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/13771675398",
+  "name": "13. Fuglen Pip og pigefuglen ved Fiskergade",
+  "lat": 56.1559037,
+  "lon": 10.2093664,
+  "kind": "street_art",
+  "edited": "2026-04-28",
+  "tags": {
+   "artist_name": "Mikkel T. Jessen",
+   "artwork_type": "street_art",
+   "description": "Billede nr. 13 som er del af kunstrute for børn."
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/13771675399",
+  "name": "14. Fuglen Pip på casino",
+  "lat": 56.1572499,
+  "lon": 10.2098315,
+  "kind": "street_art",
+  "edited": "2026-04-28",
+  "tags": {
+   "artist_name": "Mikkel T. Jessen",
+   "artwork_type": "street_art",
+   "description": "Billede nr. 14 som er del af kunstrute for børn."
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/13771675400",
+  "name": "15. Fuglen Pip og Hans Krull",
+  "lat": 56.1576451,
+  "lon": 10.2100558,
+  "kind": "street_art",
+  "edited": "2026-04-28",
+  "tags": {
+   "artist_name": "Mikkel T. Jessen",
+   "artwork_type": "street_art",
+   "description": "Billede nr. 15 som er del af kunstrute for børn."
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/13771696301",
+  "name": "16. Fuglen Pip på Hipsterhøjen",
+  "lat": 56.1585447,
+  "lon": 10.2107062,
+  "kind": "street_art",
+  "edited": "2026-04-28",
+  "tags": {
+   "artist_name": "Mikkel T. Jessen",
+   "artwork_type": "street_art",
+   "description": "Billede nr. 15 som er del af kunstrute for børn."
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/13771696302",
+  "name": "18. Fuglen Pip på Guldsmedegade",
+  "lat": 56.1587338,
+  "lon": 10.20768,
+  "kind": "street_art",
+  "edited": "2026-04-28",
+  "tags": {
+   "artist_name": "Mikkel T. Jessen",
+   "artwork_type": "street_art",
+   "description": "Billede nr. 18 som er del af kunstrute for børn."
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/13771696303",
+  "name": "19. Fuglen Pip som tiggermunk",
+  "lat": 56.1582793,
+  "lon": 10.2057367,
+  "kind": "street_art",
+  "edited": "2026-04-28",
+  "tags": {
+   "artist_name": "Mikkel T. Jessen",
+   "artwork_type": "street_art",
+   "description": "Billede nr. 19 som er del af kunstrute for børn."
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/13813519134",
+  "name": "The Garden in the Machine",
+  "lat": 56.1504241,
+  "lon": 10.2132282,
+  "kind": "installation",
+  "edited": "2026-05-10",
+  "tags": {
+   "artist_name": "Jesper Just",
+   "artwork_type": "installation"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://thegardeninthemachine.dk",
+  "guide": null
+ },
+ {
+  "id": "node/13857740230",
+  "name": "A Dandelion’s Odyssey",
+  "lat": 56.1677326,
+  "lon": 10.2094479,
+  "kind": "sculpture",
+  "edited": "2026-05-21",
+  "tags": {
+   "artist_name": "Maria Rubinke",
+   "artwork_type": "sculpture",
+   "start_date": "2026-05-21"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/13873466401",
+  "name": "Pigefigur",
+  "lat": 56.1656438,
+  "lon": 10.2161152,
+  "kind": "statue",
+  "edited": "2026-05-24",
+  "tags": {
+   "artist_name": "Ólöf Pálsdóttir",
+   "artwork_type": "statue",
+   "start_date": "1951"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/1389282307",
+  "name": "Rytterstenen",
+  "lat": 56.1707486,
+  "lon": 10.2057988,
+  "kind": "memorial",
+  "edited": "2019-03-17",
+  "tags": {
+   "memorial": "stone"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/14004293422",
+  "name": "Fram",
+  "lat": 56.1545987,
+  "lon": 10.1995013,
+  "kind": "sculpture",
+  "edited": "2026-08-01",
+  "tags": {
+   "artist_name": "Per Kirkeby",
+   "artwork_type": "sculpture",
+   "start_date": "2008"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/14014728438",
+  "name": "Aarhus Haandværkerforenings Stiftelse",
+  "lat": 56.1600767,
+  "lon": 10.2097218,
+  "kind": "memorial",
+  "edited": "2026-07-14",
+  "tags": {
+   "memorial": "plaque"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/14030501161",
+  "name": "Aarhus CrossFit Sydhavnen",
+  "lat": 56.1488384,
+  "lon": 10.2131732,
+  "kind": "fitness_centre",
+  "edited": "2026-07-21",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/14068705266",
+  "name": "Øgle",
+  "lat": 56.1534797,
+  "lon": 10.2005373,
+  "kind": "sculpture",
+  "edited": "2026-08-02",
+  "tags": {
+   "artist_name": "Ejler Bille",
+   "artwork_type": "sculpture",
+   "start_date": "1937"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/14077245346",
+  "name": "Build A Bear",
+  "lat": 56.1489487,
+  "lon": 10.2044003,
+  "kind": "toys",
+  "edited": "2026-08-06",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/14131281604",
+  "name": "O. I. Offersens mindesten",
+  "lat": 56.1538364,
+  "lon": 10.1647855,
+  "kind": "memorial",
+  "edited": "2026-08-29",
+  "tags": {
+   "memorial": "stone"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/14131282446",
+  "name": "Solpigen",
+  "lat": 56.1540225,
+  "lon": 10.1640941,
+  "kind": "statue",
+  "edited": "2026-08-28",
+  "tags": {
+   "artist_name": "Niels Frederiksen",
+   "artwork_type": "statue"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/14200898856",
+  "name": "Horisonten",
+  "lat": 56.1670456,
+  "lon": 10.2055017,
+  "kind": "sculpture",
+  "edited": "2026-09-20",
+  "tags": {
+   "artist_name": "Nermin Duraković",
+   "artwork_type": "sculpture",
+   "start_date": "2026"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/14252247931",
+  "name": "Piano Garden",
+  "lat": 56.1642977,
+  "lon": 10.2090446,
+  "kind": "installation",
+  "edited": "2026-10-05",
+  "tags": {
+   "artist_name": "Annea Lockwood",
+   "artwork_type": "installation"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://www.aarhusfestuge.dk/2026/arrangementer/piano-garden",
+  "guide": null
+ },
+ {
+  "id": "node/14365318405",
+  "name": "Vinyl Vest",
+  "lat": 56.1574515,
+  "lon": 10.201115,
+  "kind": "music",
+  "edited": "2026-11-10",
+  "tags": {},
+  "hours": "Mo-Fr 14:00-17:30; Sa 12:00-16:00",
+  "hoursFrom": "OpenStreetMap",
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/14437889316",
+  "name": "LOOP Fitness",
+  "lat": 56.1780732,
+  "lon": 10.1394436,
+  "kind": "fitness_centre",
+  "edited": "2026-12-01",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://loopfitness.dk/centre/loop-fitness-aarhus-v",
+  "guide": null
+ },
+ {
+  "id": "node/1945583617",
+  "name": "PureGym",
+  "lat": 56.2018084,
+  "lon": 10.2447136,
+  "kind": "fitness_centre",
+  "edited": "2025-06-13",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/1945583640",
+  "name": "PureGym",
+  "lat": 56.131874,
+  "lon": 10.158411,
+  "kind": "fitness_centre",
+  "edited": "2023-10-09",
+  "tags": {
+   "sport": "fitness"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/1945583653",
+  "name": "PureGym",
+  "lat": 56.1696619,
+  "lon": 10.1937077,
+  "kind": "fitness_centre",
+  "edited": "2026-09-16",
+  "tags": {
+   "sport": "fitness",
+   "wheelchair": "yes"
+  },
+  "hours": "PH,Mo-Su 05:00-24:00",
+  "hoursFrom": "OpenStreetMap",
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/2196535748",
+  "name": "Clemens Antikvariat",
+  "lat": 56.1721331,
+  "lon": 10.2161913,
+  "kind": "books",
+  "edited": "2026-05-04",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://clemensantikvariat.dk",
+  "guide": null
+ },
+ {
+  "id": "node/2428893319",
+  "name": "Untitled",
+  "lat": 56.155026,
+  "lon": 10.199955,
+  "kind": "sculpture",
+  "edited": "2026-08-01",
+  "tags": {
+   "artist_name": "Nils Erik Gjerdevik",
+   "artwork_type": "sculpture",
+   "start_date": "2013"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/2776455707",
+  "name": "Stakbogladen Naturfagsafdelingen",
+  "lat": 56.1663509,
+  "lon": 10.1992354,
+  "kind": "books",
+  "edited": "2023-10-22",
+  "tags": {
+   "wheelchair": "yes"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://www.stakbogladen.dk/profil/naturfagsafdelingen/",
+  "guide": null
+ },
+ {
+  "id": "node/2840017509",
+  "name": "Johan Skjoldborg",
+  "lat": 56.1563508,
+  "lon": 10.1995626,
+  "kind": "statue",
+  "edited": "2024-07-19",
+  "tags": {
+   "artwork_type": "statue",
+   "memorial": "bust"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/2840017510",
+  "name": "Johannes V. Jensen",
+  "lat": 56.1563563,
+  "lon": 10.1997306,
+  "kind": "statue",
+  "edited": "2024-07-19",
+  "tags": {
+   "artwork_type": "statue",
+   "memorial": "bust"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/2840017513",
+  "name": "Jeppe Aakjær",
+  "lat": 56.1563625,
+  "lon": 10.1998895,
+  "kind": "statue",
+  "edited": "2024-07-19",
+  "tags": {
+   "artwork_type": "statue",
+   "memorial": "bust"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/2873682750",
+  "name": "Ismael",
+  "lat": 56.1582667,
+  "lon": 10.2057673,
+  "kind": "statue",
+  "edited": "2025-08-30",
+  "tags": {
+   "artist_name": "H. P. Pedersen-Dan",
+   "artwork_type": "statue"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/3096058127",
+  "name": "PureGym",
+  "lat": 56.138726,
+  "lon": 10.178927,
+  "kind": "fitness_centre",
+  "edited": "2023-10-09",
+  "tags": {},
+  "hours": "24/7",
+  "hoursFrom": "OpenStreetMap",
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/3252628761",
+  "name": "Felix Team",
+  "lat": 56.0776233,
+  "lon": 10.0987414,
+  "kind": "toys",
+  "edited": "2018-09-24",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": "http://www.felixteam.dk/index.htm",
+  "guide": null
+ },
+ {
+  "id": "node/3252706114",
+  "name": "JK Model",
+  "lat": 56.1564754,
+  "lon": 10.1847981,
+  "kind": "toys",
+  "edited": "2025-08-30",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": "http://www.jkmodel.dk/",
+  "guide": null
+ },
+ {
+  "id": "node/3252762967",
+  "name": "Samler Børsen, Aarhus",
+  "lat": 56.1457708,
+  "lon": 10.20446,
+  "kind": "toys",
+  "edited": "2025-06-11",
+  "tags": {
+   "description": "modeltog, modelbiler, gammelt legetøj, tekniske antikviteter, gamle reklameeffekter, mønter, russiske ikoner og anden ældre/nyere kunst.",
+   "wheelchair": "no"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": "http://www.samlerborsen.dk/",
+  "guide": null
+ },
+ {
+  "id": "node/3402667626",
+  "name": "Skjoldhøj englen",
+  "lat": 56.17486,
+  "lon": 10.12247,
+  "kind": "artwork",
+  "edited": "2017-06-19",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/3402667676",
+  "name": "Stribeladen",
+  "lat": 56.14801,
+  "lon": 10.19963,
+  "kind": "books",
+  "edited": "2025-06-09",
+  "tags": {
+   "wheelchair": "no"
+  },
+  "hours": "Mo-Fr 10:00-17:30; Sa 10:00-13:00",
+  "hoursFrom": "OpenStreetMap",
+  "website": "https://stribeladen.com/",
+  "guide": null
+ },
+ {
+  "id": "node/3402669037",
+  "name": "Butik 1000 Ting",
+  "lat": 56.14795,
+  "lon": 10.19826,
+  "kind": "gift",
+  "edited": "2025-06-09",
+  "tags": {
+   "wheelchair": "limited"
+  },
+  "hours": "Mo-Fr 11:00-17:30; Sa 10:00-14:00",
+  "hoursFrom": "OpenStreetMap",
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/3455461114",
+  "name": "Fru P. Kaffe & The",
+  "lat": 56.1539861,
+  "lon": 10.2076311,
+  "kind": "coffee",
+  "edited": "2025-06-15",
+  "tags": {},
+  "hours": "Mo-Th 10:15-17:30; Fr 10:15-19:00; Sa 10:15-15:30; Su off",
+  "hoursFrom": "OpenStreetMap",
+  "website": "https://frupkaffeogthe.dk/",
+  "guide": null
+ },
+ {
+  "id": "node/3462863884",
+  "name": "Faraos Cigarer",
+  "lat": 56.153237,
+  "lon": 10.206816,
+  "kind": "games",
+  "edited": "2025-04-29",
+  "tags": {
+   "wheelchair": "yes"
+  },
+  "hours": "Mo-Fr 10:00-18:00; Sa 10:00-16:00; Su 11:00-16:00",
+  "hoursFrom": "OpenStreetMap",
+  "website": "https://www.faraos.dk/butikker/faraosaarhus",
+  "guide": null
+ },
+ {
+  "id": "node/3904833607",
+  "name": "Aarhus Bykirke",
+  "lat": 56.1470732,
+  "lon": 10.2029043,
+  "kind": "place_of_worship",
+  "edited": "2025-03-29",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://aarhusbykirke.dk/",
+  "guide": null
+ },
+ {
+  "id": "node/4441343533",
+  "name": "A.C. Perchs Thehandel",
+  "lat": 56.1578813,
+  "lon": 10.2082594,
+  "kind": "tea",
+  "edited": "2026-03-06",
+  "tags": {},
+  "hours": "10:00-17:30; Sa 10:00-17:00; Su,PH off; Dec Su 10:00-17:00",
+  "hoursFrom": "OpenStreetMap",
+  "website": "https://perchs.dk/aarhus/",
+  "guide": null
+ },
+ {
+  "id": "node/4455806490",
+  "name": "Fit&Sund",
+  "lat": 56.1559111,
+  "lon": 10.1795969,
+  "kind": "fitness_centre",
+  "edited": "2025-08-20",
+  "tags": {
+   "sport": "fitness"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://fitogsund.dk/c/huse/aarhus-c-karupvej",
+  "guide": null
+ },
+ {
+  "id": "node/4570441960",
+  "name": "Kvindelig skikkelse",
+  "lat": 56.1310145,
+  "lon": 10.1647372,
+  "kind": "sculpture",
+  "edited": "2016-12-25",
+  "tags": {
+   "artwork_type": "sculpture"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/4580985360",
+  "name": "Kids Coolshop",
+  "lat": 56.11631,
+  "lon": 10.154027,
+  "kind": "toys",
+  "edited": "2024-05-19",
+  "tags": {},
+  "hours": "Mo-Fr 10:00-18:00; Sa 10:00-17:00; Su 10:00-16:00",
+  "hoursFrom": "OpenStreetMap",
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/4628855921",
+  "name": "Siddeskulptur",
+  "lat": 56.1647885,
+  "lon": 10.2084578,
+  "kind": "sculpture",
+  "edited": "2024-11-27",
+  "tags": {
+   "artist_name": "Ib Geertsen",
+   "artwork_type": "sculpture"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/4629389290",
+  "name": "1+1 Textil",
+  "lat": 56.1579704,
+  "lon": 10.2026804,
+  "kind": "art",
+  "edited": "2025-09-22",
+  "tags": {},
+  "hours": "Mo-Fr 12:00-17:00; Sa 10:00-14:00",
+  "hoursFrom": "OpenStreetMap",
+  "website": "https://www.1x1textil.dk/",
+  "guide": null
+ },
+ {
+  "id": "node/4630440728",
+  "name": "Mindesten opført i forbindelse med Sognegården",
+  "lat": 56.1337418,
+  "lon": 10.1158566,
+  "kind": "memorial",
+  "edited": "2017-01-24",
+  "tags": {
+   "memorial": "stone"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/4747785544",
+  "name": "Rytterstatue af Christian X",
+  "lat": 56.1567166,
+  "lon": 10.2098492,
+  "kind": "statue",
+  "edited": "2026-12-16",
+  "tags": {
+   "artist_name": "Helen Schou",
+   "artwork_type": "statue",
+   "memorial": "statue"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/5032201339",
+  "name": "Harmoni",
+  "lat": 56.1499735,
+  "lon": 10.2065967,
+  "kind": "sculpture",
+  "edited": "2026-04-29",
+  "tags": {
+   "artist_name": "Line Frier",
+   "artwork_type": "sculpture",
+   "description": "Bøjede togskinner."
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/5048575917",
+  "name": "PL-Retro og design",
+  "lat": 56.1634463,
+  "lon": 10.1726259,
+  "kind": "second_hand",
+  "edited": "2018-09-24",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/5158616153",
+  "name": "MokkaHouse",
+  "lat": 56.2082373,
+  "lon": 10.2364594,
+  "kind": "coffee",
+  "edited": "2017-10-10",
+  "tags": {
+   "wheelchair": "yes"
+  },
+  "hours": "Mo-Fr 10:00-17:00; Sa 10:00-15:00",
+  "hoursFrom": "OpenStreetMap",
+  "website": "https://www.mokkahouse.dk/",
+  "guide": null
+ },
+ {
+  "id": "node/518048517",
+  "name": "Vinterens Hjerte",
+  "lat": 56.172771,
+  "lon": 10.0748372,
+  "kind": "sculpture",
+  "edited": "2026-05-10",
+  "tags": {
+   "artist_name": "Jørn Rønnau",
+   "artwork_type": "sculpture",
+   "start_date": "2000-08"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://www.winterheart.dk/",
+  "guide": null
+ },
+ {
+  "id": "node/5223514124",
+  "name": "Poseidon",
+  "lat": 56.154481,
+  "lon": 10.2133126,
+  "kind": "sculpture",
+  "edited": "2017-11-11",
+  "tags": {
+   "artist_name": "A Kassen",
+   "artwork_type": "sculpture"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/5223514139",
+  "name": "Sirene",
+  "lat": 56.1564086,
+  "lon": 10.2144435,
+  "kind": "sculpture",
+  "edited": "2024-11-27",
+  "tags": {
+   "artist_name": "H.K.H. Prins Henrik",
+   "artwork_type": "sculpture"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/5343829882",
+  "name": "Arla Koen",
+  "lat": 56.1214345,
+  "lon": 10.1607035,
+  "kind": "sculpture",
+  "edited": "2019-01-09",
+  "tags": {
+   "artwork_type": "sculpture"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/5407692448",
+  "name": "Marselisborg-krukken",
+  "lat": 56.1263247,
+  "lon": 10.1976298,
+  "kind": "sculpture",
+  "edited": "2024-11-27",
+  "tags": {
+   "artist_name": "Peter Brandes",
+   "artwork_type": "sculpture",
+   "start_date": "1999"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/5407692454",
+  "name": "Elskende par",
+  "lat": 56.1260526,
+  "lon": 10.1969622,
+  "kind": "artwork",
+  "edited": "2024-11-27",
+  "tags": {
+   "artist_name": "Prins Henrik"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/5407692470",
+  "name": "Torso",
+  "lat": 56.1275219,
+  "lon": 10.2019696,
+  "kind": "artwork",
+  "edited": "2024-11-27",
+  "tags": {
+   "artist_name": "H.K.H. Prins Henrik"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/5407742196",
+  "name": "Grand Passeurer",
+  "lat": 56.126782,
+  "lon": 10.1994134,
+  "kind": "sculpture",
+  "edited": "2024-11-27",
+  "tags": {
+   "artist_name": "Nicolas Lavarenne",
+   "artwork_type": "sculpture",
+   "start_date": "1994"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/5407742197",
+  "name": "Marcelisa",
+  "lat": 56.128537,
+  "lon": 10.2030693,
+  "kind": "sculpture",
+  "edited": "2018-02-12",
+  "tags": {
+   "artist_name": "Miguel Berrocals",
+   "artwork_type": "sculpture",
+   "start_date": "1996"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/5433194167",
+  "name": "Elefant",
+  "lat": 56.1294721,
+  "lon": 10.1805434,
+  "kind": "statue",
+  "edited": "2018-02-24",
+  "tags": {
+   "artwork_type": "statue"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/5549097623",
+  "name": "Aart de Vos",
+  "lat": 56.1593869,
+  "lon": 10.2064874,
+  "kind": "art",
+  "edited": "2023-11-21",
+  "tags": {
+   "wheelchair": "limited"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://aartdevos.dk/",
+  "guide": null
+ },
+ {
+  "id": "node/5605346485",
+  "name": "Historiske Spor",
+  "lat": 56.1520259,
+  "lon": 10.2149042,
+  "kind": "sculpture",
+  "edited": "2022-11-02",
+  "tags": {
+   "artist_name": "Jens Galschiøt",
+   "artwork_type": "sculpture"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/5629964341",
+  "name": "Bybrønden",
+  "lat": 56.1592059,
+  "lon": 10.1924055,
+  "kind": "fountain",
+  "edited": "2024-05-06",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/5648996461",
+  "name": "Hvidhajen",
+  "lat": 56.1575402,
+  "lon": 10.2004803,
+  "kind": "mural",
+  "edited": "2025-04-17",
+  "tags": {
+   "artist_name": "Eske Touborg",
+   "artwork_type": "mural",
+   "start_date": "2018"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/5648998781",
+  "name": "Mågekysset",
+  "lat": 56.1545048,
+  "lon": 10.2099616,
+  "kind": "mural",
+  "edited": "2024-11-27",
+  "tags": {
+   "artist_name": "Hans Krull",
+   "artwork_type": "mural"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/5649079550",
+  "name": "Atomkraft? Nej Tak",
+  "lat": 56.1575679,
+  "lon": 10.2056388,
+  "kind": "mural",
+  "edited": "2023-08-07",
+  "tags": {
+   "artist_name": "Anne Lund",
+   "artwork_type": "mural",
+   "start_date": "1983"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/5649079551",
+  "name": "Balance",
+  "lat": 56.1567431,
+  "lon": 10.2033995,
+  "kind": "mural",
+  "edited": "2025-03-13",
+  "tags": {
+   "artist_name": "Peter Birk & Hans Krull",
+   "artwork_type": "mural",
+   "description:en": "Interpretation of UN Sustainable Development Goal 11: Sustainable cities  and communities",
+   "description": "Værket tager afsæt i FN's verdensmål nr. 11: Bæredygtige byer og lokalsamfund",
+   "start_date": "2024"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/5649079552",
+  "name": "Vulva",
+  "lat": 56.1542231,
+  "lon": 10.2096692,
+  "kind": "mural",
+  "edited": "2023-03-02",
+  "tags": {
+   "artist_name": "Faust",
+   "artwork_type": "mural"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/5649147232",
+  "name": "Man With a Beast",
+  "lat": 56.1577503,
+  "lon": 10.2096776,
+  "kind": "mural",
+  "edited": "2018-05-29",
+  "tags": {
+   "artist_name": "Stanislaw Wejman",
+   "artwork_type": "mural"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/5649147234",
+  "name": "Untitled",
+  "lat": 56.158489,
+  "lon": 10.210756,
+  "kind": "mural",
+  "edited": "2025-12-12",
+  "tags": {
+   "artist_name": "Herbert Baglione",
+   "artwork_type": "mural",
+   "start_date": "2008"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/5657344668",
+  "name": "Sømanden",
+  "lat": 56.1542749,
+  "lon": 10.2145988,
+  "kind": "statue",
+  "edited": "2025-08-24",
+  "tags": {
+   "artist_name": "Johannes Hedegaard",
+   "artwork_type": "statue",
+   "description:en": "Memorial for lost danish sailors",
+   "description": "Mindesmærke for omkomne danske søfolk",
+   "memorial": "statue"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/5657346908",
+  "name": "Fodboldspillere",
+  "lat": 56.1333763,
+  "lon": 10.1965626,
+  "kind": "sculpture",
+  "edited": "2024-11-27",
+  "tags": {
+   "artist_name": "Jean Gauguin",
+   "artwork_type": "sculpture"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/5657353365",
+  "name": "Skovguden Pan",
+  "lat": 56.1356975,
+  "lon": 10.2017322,
+  "kind": "statue",
+  "edited": "2024-11-27",
+  "tags": {
+   "artist_name": "Elias Ølsgaard",
+   "artwork_type": "statue"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/5658084564",
+  "name": "Vågnende kvinde",
+  "lat": 56.152593,
+  "lon": 10.202166,
+  "kind": "statue",
+  "edited": "2024-11-27",
+  "tags": {
+   "artist_name": "Kai Nielsen",
+   "artwork_type": "statue",
+   "start_date": "1920"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/5658084566",
+  "name": "Pigen af 1940",
+  "lat": 56.15215,
+  "lon": 10.202233,
+  "kind": "statue",
+  "edited": "2025-07-20",
+  "tags": {
+   "artist_name": "Svend Rathsack",
+   "artwork_type": "statue",
+   "wheelchair": "limited"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/5658084567",
+  "name": "Tiden, Byen og Manden",
+  "lat": 56.156592,
+  "lon": 10.2067855,
+  "kind": "statue",
+  "edited": "2025-06-09",
+  "tags": {
+   "artist_name": "Jan Balling",
+   "artwork_type": "statue",
+   "description": "Forestiller Bernhardt Jensen, byens borgmester fra 1958 til 1971. Kendt som den cyklende borgmester.",
+   "start_date": "2010"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/5658172920",
+  "name": "Snake",
+  "lat": 56.1556643,
+  "lon": 10.2003743,
+  "kind": "sculpture",
+  "edited": "2018-06-02",
+  "tags": {
+   "artist_name": "Phil Price",
+   "artwork_type": "sculpture"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/5658174321",
+  "name": "Vokseværk",
+  "lat": 56.1526567,
+  "lon": 10.1998288,
+  "kind": "statue",
+  "edited": "2025-08-11",
+  "tags": {
+   "artist_name": "Gudrun Steen-Andersen",
+   "artwork_type": "statue"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/5658376723",
+  "name": "Reverb Vinyl",
+  "lat": 56.1603054,
+  "lon": 10.2083418,
+  "kind": "music",
+  "edited": "2025-09-22",
+  "tags": {},
+  "hours": "Mo-Fr 12:00-18:00; Sa 10:00-16:00",
+  "hoursFrom": "OpenStreetMap",
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/5664554632",
+  "name": "FitnessX",
+  "lat": 56.1653463,
+  "lon": 10.1333402,
+  "kind": "fitness_centre",
+  "edited": "2026-07-22",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/5664599910",
+  "name": "Genbrug1Aarhus",
+  "lat": 56.158407,
+  "lon": 10.198139,
+  "kind": "second_hand",
+  "edited": "2026-10-07",
+  "tags": {
+   "wheelchair": "yes"
+  },
+  "hours": "Mo-Fr 12:00-18:00; Sa-Su 12:00-17:00",
+  "hoursFrom": "OpenStreetMap",
+  "website": "https://genbrug1aarhus.dk",
+  "guide": null
+ },
+ {
+  "id": "node/5664656495",
+  "name": "Hans & Grete Kaffe & The",
+  "lat": 56.1579311,
+  "lon": 10.2071479,
+  "kind": "coffee",
+  "edited": "2025-11-09",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://www.kaffe-the.dk/",
+  "guide": null
+ },
+ {
+  "id": "node/5664815169",
+  "name": "Games",
+  "lat": 56.1588852,
+  "lon": 10.2086738,
+  "kind": "games",
+  "edited": "2026-03-22",
+  "tags": {
+   "wheelchair": "yes"
+  },
+  "hours": "Mo-Th 10:00-17:30; Fr 10:00-18:00; Sa 10:00-16:00",
+  "hoursFrom": "OpenStreetMap",
+  "website": "https://www.gamesweb.dk/",
+  "guide": null
+ },
+ {
+  "id": "node/5665591750",
+  "name": "Plakaten",
+  "lat": 56.1557289,
+  "lon": 10.2083791,
+  "kind": "art",
+  "edited": "2025-06-15",
+  "tags": {
+   "wheelchair": "yes"
+  },
+  "hours": "Mo-Th 10:00-17:30; Fr 10:00-18:00; Sa 10:00-15:00; PH off",
+  "hoursFrom": "OpenStreetMap",
+  "website": "https://plakaten.com",
+  "guide": null
+ },
+ {
+  "id": "node/5667908232",
+  "name": "Butik genbrug",
+  "lat": 56.1598987,
+  "lon": 10.2001232,
+  "kind": "second_hand",
+  "edited": "2026-09-04",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/5668597595",
+  "name": "Badstue Rock",
+  "lat": 56.1587884,
+  "lon": 10.2088595,
+  "kind": "music",
+  "edited": "2024-07-20",
+  "tags": {},
+  "hours": "Mo-Th 11:00-17:30; Fr 11:00-18:00; Sa 10:30-15:30",
+  "hoursFrom": "OpenStreetMap",
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/5669717939",
+  "name": "Måne Hav Sten",
+  "lat": 56.0819224,
+  "lon": 10.2507935,
+  "kind": "artwork",
+  "edited": "2018-06-06",
+  "tags": {
+   "artist_name": "Astrid Gjesing",
+   "artwork_type": "carving"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/5670418532",
+  "name": "Spartakus Bogcafé",
+  "lat": 56.1594152,
+  "lon": 10.210148,
+  "kind": "books",
+  "edited": "2023-04-23",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": "http://www.spartakusbogcafe.dk/",
+  "guide": null
+ },
+ {
+  "id": "node/5671442252",
+  "name": "Aarhus Crossfit",
+  "lat": 56.1536948,
+  "lon": 10.2189597,
+  "kind": "fitness_centre",
+  "edited": "2023-10-31",
+  "tags": {},
+  "hours": "Mo-Th 06:00-21:00; Fr 06:00-19:00; Sa-Su 08:30-18:00",
+  "hoursFrom": "OpenStreetMap",
+  "website": "https://aarhuscrossfit.dk/",
+  "guide": null
+ },
+ {
+  "id": "node/5674591969",
+  "name": "Aabenhus Antikvariat",
+  "lat": 56.1605807,
+  "lon": 10.2095864,
+  "kind": "books",
+  "edited": "2026-03-11",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": "http://www.aabenhus.net",
+  "guide": null
+ },
+ {
+  "id": "node/5674591972",
+  "name": "Bogshoppen",
+  "lat": 56.160821,
+  "lon": 10.2097674,
+  "kind": "books",
+  "edited": "2026-03-06",
+  "tags": {},
+  "hours": "Mo-Fr 11:00-18:00; Sa 11:00-16:00",
+  "hoursFrom": "OpenStreetMap",
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/5674752272",
+  "name": "English Books",
+  "lat": 56.1500629,
+  "lon": 10.1991201,
+  "kind": "books",
+  "edited": "2026-08-05",
+  "tags": {},
+  "hours": "\"By appointment\"",
+  "hoursFrom": "OpenStreetMap",
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/5676162578",
+  "name": "FitnessX",
+  "lat": 56.1559393,
+  "lon": 10.1831753,
+  "kind": "fitness_centre",
+  "edited": "2023-05-23",
+  "tags": {},
+  "hours": "Mo-Fr 05:00-22:00; Sa-Su 07:00-22:00",
+  "hoursFrom": "OpenStreetMap",
+  "website": "https://fitnessx.dk/find-center/aarhus-frisko/",
+  "guide": null
+ },
+ {
+  "id": "node/5676215426",
+  "name": "takeNOW",
+  "lat": 56.1083336,
+  "lon": 10.1665336,
+  "kind": "second_hand",
+  "edited": "2025-11-08",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/5677825671",
+  "name": "Lille Nor",
+  "lat": 56.1476851,
+  "lon": 10.1956791,
+  "kind": "second_hand",
+  "edited": "2025-04-20",
+  "tags": {},
+  "hours": "Mo-Th 10:00-17:00; Fr 10:00-16:00; Sa 10:00-14:00",
+  "hoursFrom": "OpenStreetMap",
+  "website": "https://www.lille-nor.dk/",
+  "guide": null
+ },
+ {
+  "id": "node/5677889196",
+  "name": "Bog & idé",
+  "lat": 56.1529352,
+  "lon": 10.204516,
+  "kind": "books",
+  "edited": "2025-02-20",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/5681193814",
+  "name": "PureGym",
+  "lat": 56.1871555,
+  "lon": 10.2109241,
+  "kind": "fitness_centre",
+  "edited": "2023-10-09",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/5681193815",
+  "name": "Fitness United",
+  "lat": 56.1884476,
+  "lon": 10.2145347,
+  "kind": "fitness_centre",
+  "edited": "2026-10-04",
+  "tags": {
+   "sport": "fitness"
+  },
+  "hours": "Mo-Su 05:00-23:00",
+  "hoursFrom": "OpenStreetMap",
+  "website": "https://www.sats.com/fitnesscenter/jylland/sats-arhus-risskov/",
+  "guide": null
+ },
+ {
+  "id": "node/5683217217",
+  "name": "Stakbogladen",
+  "lat": 56.171284,
+  "lon": 10.2005433,
+  "kind": "books",
+  "edited": "2026-11-03",
+  "tags": {
+   "wheelchair": "yes"
+  },
+  "hours": "Mo-Th 09:00-16:00; Fr 09:00-15:00",
+  "hoursFrom": "OpenStreetMap",
+  "website": "https://www.academicbooks.dk/",
+  "guide": null
+ },
+ {
+  "id": "node/5686106272",
+  "name": "Ultimate Gym",
+  "lat": 56.1554964,
+  "lon": 10.1797458,
+  "kind": "fitness_centre",
+  "edited": "2018-09-24",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/5686106274",
+  "name": "b:fit by Zeenta",
+  "lat": 56.1547432,
+  "lon": 10.1812666,
+  "kind": "fitness_centre",
+  "edited": "2018-09-24",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/5687975555",
+  "name": "Route 66",
+  "lat": 56.1529221,
+  "lon": 10.2088039,
+  "kind": "music",
+  "edited": "2026-11-13",
+  "tags": {
+   "wheelchair": "no"
+  },
+  "hours": "Mo-Th 12:00-17:30; Fr 12:00-18:00; Sa 10:30-15:00",
+  "hoursFrom": "OpenStreetMap",
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/5687975556",
+  "name": "Øsal Ling - Lysets Have",
+  "lat": 56.1527776,
+  "lon": 10.2088129,
+  "kind": "place_of_worship",
+  "edited": "2018-06-13",
+  "tags": {
+   "religion": "buddhist"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/5688564827",
+  "name": "Gunzone & Goblingames",
+  "lat": 56.1595943,
+  "lon": 10.2138431,
+  "kind": "toys",
+  "edited": "2025-02-16",
+  "tags": {},
+  "hours": "Mo-Th 10:30-17:00; Fr 10:30-17:30; Sa 10:00-14:30",
+  "hoursFrom": "OpenStreetMap",
+  "website": "https://www.gunzone.dk/",
+  "guide": null
+ },
+ {
+  "id": "node/5688564828",
+  "name": "Meteornedslaget i Aarhus i 1951",
+  "lat": 56.1743499,
+  "lon": 10.2272286,
+  "kind": "memorial",
+  "edited": "2019-03-17",
+  "tags": {
+   "memorial": "stone"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/5692297927",
+  "name": "PureGym",
+  "lat": 56.1622124,
+  "lon": 10.2118331,
+  "kind": "fitness_centre",
+  "edited": "2026-09-30",
+  "tags": {},
+  "hours": "PH,Mo-Su 05:00-24:00",
+  "hoursFrom": "OpenStreetMap",
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/5693618731",
+  "name": "Casa Duo",
+  "lat": 56.1599492,
+  "lon": 10.2085973,
+  "kind": "antiques",
+  "edited": "2026-03-06",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/5693733830",
+  "name": "Islamisk Kulturcenter",
+  "lat": 56.1553772,
+  "lon": 10.2034136,
+  "kind": "place_of_worship",
+  "edited": "2023-12-08",
+  "tags": {
+   "religion": "muslim"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/575313650",
+  "name": "Dronning Margrethe Stenen",
+  "lat": 56.1748426,
+  "lon": 10.2277423,
+  "kind": "memorial",
+  "edited": "2019-03-17",
+  "tags": {
+   "memorial": "stone"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/5801705536",
+  "name": "Kristian F. Møller",
+  "lat": 56.1571426,
+  "lon": 10.2087817,
+  "kind": "books",
+  "edited": "2025-04-20",
+  "tags": {
+   "wheelchair": "no"
+  },
+  "hours": "Mo-Th 10:00-18:00; Fr 10:00-19:00; Sa 10:00-17:00",
+  "hoursFrom": "OpenStreetMap",
+  "website": "https://kfm.dk/",
+  "guide": null
+ },
+ {
+  "id": "node/5906500225",
+  "name": "Solskinspigen",
+  "lat": 56.1606501,
+  "lon": 10.1900985,
+  "kind": "statue",
+  "edited": "2024-11-27",
+  "tags": {
+   "artist_name": "Anker Hoffmann",
+   "artwork_type": "statue"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/5906500226",
+  "name": "Hand Hedtoft",
+  "lat": 56.1624096,
+  "lon": 10.1904522,
+  "kind": "bust",
+  "edited": "2025-07-25",
+  "tags": {
+   "artwork_type": "bust"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/5906500227",
+  "name": "H. C. Hansen",
+  "lat": 56.1624327,
+  "lon": 10.1904254,
+  "kind": "bust",
+  "edited": "2025-07-25",
+  "tags": {
+   "artwork_type": "bust"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/5906500229",
+  "name": "Steen Steensen Blicher",
+  "lat": 56.1626582,
+  "lon": 10.1901545,
+  "kind": "statue",
+  "edited": "2023-06-21",
+  "tags": {
+   "artwork_type": "statue",
+   "wheelchair": "yes"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/5937360044",
+  "name": "Hans Broge",
+  "lat": 56.1445652,
+  "lon": 10.2040584,
+  "kind": "statue",
+  "edited": "2024-11-27",
+  "tags": {
+   "artist_name": "Aksel Christian Henrik Hansen",
+   "artwork_type": "statue",
+   "start_date": "1910"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/6128897770",
+  "name": "Liggende Pige",
+  "lat": 56.1304138,
+  "lon": 10.1649189,
+  "kind": "statue",
+  "edited": "2018-12-10",
+  "tags": {
+   "artwork_type": "statue"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/6128897771",
+  "name": "Tre Spiraler",
+  "lat": 56.1229374,
+  "lon": 10.1506784,
+  "kind": "statue",
+  "edited": "2018-12-10",
+  "tags": {
+   "artwork_type": "statue"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/6128897772",
+  "name": "Stencirkel",
+  "lat": 56.1230562,
+  "lon": 10.1510603,
+  "kind": "sculpture",
+  "edited": "2018-12-11",
+  "tags": {
+   "artwork_type": "sculpture"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/6128897773",
+  "name": "Viby Idrætspark",
+  "lat": 56.1261128,
+  "lon": 10.1576323,
+  "kind": "statue",
+  "edited": "2019-01-09",
+  "tags": {
+   "artwork_type": "statue"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/6196543576",
+  "name": "Sind med bøjle",
+  "lat": 56.1295695,
+  "lon": 10.1537314,
+  "kind": "statue",
+  "edited": "2019-01-09",
+  "tags": {
+   "artwork_type": "statue"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/6196543577",
+  "name": "Porten",
+  "lat": 56.1295762,
+  "lon": 10.1540751,
+  "kind": "statue",
+  "edited": "2019-01-09",
+  "tags": {
+   "artwork_type": "statue"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/6196543583",
+  "name": "Geometry in water",
+  "lat": 56.120136,
+  "lon": 10.1580444,
+  "kind": "sculpture",
+  "edited": "2019-01-09",
+  "tags": {
+   "artwork_type": "sculpture"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/6196543584",
+  "name": "Sten på ben",
+  "lat": 56.1205255,
+  "lon": 10.158547,
+  "kind": "sculpture",
+  "edited": "2019-01-09",
+  "tags": {
+   "artwork_type": "sculpture"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/6227703244",
+  "name": "Hammerhajen",
+  "lat": 56.1472611,
+  "lon": 10.1987154,
+  "kind": "mural",
+  "edited": "2024-11-27",
+  "tags": {
+   "artist_name": "Eske Touborg",
+   "artwork_type": "mural"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/6360263198",
+  "name": "PureGym",
+  "lat": 56.1433687,
+  "lon": 10.2006808,
+  "kind": "fitness_centre",
+  "edited": "2023-10-09",
+  "tags": {
+   "sport": "fitness"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/6389434824",
+  "name": "Peter Sabroe",
+  "lat": 56.1634179,
+  "lon": 10.2157367,
+  "kind": "statue",
+  "edited": "2024-11-27",
+  "tags": {
+   "artist_name": "Elias Ølsgaard",
+   "artwork_type": "statue",
+   "start_date": "1924-07-26"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/6448516204",
+  "name": "Teglovnen",
+  "lat": 56.0861544,
+  "lon": 10.2483876,
+  "kind": "ruins",
+  "edited": "2019-05-04",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/6522579858",
+  "name": "Justitia",
+  "lat": 56.153859,
+  "lon": 10.2009866,
+  "kind": "statue",
+  "edited": "2019-06-05",
+  "tags": {
+   "artist_name": "Christian Lemmerz",
+   "artwork_type": "statue"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/6533515071",
+  "name": "Granny's knot",
+  "lat": 56.1543345,
+  "lon": 10.199104,
+  "kind": "sculpture",
+  "edited": "2019-06-08",
+  "tags": {
+   "artist_name": "Shinkichi Tajiri",
+   "artwork_type": "sculpture"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/6533551595",
+  "name": "Hønemor",
+  "lat": 56.1546365,
+  "lon": 10.2043728,
+  "kind": "statue",
+  "edited": "2025-06-09",
+  "tags": {
+   "artist_name": "Aage Bruun Jespersen",
+   "artwork_type": "statue",
+   "start_date": "1984"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/6578891553",
+  "name": "Dalgas",
+  "lat": 56.1392588,
+  "lon": 10.2062309,
+  "kind": "statue",
+  "edited": "2026-08-28",
+  "tags": {
+   "artist_name": "Rasmus Andersen",
+   "artwork_type": "statue",
+   "memorial": "statue"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/667929978",
+  "name": "Hendrik Pontoppidan",
+  "lat": 56.1452842,
+  "lon": 10.2062843,
+  "kind": "bust",
+  "edited": "2022-10-14",
+  "tags": {
+   "memorial": "bust"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/6895300625",
+  "name": "Sea Pink",
+  "lat": 56.1673661,
+  "lon": 10.2281312,
+  "kind": "sculpture",
+  "edited": "2024-11-27",
+  "tags": {
+   "artist_name": "Marc Moser",
+   "artwork_type": "sculpture",
+   "description": "Sea Pink er en skulptur lavet af den schweiziske kunster Marc Moser og var oprindeligt en del af den populære udstilling Sculpture By The Sea i Aarhus. Skulpturen er efterfølgende blevet doneret til Aarhus og står nu placeret i den nye bydel ved Aarhus Ø."
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/6956292385",
+  "name": "Stilhedens Sprog",
+  "lat": 56.125317,
+  "lon": 10.201594,
+  "kind": "artwork",
+  "edited": "2023-06-22",
+  "tags": {
+   "artwork_type": "stone",
+   "memorial": "stone"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/6956292386",
+  "name": "Tre løver og ni hjerter",
+  "lat": 56.1274136,
+  "lon": 10.2042226,
+  "kind": "statue",
+  "edited": "2023-07-22",
+  "tags": {
+   "artwork_type": "statue"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/6956292387",
+  "name": "Tre løver og ni hjerter",
+  "lat": 56.1275437,
+  "lon": 10.2039025,
+  "kind": "statue",
+  "edited": "2024-11-27",
+  "tags": {
+   "artist_name": "Claus Ørntoft",
+   "artwork_type": "statue",
+   "start_date": "2012"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/6956292388",
+  "name": "Tre løver og ni hjerter",
+  "lat": 56.1275306,
+  "lon": 10.2040547,
+  "kind": "statue",
+  "edited": "2024-11-27",
+  "tags": {
+   "artist_name": "Claus Ørntoft",
+   "artwork_type": "statue"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/7728244939",
+  "name": "Genforeningssten",
+  "lat": 56.067035,
+  "lon": 10.135355,
+  "kind": "memorial",
+  "edited": "2026-04-07",
+  "tags": {
+   "memorial": "obelisk"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://graenseforeningen.dk/om-graenselandet/genforeningssten/testrup-hoejskole",
+  "guide": null
+ },
+ {
+  "id": "node/8032932871",
+  "name": "Bygge-genbrug til hus og have",
+  "lat": 56.2512041,
+  "lon": 10.0703569,
+  "kind": "second_hand",
+  "edited": "2022-12-04",
+  "tags": {},
+  "hours": "Mo,We,Fr 12:00-17:00; Sa 10:00-13:00",
+  "hoursFrom": "OpenStreetMap",
+  "website": "https://hadsten-hinnerup.drk.dk/aktiviteter/butik/bygge-genbrug-til-hus-og-have/",
+  "guide": null
+ },
+ {
+  "id": "node/8049679203",
+  "name": "LOOP Fitness",
+  "lat": 56.2023401,
+  "lon": 10.2469211,
+  "kind": "fitness_centre",
+  "edited": "2024-04-03",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/8164531069",
+  "name": "Dobbelt Fokus",
+  "lat": 56.1433835,
+  "lon": 10.1734996,
+  "kind": "sculpture",
+  "edited": "2026-05-05",
+  "tags": {
+   "artist_name": "Jakob Oredsson",
+   "artwork_type": "sculpture"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/8164531070",
+  "name": "Dobbelt fokus",
+  "lat": 56.1442197,
+  "lon": 10.1733994,
+  "kind": "sculpture",
+  "edited": "2026-05-05",
+  "tags": {
+   "artist_name": "Jakob Oredsson",
+   "artwork_type": "sculpture"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/817922509",
+  "name": "Juridisk Bogformidling",
+  "lat": 56.1709469,
+  "lon": 10.2023075,
+  "kind": "books",
+  "edited": "2025-03-15",
+  "tags": {
+   "wheelchair": "limited"
+  },
+  "hours": "Mo-Th 09:00-15:30; Fr 09:00-14:00; PH,Sa,Su off",
+  "hoursFrom": "OpenStreetMap",
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/8206000643",
+  "name": "Skovnymfen",
+  "lat": 56.1249373,
+  "lon": 10.1999428,
+  "kind": "statue",
+  "edited": "2024-11-27",
+  "tags": {
+   "artist_name": "Elias Ølsgaard",
+   "artwork_type": "statue",
+   "start_date": "1941"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/8222284218",
+  "name": "Bjørnen",
+  "lat": 56.138744,
+  "lon": 10.2063614,
+  "kind": "sculpture",
+  "edited": "2021-01-17",
+  "tags": {
+   "artist_name": "Carl Lobedanz",
+   "artwork_type": "sculpture",
+   "start_date": "1956"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/8244886912",
+  "name": "Bernhard Arp Sindberg",
+  "lat": 56.1310013,
+  "lon": 10.2087415,
+  "kind": "statue",
+  "edited": "2020-12-20",
+  "tags": {
+   "artwork_type": "statue"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/8319978606",
+  "name": "Classic Poster",
+  "lat": 56.1684395,
+  "lon": 10.2190144,
+  "kind": "art",
+  "edited": "2026-07-18",
+  "tags": {},
+  "hours": "Tu-Th 12:00-16:00; Fr 12:00-17:30; Sa 11:00-14:00; Mo off",
+  "hoursFrom": "OpenStreetMap",
+  "website": "https://classicposter.dk/",
+  "guide": null
+ },
+ {
+  "id": "node/8401697108",
+  "name": "Krav Maga Aarhus",
+  "lat": 56.1685475,
+  "lon": 10.1916608,
+  "kind": "fitness_centre",
+  "edited": "2023-10-28",
+  "tags": {
+   "description": "kampsport træning center"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://www.kravmagaaarhus.com/",
+  "guide": null
+ },
+ {
+  "id": "node/8507650394",
+  "name": "Ålefangeren",
+  "lat": 56.1624585,
+  "lon": 10.215566,
+  "kind": "fountain",
+  "edited": "2022-04-01",
+  "tags": {
+   "artist_name": "Jens Jacob Bregnø"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/8508358644",
+  "name": "Genforeningssten",
+  "lat": 56.1291876,
+  "lon": 10.2090945,
+  "kind": "memorial",
+  "edited": "2026-04-07",
+  "tags": {
+   "memorial": "stone"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://graenseforeningen.dk/om-graenselandet/genforeningssten/aarhus-mindepark",
+  "guide": null
+ },
+ {
+  "id": "node/8508358649",
+  "name": "Solhesten",
+  "lat": 56.1311716,
+  "lon": 10.2057019,
+  "kind": "sculpture",
+  "edited": "2024-11-27",
+  "tags": {
+   "artist_name": "Valdemar Foersom Hegndal",
+   "artwork_type": "sculpture"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/8508358650",
+  "name": "Danaide",
+  "lat": 56.130966,
+  "lon": 10.2050384,
+  "kind": "statue",
+  "edited": "2024-11-27",
+  "tags": {
+   "artist_name": "Johannes Clausen Bjerg",
+   "artwork_type": "statue",
+   "description": "Skænket af Axel Kier"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/8572255435",
+  "name": "Eliza Chokolade",
+  "lat": 56.1085936,
+  "lon": 10.1290826,
+  "kind": "chocolate",
+  "edited": "2023-04-14",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://elizachokolade.dk/",
+  "guide": null
+ },
+ {
+  "id": "node/8607905166",
+  "name": "Hesten",
+  "lat": 56.0869436,
+  "lon": 10.2295906,
+  "kind": "sculpture",
+  "edited": "2022-12-03",
+  "tags": {
+   "artist_name": "Jette Vohlert",
+   "artwork_type": "sculpture"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/9038689934",
+  "name": "Manden",
+  "lat": 56.1654505,
+  "lon": 10.2081621,
+  "kind": "statue",
+  "edited": "2024-11-27",
+  "tags": {
+   "artist_name": "Svend Rathsack",
+   "artwork_type": "statue"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/9045544384",
+  "name": "Genforeningssten",
+  "lat": 56.2318553,
+  "lon": 10.2349413,
+  "kind": "memorial",
+  "edited": "2026-04-07",
+  "tags": {
+   "memorial": "stone"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://graenseforeningen.dk/om-graenselandet/genforeningssten/lystrup",
+  "guide": null
+ },
+ {
+  "id": "node/9045562197",
+  "name": "Genforeningssten",
+  "lat": 56.2283497,
+  "lon": 10.1112077,
+  "kind": "memorial",
+  "edited": "2026-04-08",
+  "tags": {
+   "memorial": "stone"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://graenseforeningen.dk/om-graenselandet/genforeningssten/soeften-stenhoejvej",
+  "guide": null
+ },
+ {
+  "id": "node/9204612978",
+  "name": "Hans og Grethe Kaffe-The",
+  "lat": 56.1505675,
+  "lon": 10.2028021,
+  "kind": "coffee",
+  "edited": "2025-06-09",
+  "tags": {},
+  "hours": "Mo-Fr 11:00-17:00; Sa 10:00-14:00",
+  "hoursFrom": "OpenStreetMap",
+  "website": "https://www.kaffe-the.dk/",
+  "guide": null
+ },
+ {
+  "id": "node/9235727362",
+  "name": "Morethancoffee",
+  "lat": 56.072887,
+  "lon": 10.159058,
+  "kind": "coffee",
+  "edited": "2021-11-08",
+  "tags": {},
+  "hours": "\"by appointment for pickup\"",
+  "hoursFrom": "OpenStreetMap",
+  "website": "https://www.morethancoffee.dk/",
+  "guide": null
+ },
+ {
+  "id": "node/9236722862",
+  "name": "KaffeK",
+  "lat": 56.1023836,
+  "lon": 10.0958926,
+  "kind": "coffee",
+  "edited": "2025-09-30",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://kaffek.dk/",
+  "guide": null
+ },
+ {
+  "id": "node/9240373323",
+  "name": "HN Gavekurve",
+  "lat": 56.154201,
+  "lon": 10.14803,
+  "kind": "gift",
+  "edited": "2021-11-10",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://www.hngavekurve.dk/",
+  "guide": null
+ },
+ {
+  "id": "node/9241890784",
+  "name": "Det Grønlandske Hus i Aarhus",
+  "lat": 56.13965,
+  "lon": 10.204969,
+  "kind": "gift",
+  "edited": "2025-07-20",
+  "tags": {
+   "wheelchair": "yes"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://groenlandskehus.dk/",
+  "guide": null
+ },
+ {
+  "id": "node/9250837207",
+  "name": "Spangsberg Chokolade",
+  "lat": 56.1818891,
+  "lon": 10.0989563,
+  "kind": "chocolate",
+  "edited": "2022-06-19",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/9275290991",
+  "name": "Summerbird Magasin Aarhus",
+  "lat": 56.1572103,
+  "lon": 10.2067292,
+  "kind": "chocolate",
+  "edited": "2026-03-06",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/9275291013",
+  "name": "Souvenir Forretning",
+  "lat": 56.1371091,
+  "lon": 10.1958122,
+  "kind": "gift",
+  "edited": "2021-11-22",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/9275325618",
+  "name": "Souvenir Forretning Tivoli Friheden",
+  "lat": 56.136472,
+  "lon": 10.196143,
+  "kind": "gift",
+  "edited": "2021-11-22",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/9276013472",
+  "name": "Museumsbutikken",
+  "lat": 56.159626,
+  "lon": 10.1913796,
+  "kind": "gift",
+  "edited": "2024-12-17",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://www.dengamleby.dk/highlights/koeb-historien/museumsbutikken/",
+  "guide": null
+ },
+ {
+  "id": "node/9278394204",
+  "name": "BR",
+  "lat": 56.1492808,
+  "lon": 10.2040929,
+  "kind": "toys",
+  "edited": "2026-07-16",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/9278706923",
+  "name": "Pascucci",
+  "lat": 56.153169,
+  "lon": 10.185011,
+  "kind": "coffee",
+  "edited": "2026-05-10",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://pascucci.dk/",
+  "guide": null
+ },
+ {
+  "id": "node/9279143980",
+  "name": "Frellsen",
+  "lat": 56.155212,
+  "lon": 10.2072643,
+  "kind": "chocolate",
+  "edited": "2026-03-06",
+  "tags": {},
+  "hours": "Mo-Th 10:00-17:30; Fr 10:00-19:00; Sa 10:00-16:00; Su 11:00-16:00",
+  "hoursFrom": "OpenStreetMap",
+  "website": "https://frellsen.dk",
+  "guide": null
+ },
+ {
+  "id": "node/9279143982",
+  "name": "Summerbird",
+  "lat": 56.1490133,
+  "lon": 10.2043812,
+  "kind": "chocolate",
+  "edited": "2026-08-06",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/9279143983",
+  "name": "Frellsen",
+  "lat": 56.1491806,
+  "lon": 10.2056063,
+  "kind": "chocolate",
+  "edited": "2026-07-17",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/9281449954",
+  "name": "Interpresent.dk",
+  "lat": 56.2319086,
+  "lon": 10.1099859,
+  "kind": "gift",
+  "edited": "2021-11-24",
+  "tags": {},
+  "hours": "\"for pickup\"",
+  "hoursFrom": "OpenStreetMap",
+  "website": "https://www.interpresent.dk/",
+  "guide": null
+ },
+ {
+  "id": "node/9312640010",
+  "name": "Jacob Paludan",
+  "lat": 56.1565863,
+  "lon": 10.2006875,
+  "kind": "bust",
+  "edited": "2024-07-19",
+  "tags": {
+   "artwork_type": "bust",
+   "memorial": "bust"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/9312640011",
+  "name": "Harry Søiberg",
+  "lat": 56.1565838,
+  "lon": 10.2006352,
+  "kind": "bust",
+  "edited": "2024-07-19",
+  "tags": {
+   "artwork_type": "bust",
+   "memorial": "bust"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/9312640012",
+  "name": "Thøger Larsen",
+  "lat": 56.1565816,
+  "lon": 10.2005772,
+  "kind": "bust",
+  "edited": "2024-07-19",
+  "tags": {
+   "artwork_type": "bust",
+   "memorial": "bust"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/9312640013",
+  "name": "Marie Bregendahl",
+  "lat": 56.1565781,
+  "lon": 10.2005249,
+  "kind": "bust",
+  "edited": "2024-07-19",
+  "tags": {
+   "artwork_type": "bust",
+   "memorial": "bust"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/9312640014",
+  "name": "Jakob Knudsen",
+  "lat": 56.1565528,
+  "lon": 10.1999636,
+  "kind": "bust",
+  "edited": "2024-07-19",
+  "tags": {
+   "artwork_type": "bust",
+   "memorial": "bust"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/9312640015",
+  "name": "Henrik Pontoppidan",
+  "lat": 56.15655,
+  "lon": 10.1999076,
+  "kind": "bust",
+  "edited": "2024-07-19",
+  "tags": {
+   "artwork_type": "bust",
+   "memorial": "bust"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/9312640016",
+  "name": "J.P. Jacobsen",
+  "lat": 56.1565468,
+  "lon": 10.1998476,
+  "kind": "bust",
+  "edited": "2024-07-19",
+  "tags": {
+   "artwork_type": "bust",
+   "memorial": "bust"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/9312640017",
+  "name": "Steen Steensen Blicher",
+  "lat": 56.1565449,
+  "lon": 10.1997943,
+  "kind": "bust",
+  "edited": "2024-07-19",
+  "tags": {
+   "artwork_type": "bust",
+   "memorial": "bust"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/9544777904",
+  "name": "Ars-Scientia-Lustitia",
+  "lat": 56.1639512,
+  "lon": 10.2076284,
+  "kind": "sculpture",
+  "edited": "2024-11-27",
+  "tags": {
+   "artist_name": "Bjørn Nørgaard",
+   "artwork_type": "sculpture"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/9610253413",
+  "name": "Klosterkirken",
+  "lat": 56.1582823,
+  "lon": 10.2046277,
+  "kind": "place_of_worship",
+  "edited": "2026-08-02",
+  "tags": {
+   "religion": "christian",
+   "wheelchair": "yes"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/9611153376",
+  "name": "La Sirène",
+  "lat": 56.1389647,
+  "lon": 10.21256,
+  "kind": "sculpture",
+  "edited": "2026-06-21",
+  "tags": {
+   "artist_name": "Corneille (Guillaume Cornelis van Beverloo)",
+   "artwork_type": "sculpture"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/9626507195",
+  "name": "Yolo Chai",
+  "lat": 56.1725894,
+  "lon": 10.2131541,
+  "kind": "tea",
+  "edited": "2026-03-28",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://www.yolochai.dk/",
+  "guide": null
+ },
+ {
+  "id": "node/9627356475",
+  "name": "Vognen",
+  "lat": 56.1767202,
+  "lon": 10.2078419,
+  "kind": "sculpture",
+  "edited": "2026-05-30",
+  "tags": {
+   "artwork_type": "sculpture"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/9645234918",
+  "name": "PureGym",
+  "lat": 56.1440485,
+  "lon": 10.1999616,
+  "kind": "fitness_centre",
+  "edited": "2023-10-09",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/9645234942",
+  "name": "PureGym",
+  "lat": 56.10662,
+  "lon": 10.205834,
+  "kind": "fitness_centre",
+  "edited": "2026-11-10",
+  "tags": {},
+  "hours": "Mo-Su,PH 05:00-24:00",
+  "hoursFrom": "OpenStreetMap",
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/9654241978",
+  "name": "PureGym",
+  "lat": 56.1551217,
+  "lon": 10.1347735,
+  "kind": "fitness_centre",
+  "edited": "2023-10-09",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/9696901076",
+  "name": "Skt. Niels' mindekors",
+  "lat": 56.1585127,
+  "lon": 10.2129623,
+  "kind": "memorial",
+  "edited": "2022-04-27",
+  "tags": {
+   "memorial": "cross"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/9696901077",
+  "name": "Mindetavle for Sankt Oluf Kirke",
+  "lat": 56.1584753,
+  "lon": 10.2132513,
+  "kind": "memorial",
+  "edited": "2022-04-27",
+  "tags": {
+   "memorial": "plaque"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/9700614137",
+  "name": "Magnus Stenen",
+  "lat": 56.2370855,
+  "lon": 10.0873893,
+  "kind": "artwork",
+  "edited": "2024-08-21",
+  "tags": {
+   "artist_name": "Magnus Krogh Andersen",
+   "artwork_type": "stone",
+   "start_date": "2004"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://favrskov.dk/borger/oplevelser-i-natur-og-kultur/udendoers-kunst-i-favrskov/magnusstenen-og-livstraeet",
+  "guide": null
+ },
+ {
+  "id": "node/9702308120",
+  "name": "Ulisse",
+  "lat": 56.1675653,
+  "lon": 10.1969535,
+  "kind": "sculpture",
+  "edited": "2026-04-03",
+  "tags": {
+   "artist_name": "Morten Stræde",
+   "artwork_type": "sculpture",
+   "start_date": "2008"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/9702849553",
+  "name": "Emofabrik",
+  "lat": 56.1531628,
+  "lon": 10.1850391,
+  "kind": "coffee",
+  "edited": "2022-06-27",
+  "tags": {},
+  "hours": "Mo-Fr 08:30-16:30",
+  "hoursFrom": "OpenStreetMap",
+  "website": "https://emofabrik.dk/",
+  "guide": null
+ },
+ {
+  "id": "node/9726665007",
+  "name": "Tingstedet",
+  "lat": 56.16193,
+  "lon": 10.1818446,
+  "kind": "sculpture",
+  "edited": "2026-04-22",
+  "tags": {
+   "artist_name": "Rie Toft",
+   "artwork_type": "sculpture"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/9804299873",
+  "name": "PureGym",
+  "lat": 56.1708181,
+  "lon": 10.212045,
+  "kind": "fitness_centre",
+  "edited": "2025-11-06",
+  "tags": {},
+  "hours": "PH,Mo-Su 05:00-24:00",
+  "hoursFrom": "OpenStreetMap",
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/9823503031",
+  "name": "Jolly KK",
+  "lat": 56.1574959,
+  "lon": 10.2020336,
+  "kind": "second_hand",
+  "edited": "2026-07-27",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/9824186191",
+  "name": "Svømmepigen",
+  "lat": 56.1444384,
+  "lon": 10.196914,
+  "kind": "statue",
+  "edited": "2025-07-25",
+  "tags": {
+   "artist_name": "Svend Rathsack",
+   "artwork_type": "statue"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/9825810694",
+  "name": "Hot yoga Aarhus",
+  "lat": 56.1561909,
+  "lon": 10.2121207,
+  "kind": "fitness_centre",
+  "edited": "2024-05-03",
+  "tags": {
+   "sport": "yoga"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://hotyogaaarhus.dk/",
+  "guide": null
+ },
+ {
+  "id": "node/9828752760",
+  "name": "Askeladen",
+  "lat": 56.1592719,
+  "lon": 10.2043779,
+  "kind": "toys",
+  "edited": "2025-04-13",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://www.askeladen.dk/",
+  "guide": null
+ },
+ {
+  "id": "node/9828851050",
+  "name": "Folkekirkens Nødhjælp",
+  "lat": 56.1595914,
+  "lon": 10.2043189,
+  "kind": "second_hand",
+  "edited": "2025-07-24",
+  "tags": {
+   "wheelchair": "limited"
+  },
+  "hours": "Mo-Fr 10:00-17:00; Sa 11:00-13:00",
+  "hoursFrom": "OpenStreetMap",
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/9834574312",
+  "name": "Memery",
+  "lat": 56.158248,
+  "lon": 10.211952,
+  "kind": "second_hand",
+  "edited": "2026-04-28",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/9835395069",
+  "name": "Yogaskolen",
+  "lat": 56.1574517,
+  "lon": 10.2012447,
+  "kind": "fitness_centre",
+  "edited": "2026-11-10",
+  "tags": {
+   "sport": "yoga"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://yogaskolen.dk/",
+  "guide": null
+ },
+ {
+  "id": "node/9839586452",
+  "name": "Karrusella",
+  "lat": 56.1588236,
+  "lon": 10.2086811,
+  "kind": "toys",
+  "edited": "2025-04-17",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://www.karrusella.dk",
+  "guide": null
+ },
+ {
+  "id": "node/9839899046",
+  "name": "Kom:mode",
+  "lat": 56.1587586,
+  "lon": 10.2098281,
+  "kind": "second_hand",
+  "edited": "2025-02-02",
+  "tags": {
+   "wheelchair": "no"
+  },
+  "hours": "Mo-Th 11:00-17:30; Fr 11:00-18:00; Sa 11:00-15:30",
+  "hoursFrom": "OpenStreetMap",
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/9840673973",
+  "name": "Forlaget Thankyou",
+  "lat": 56.158827,
+  "lon": 10.2122428,
+  "kind": "books",
+  "edited": "2025-06-08",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/9848253342",
+  "name": "Stella",
+  "lat": 56.152684,
+  "lon": 10.204083,
+  "kind": "second_hand",
+  "edited": "2024-10-17",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "node/991660368",
+  "name": "Casper P.R. Ingerslev",
+  "lat": 56.1028473,
+  "lon": 10.2303065,
+  "kind": "memorial",
+  "edited": "2015-05-07",
+  "tags": {
+   "start_date": "1866"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "relation/1477093",
+  "name": "Sankt Markus Kirke",
+  "lat": 56.1608038,
+  "lon": 10.1976844,
+  "kind": "place_of_worship",
+  "edited": "2025-03-29",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "relation/3526250",
+  "name": "Stjernen",
+  "lat": 56.1950618,
+  "lon": 10.2058112,
+  "kind": "place_of_worship",
+  "edited": "2025-03-29",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "relation/8347699",
+  "name": "Havnebadet",
+  "lat": 56.1636286,
+  "lon": 10.2251479,
+  "kind": "bath",
+  "edited": "2026-05-20",
+  "tags": {},
+  "hours": "Sep-May Sa-Su 08:00-12:00; Jun-Aug Mo-Su 10:00-18:00",
+  "hoursFrom": "OpenStreetMap",
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/1009083733",
+  "name": "Vor Frue Kirke",
+  "lat": 56.1580631,
+  "lon": 10.2049797,
+  "kind": "place_of_worship",
+  "edited": "2025-03-18",
+  "tags": {
+   "religion": "christian",
+   "wheelchair": "limited"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/1022918542",
+  "name": "Verdenshavet",
+  "lat": 56.1594828,
+  "lon": 10.134561,
+  "kind": "fountain",
+  "edited": "2026-07-24",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/1034982095",
+  "name": "Agnete og Havmanden",
+  "lat": 56.1514425,
+  "lon": 10.202906,
+  "kind": "artwork",
+  "edited": "2024-11-27",
+  "tags": {
+   "artist_name": "Johannes C. Bjerg",
+   "artwork_type": "fountain",
+   "start_date": "1941",
+   "wheelchair": "yes"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://samlingen.koes.dk/vaerker-i-det-offentlige-rum/105",
+  "guide": null
+ },
+ {
+  "id": "way/103963362",
+  "name": "Vilhelmsborg",
+  "lat": 56.0683757,
+  "lon": 10.1890185,
+  "kind": "castle",
+  "edited": "2022-06-15",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/1042707789",
+  "name": "Betlehemskirken",
+  "lat": 56.1610056,
+  "lon": 10.2020822,
+  "kind": "place_of_worship",
+  "edited": "2026-08-15",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/109264590",
+  "name": "Sankt Lukas Kirke",
+  "lat": 56.1447769,
+  "lon": 10.1940819,
+  "kind": "place_of_worship",
+  "edited": "2025-03-29",
+  "tags": {
+   "religion": "christian",
+   "wheelchair": "yes"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/110412993",
+  "name": "Immanuelskirken",
+  "lat": 56.1462857,
+  "lon": 10.1915355,
+  "kind": "place_of_worship",
+  "edited": "2024-04-13",
+  "tags": {
+   "religion": "christian",
+   "wheelchair": "limited"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/1149516164",
+  "name": "The Dome",
+  "lat": 56.153019,
+  "lon": 10.200769,
+  "kind": "installation",
+  "edited": "2026-10-23",
+  "tags": {
+   "artist_name": "James Turrell",
+   "artwork_type": "installation",
+   "start_date": "2026-06-19"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/118608593",
+  "name": "Grimhøjmoskeen",
+  "lat": 56.1642734,
+  "lon": 10.1243505,
+  "kind": "place_of_worship",
+  "edited": "2025-03-29",
+  "tags": {
+   "religion": "muslim"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/1186475238",
+  "name": "Storcenter Nord Boghandel",
+  "lat": 56.170003,
+  "lon": 10.187682,
+  "kind": "books",
+  "edited": "2025-09-22",
+  "tags": {
+   "wheelchair": "yes"
+  },
+  "hours": "Mo-Fr 10:00-19:00; Sa,Su 10:00-17:00",
+  "hoursFrom": "OpenStreetMap",
+  "website": "https://www.storcenternord.dk/butikker/storcenter-nord-boghandel/",
+  "guide": null
+ },
+ {
+  "id": "way/1189450956",
+  "name": "BR legetøj",
+  "lat": 56.1699275,
+  "lon": 10.1883718,
+  "kind": "toys",
+  "edited": "2025-09-22",
+  "tags": {
+   "wheelchair": "yes"
+  },
+  "hours": "Mo-Fr 10:00-19:00; Sa,Su 10:00-17:00",
+  "hoursFrom": "OpenStreetMap",
+  "website": "https://www.storcenternord.dk/butikker/br/",
+  "guide": null
+ },
+ {
+  "id": "way/123594830",
+  "name": "Skelager Kirke",
+  "lat": 56.1921886,
+  "lon": 10.1948621,
+  "kind": "place_of_worship",
+  "edited": "2025-11-07",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/123916881",
+  "name": "Christianskirken",
+  "lat": 56.1776576,
+  "lon": 10.1955886,
+  "kind": "place_of_worship",
+  "edited": "2025-10-08",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://www.christianskirken.dk/",
+  "guide": null
+ },
+ {
+  "id": "way/128823925",
+  "name": "Risskov Kirke",
+  "lat": 56.188167,
+  "lon": 10.2363636,
+  "kind": "place_of_worship",
+  "edited": "2025-03-29",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/1366757229",
+  "name": "Uden titel",
+  "lat": 56.1499247,
+  "lon": 10.2132426,
+  "kind": "sculpture",
+  "edited": "2026-04-26",
+  "tags": {
+   "artist_name": "Tove Storch",
+   "artwork_type": "sculpture",
+   "start_date": "2020"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://stadsarkiv.aarhus.dk/byhistorie/digitale-byvandringer-og-byrumsformidling/kunstruten-havnefronten/uden-titel-no-title",
+  "guide": null
+ },
+ {
+  "id": "way/144688753",
+  "name": "Tiset Kirke",
+  "lat": 56.0636709,
+  "lon": 10.0962272,
+  "kind": "place_of_worship",
+  "edited": "2024-06-24",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/144702187",
+  "name": "Tranbjerg Kirke",
+  "lat": 56.0919087,
+  "lon": 10.1349489,
+  "kind": "place_of_worship",
+  "edited": "2024-05-28",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/144781293",
+  "name": "Frederikskirken",
+  "lat": 56.1115762,
+  "lon": 10.2118981,
+  "kind": "place_of_worship",
+  "edited": "2025-03-29",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/165878847",
+  "name": "Ravnsbjergkirken",
+  "lat": 56.1226539,
+  "lon": 10.1425687,
+  "kind": "place_of_worship",
+  "edited": "2024-05-21",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/173148104",
+  "name": "Skejby Kirke",
+  "lat": 56.1998643,
+  "lon": 10.1747214,
+  "kind": "place_of_worship",
+  "edited": "2025-03-29",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/174470831",
+  "name": "Ellevang Kirke",
+  "lat": 56.2020907,
+  "lon": 10.2177852,
+  "kind": "place_of_worship",
+  "edited": "2025-05-17",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/174525931",
+  "name": "Egå Kirke",
+  "lat": 56.2165597,
+  "lon": 10.2652979,
+  "kind": "place_of_worship",
+  "edited": "2026-11-03",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/182037540",
+  "name": "Vejlby Kirke",
+  "lat": 56.1951372,
+  "lon": 10.2117955,
+  "kind": "place_of_worship",
+  "edited": "2025-03-29",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://www.vejlbykirke.dk/",
+  "guide": null
+ },
+ {
+  "id": "way/216238576",
+  "name": "Kolt Kirke",
+  "lat": 56.109336,
+  "lon": 10.0709085,
+  "kind": "place_of_worship",
+  "edited": "2016-11-18",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/217843307",
+  "name": "Lystrup Kirke",
+  "lat": 56.2354324,
+  "lon": 10.234139,
+  "kind": "place_of_worship",
+  "edited": "2025-03-29",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/219874518",
+  "name": "Jehovas Vidners Rigssal",
+  "lat": 56.2266812,
+  "lon": 10.2375618,
+  "kind": "place_of_worship",
+  "edited": "2024-02-11",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://www.jw.org",
+  "guide": null
+ },
+ {
+  "id": "way/220139689",
+  "name": "Your rainbow panorama",
+  "lat": 56.1538854,
+  "lon": 10.1996072,
+  "kind": "artwork",
+  "edited": "2026-07-09",
+  "tags": {
+   "artwork_type": "architecture"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/222324815",
+  "name": "Ormslev Kirke",
+  "lat": 56.1247482,
+  "lon": 10.0605236,
+  "kind": "place_of_worship",
+  "edited": "2020-02-24",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/254079854",
+  "name": "Aarhus Domkirke",
+  "lat": 56.1568864,
+  "lon": 10.2106378,
+  "kind": "place_of_worship",
+  "edited": "2026-07-09",
+  "tags": {
+   "religion": "christian",
+   "wheelchair": "limited"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://www.aarhus-domkirke.dk/",
+  "guide": null
+ },
+ {
+  "id": "way/254300927",
+  "name": "Aarhus Islamisk Menighed",
+  "lat": 56.1604388,
+  "lon": 10.2057941,
+  "kind": "place_of_worship",
+  "edited": "2025-03-29",
+  "tags": {
+   "description": "En del af Dansk Islamisk Trossamfund",
+   "religion": "muslim"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://ditsamfund.dk/",
+  "guide": null
+ },
+ {
+  "id": "way/258643648",
+  "name": "Bering Valgmenighedskirke",
+  "lat": 56.1030855,
+  "lon": 10.0617883,
+  "kind": "place_of_worship",
+  "edited": "2023-10-29",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://www.beringvalgmenighed.dk/",
+  "guide": null
+ },
+ {
+  "id": "way/262452017",
+  "name": "Hjortshøj Kirke",
+  "lat": 56.252329,
+  "lon": 10.2652003,
+  "kind": "place_of_worship",
+  "edited": "2025-03-29",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/262497115",
+  "name": "Gammel Åby Kirke",
+  "lat": 56.145634,
+  "lon": 10.1624392,
+  "kind": "place_of_worship",
+  "edited": "2019-06-02",
+  "tags": {
+   "religion": "christian",
+   "wheelchair": "yes"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/262497123",
+  "name": "Holme Kirke",
+  "lat": 56.1142663,
+  "lon": 10.1743914,
+  "kind": "place_of_worship",
+  "edited": "2025-03-29",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://www.holme-sogn.dk/",
+  "guide": null
+ },
+ {
+  "id": "way/262497126",
+  "name": "Mårslet Kirke",
+  "lat": 56.0676572,
+  "lon": 10.1604731,
+  "kind": "place_of_worship",
+  "edited": "2026-04-03",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/262497130",
+  "name": "Årslev Kirke",
+  "lat": 56.1522329,
+  "lon": 10.0704203,
+  "kind": "place_of_worship",
+  "edited": "2025-03-29",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/262557775",
+  "name": "Citykirken Aarhus",
+  "lat": 56.1691076,
+  "lon": 10.1596789,
+  "kind": "place_of_worship",
+  "edited": "2025-03-29",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/262557778",
+  "name": "Lighed- og Broderskabsforening",
+  "lat": 56.1664061,
+  "lon": 10.1236065,
+  "kind": "place_of_worship",
+  "edited": "2017-08-12",
+  "tags": {
+   "religion": "muslim"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/262558560",
+  "name": "Fårup Kirke",
+  "lat": 56.2097596,
+  "lon": 10.0701494,
+  "kind": "place_of_worship",
+  "edited": "2020-02-22",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/262558561",
+  "name": "Kasted Kirke",
+  "lat": 56.2090674,
+  "lon": 10.1310882,
+  "kind": "place_of_worship",
+  "edited": "2025-03-29",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/262587219",
+  "name": "Søften Kirke",
+  "lat": 56.2378517,
+  "lon": 10.0856207,
+  "kind": "place_of_worship",
+  "edited": "2025-07-11",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://www.softenfoldbykirker.dk/",
+  "guide": null
+ },
+ {
+  "id": "way/262587222",
+  "name": "Ølsted Kirke",
+  "lat": 56.2333721,
+  "lon": 10.1375667,
+  "kind": "place_of_worship",
+  "edited": "2025-03-29",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/262589845",
+  "name": "Elev Kirke",
+  "lat": 56.241644,
+  "lon": 10.197743,
+  "kind": "place_of_worship",
+  "edited": "2024-10-07",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/262589847",
+  "name": "Elsted Kirke",
+  "lat": 56.2456307,
+  "lon": 10.2292205,
+  "kind": "place_of_worship",
+  "edited": "2025-03-29",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/262589849",
+  "name": "Lisbjerg Kirke",
+  "lat": 56.2213396,
+  "lon": 10.1686012,
+  "kind": "place_of_worship",
+  "edited": "2025-03-29",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/262589850",
+  "name": "Skæring Kirke",
+  "lat": 56.2340742,
+  "lon": 10.3044072,
+  "kind": "place_of_worship",
+  "edited": "2025-03-29",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/262589851",
+  "name": "Trige Kirke",
+  "lat": 56.2526294,
+  "lon": 10.155849,
+  "kind": "place_of_worship",
+  "edited": "2025-03-29",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/265627876",
+  "name": "Blegind Kirke",
+  "lat": 56.0673363,
+  "lon": 10.0724766,
+  "kind": "place_of_worship",
+  "edited": "2017-02-26",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/265627879",
+  "name": "Lyseng Kirke",
+  "lat": 56.1092552,
+  "lon": 10.1872181,
+  "kind": "place_of_worship",
+  "edited": "2025-03-29",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/267123571",
+  "name": "Aarhus Adventistkirke",
+  "lat": 56.1651764,
+  "lon": 10.18651,
+  "kind": "place_of_worship",
+  "edited": "2025-12-05",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/279081419",
+  "name": "Møllevangskirken",
+  "lat": 56.1656983,
+  "lon": 10.1824039,
+  "kind": "place_of_worship",
+  "edited": "2025-03-29",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/279810466",
+  "name": "Elskovskampen",
+  "lat": 56.1564412,
+  "lon": 10.2004679,
+  "kind": "statue",
+  "edited": "2025-07-25",
+  "tags": {
+   "artist_name": "Johannes Berg",
+   "artwork_type": "statue"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/360539401",
+  "name": "Frellsen",
+  "lat": 56.1802966,
+  "lon": 10.0975321,
+  "kind": "chocolate",
+  "edited": "2026-09-30",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/391006819",
+  "name": "Bethania",
+  "lat": 56.1707274,
+  "lon": 10.2148727,
+  "kind": "place_of_worship",
+  "edited": "2025-11-08",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/399077476",
+  "name": "Ungdomskirken Aarhus",
+  "lat": 56.1599988,
+  "lon": 10.2067563,
+  "kind": "place_of_worship",
+  "edited": "2025-10-02",
+  "tags": {
+   "religion": "christian",
+   "wheelchair": "yes"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://www.ungk.dk/",
+  "guide": null
+ },
+ {
+  "id": "way/405261348",
+  "name": "Jehovas Vidners Rigssal",
+  "lat": 56.1224507,
+  "lon": 10.1526451,
+  "kind": "place_of_worship",
+  "edited": "2024-02-11",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://www.jw.org",
+  "guide": null
+ },
+ {
+  "id": "way/419794617",
+  "name": "Mar Mari Kirken",
+  "lat": 56.1871753,
+  "lon": 10.1251732,
+  "kind": "place_of_worship",
+  "edited": "2025-03-29",
+  "tags": {
+   "religion": "christian",
+   "start_date": "2016"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://www.marmarikirken.dk/lokalt1",
+  "guide": null
+ },
+ {
+  "id": "way/480195140",
+  "name": "Motion & Liv",
+  "lat": 56.0862263,
+  "lon": 10.1185733,
+  "kind": "fitness_centre",
+  "edited": "2018-12-28",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": "http://www.motionogliv.dk/",
+  "guide": null
+ },
+ {
+  "id": "way/49777152",
+  "name": "Helligåndskirken",
+  "lat": 56.180229,
+  "lon": 10.167515,
+  "kind": "place_of_worship",
+  "edited": "2022-05-05",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/50159981",
+  "name": "BR",
+  "lat": 56.1825816,
+  "lon": 10.1006317,
+  "kind": "toys",
+  "edited": "2026-03-29",
+  "tags": {},
+  "hours": "Mo-Fr 09:00-20:00; Sa,Su 09:00-18:00",
+  "hoursFrom": "OpenStreetMap",
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/50165999",
+  "name": "Kirppu",
+  "lat": 56.1828634,
+  "lon": 10.0998716,
+  "kind": "second_hand",
+  "edited": "2026-09-06",
+  "tags": {},
+  "hours": "Mo-Fr 09:30-18:00; Sa-Su 10:00-17:00",
+  "hoursFrom": "OpenStreetMap",
+  "website": "https://kirppu.dk/butik/tilst/",
+  "guide": null
+ },
+ {
+  "id": "way/51264500",
+  "name": "Sankt Pauls Kirke",
+  "lat": 56.1460241,
+  "lon": 10.2039313,
+  "kind": "place_of_worship",
+  "edited": "2025-03-20",
+  "tags": {
+   "religion": "christian",
+   "wheelchair": "limited"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/51265309",
+  "name": "Sankt Johannes Kirke",
+  "lat": 56.169121,
+  "lon": 10.210287,
+  "kind": "place_of_worship",
+  "edited": "2025-07-24",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/51337772",
+  "name": "Åbyhøj Kirke",
+  "lat": 56.1551126,
+  "lon": 10.1573614,
+  "kind": "place_of_worship",
+  "edited": "2025-03-29",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/51337776",
+  "name": "Sankt Nikolaj Kirke",
+  "lat": 56.1508592,
+  "lon": 10.2003847,
+  "kind": "place_of_worship",
+  "edited": "2026-04-05",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/51338751",
+  "name": "Vor Frue Kirke",
+  "lat": 56.1515304,
+  "lon": 10.2044034,
+  "kind": "place_of_worship",
+  "edited": "2025-03-29",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/550249887",
+  "name": "Brabrand Ulu Moské",
+  "lat": 56.1670525,
+  "lon": 10.0992916,
+  "kind": "place_of_worship",
+  "edited": "2025-03-29",
+  "tags": {
+   "religion": "muslim"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/603929266",
+  "name": "Mindelund",
+  "lat": 56.185054,
+  "lon": 10.2359046,
+  "kind": "memorial",
+  "edited": "2025-09-27",
+  "tags": {
+   "memorial": "graveyard"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/629478435",
+  "name": "Saralystkirken",
+  "lat": 56.1085411,
+  "lon": 10.187193,
+  "kind": "place_of_worship",
+  "edited": "2025-03-29",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://saralystkirken.dk/",
+  "guide": null
+ },
+ {
+  "id": "way/679995374",
+  "name": "Quang Huong",
+  "lat": 56.1833456,
+  "lon": 10.1228478,
+  "kind": "place_of_worship",
+  "edited": "2025-03-29",
+  "tags": {
+   "religion": "buddhist"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": "http://quanghuong.dk/da/",
+  "guide": null
+ },
+ {
+  "id": "way/714782975",
+  "name": "Kulbroen",
+  "lat": 56.1488115,
+  "lon": 10.2113154,
+  "kind": "ruins",
+  "edited": "2026-02-21",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://www.kulbroen.com/",
+  "guide": null
+ },
+ {
+  "id": "way/79235183",
+  "name": "Marselisborg Slot",
+  "lat": 56.1277938,
+  "lon": 10.2027568,
+  "kind": "castle",
+  "edited": "2025-03-20",
+  "tags": {},
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/87201365",
+  "name": "LM-Huset",
+  "lat": 56.1776385,
+  "lon": 10.1502744,
+  "kind": "place_of_worship",
+  "edited": "2025-05-21",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/87203187",
+  "name": "Hasle Kirke",
+  "lat": 56.169695,
+  "lon": 10.1611802,
+  "kind": "place_of_worship",
+  "edited": "2025-03-29",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://www.haslekirke.dk/",
+  "guide": null
+ },
+ {
+  "id": "way/87412942",
+  "name": "Fredenskirken",
+  "lat": 56.1292263,
+  "lon": 10.1836052,
+  "kind": "place_of_worship",
+  "edited": "2025-06-05",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/87444701",
+  "name": "Skjoldhøj Kirke",
+  "lat": 56.1739825,
+  "lon": 10.122196,
+  "kind": "place_of_worship",
+  "edited": "2016-11-18",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/87670206",
+  "name": "Jehovas Vidners Rigssal",
+  "lat": 56.1752046,
+  "lon": 10.1526441,
+  "kind": "place_of_worship",
+  "edited": "2024-02-11",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://www.jw.org",
+  "guide": null
+ },
+ {
+  "id": "way/87975943",
+  "name": "Brabrand Kirke",
+  "lat": 56.1517845,
+  "lon": 10.1014508,
+  "kind": "place_of_worship",
+  "edited": "2025-03-29",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/88693423",
+  "name": "Aarhus Valgmenighed",
+  "lat": 56.1514834,
+  "lon": 10.1679008,
+  "kind": "place_of_worship",
+  "edited": "2023-08-20",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://aarhusvalgmenighed.dk/",
+  "guide": null
+ },
+ {
+  "id": "way/90024497",
+  "name": "Viby Kirke",
+  "lat": 56.1281987,
+  "lon": 10.1658003,
+  "kind": "place_of_worship",
+  "edited": "2025-03-29",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/90111377",
+  "name": "Gellerup Kirke",
+  "lat": 56.1557741,
+  "lon": 10.1338887,
+  "kind": "place_of_worship",
+  "edited": "2025-03-29",
+  "tags": {
+   "religion": "christian",
+   "wheelchair": "yes"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://www.gellerupkirke.dk/",
+  "guide": null
+ },
+ {
+  "id": "way/90125577",
+  "name": "Tilst Kirke",
+  "lat": 56.1929868,
+  "lon": 10.1113632,
+  "kind": "place_of_worship",
+  "edited": "2025-03-29",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://sogn.dk/tilst/",
+  "guide": null
+ },
+ {
+  "id": "way/903407366",
+  "name": "Marselisborgmonumentet",
+  "lat": 56.129799,
+  "lon": 10.2085155,
+  "kind": "memorial",
+  "edited": "2021-03-11",
+  "tags": {
+   "memorial": "war_memorial"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/90368523",
+  "name": "Langenæs Kirke",
+  "lat": 56.1408664,
+  "lon": 10.1786609,
+  "kind": "place_of_worship",
+  "edited": "2025-03-29",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/90425324",
+  "name": "Jesu Kristi Kirke af Sidste Dages Hellige",
+  "lat": 56.1416013,
+  "lon": 10.1832323,
+  "kind": "place_of_worship",
+  "edited": "2023-11-14",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/953718808",
+  "name": "Den Permanente Badeanstalt",
+  "lat": 56.1765535,
+  "lon": 10.2318531,
+  "kind": "bath",
+  "edited": "2026-05-20",
+  "tags": {},
+  "hours": "Jun 05-Aug 31 Mo-Su,PH 06:00-19:00 open \"Offentlig adgang\" || Sep 01-Jun 04 \"Medlemmer af Vikingeklubben Jomsborg https://www.vinterbadning.dk/\"",
+  "hoursFrom": "OpenStreetMap",
+  "website": null,
+  "guide": null
+ },
+ {
+  "id": "way/98790228",
+  "name": "Gratiakirken",
+  "lat": 56.1949959,
+  "lon": 10.2003251,
+  "kind": "place_of_worship",
+  "edited": "2026-05-10",
+  "tags": {
+   "religion": "christian"
+  },
+  "hours": null,
+  "hoursFrom": null,
+  "website": "https://www.gratiakirken.dk/",
+  "guide": null
+ }
+]

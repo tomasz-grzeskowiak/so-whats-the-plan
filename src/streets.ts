@@ -4,9 +4,9 @@ export type Point = [number, number];
 export type Streets = { n: number[]; e: number[][] };
 export type Way = { metres: number; line: Point[] };
 export const PACE = 80; // metres a minute
-const FAR = 1500; // metres; nobody is sent on a longer walk, so the search stops there
+const FAR = 1500; // metres; the planner never sends anybody on a longer walk, so the search stops there
 
-export function walker(s: Streets) {
+export function walker(s: Streets, far = FAR) {
   const size = s.n.length / 2, next: number[][] = Array.from({ length: size }, () => []);
   s.e.forEach((e, i) => { next[e[0]].push(i); if (e[0] !== e[1]) next[e[1]].push(i); });
   const nearest = ([x, y]: Point) => {
@@ -17,7 +17,7 @@ export function walker(s: Streets) {
   const ends = new Map<string, { at: number; off: number }>(), trees = new Map<number, { far: Map<number, number>; back: Map<number, number> }>();
   const end = (p: Point) => { const k = p.join(); let v = ends.get(k); if (!v) ends.set(k, (v = nearest(p))); return v; };
   /** Everything within a walk from one junction (Dijkstra with a heap). */
-  const tree = (start: number, limit = FAR) => {
+  const tree = (start: number, limit = far) => {
     let t = trees.get(start);
     if (t) return t;
     const far = new Map([[start, 0]]), back = new Map<number, number>(), done = new Set<number>(), heap: [number, number][] = [[0, start]];
@@ -39,7 +39,7 @@ export function walker(s: Streets) {
     trees.set(start, (t = { far, back }));
     return t;
   };
-  const metres = (a: Point, b: Point) => { if (Math.hypot(a[0] - b[0], a[1] - b[1]) > FAR) return Infinity; const p = end(a), q = end(b); return (tree(p.at).far.get(q.at) ?? Infinity) + p.off + q.off; };
+  const metres = (a: Point, b: Point) => { if (Math.hypot(a[0] - b[0], a[1] - b[1]) > far) return Infinity; const p = end(a), q = end(b); return (tree(p.at).far.get(q.at) ?? Infinity) + p.off + q.off; };
   return {
     minutes: (a: Point, b: Point) => Math.max(1, Math.ceil(metres(a, b) / PACE)),
     way(a: Point, b: Point): Way | null {

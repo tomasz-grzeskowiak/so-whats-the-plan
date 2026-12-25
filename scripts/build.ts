@@ -77,6 +77,14 @@ for (const l of all) {
 const KEEP = ["cuisine", "sport", "brand", "brand:wikidata", "indoor_seating", "takeaway", "cafe", "description", "wheelchair", "wikidata"];
 for (const p of places) p.tags = Object.fromEntries(Object.entries(p.tags).filter(([k]) => KEEP.includes(k)));
 await writeFile("data/places.json", JSON.stringify({ downloaded, places }, null, 1));
-console.log({ places: places.length, listings: all.length, matched, added: added.length, withoutPosition: lost.length, withHours: places.filter((p) => p.hours).length,
+// places for the lists on the website, with the few tags that say what they are
+const TAGS = ["sport", "artwork_type", "artist_name", "memorial", "start_date", "description", "description:en", "religion", "wheelchair"];
+const more = (JSON.parse(await readFile("data/raw/more.json", "utf8")).places as Osm[]).filter((p) => !p.tags.end_date && !places.some((q) => q.id === p.id) && p.tags.tourism !== "attraction" && p.tags.amenity !== "bench").map((p) => {
+  const t = p.tags, art = ["sculpture", "statue", "bust", "mural", "street_art", "installation"].find((k) => t.artwork_type?.includes(k));
+  const kind = t.tourism === "artwork" ? art ?? "artwork" : t.amenity === "fountain" ? "fountain" : t.memorial === "statue" || t.memorial === "bust" ? t.memorial : t.historic === "memorial" || t.historic === "monument" ? "memorial" : t.leisure === "fitness_centre" ? "fitness_centre" : t.amenity === "public_bath" ? "bath" : t.amenity === "place_of_worship" ? "place_of_worship" : t.historic === "ship" ? "sight" : t.historic ?? t.shop;
+  return { id: p.id, name: t.name, lat: p.lat, lon: p.lon, kind, edited: p.edited, tags: Object.fromEntries(Object.entries(t).filter(([k]) => TAGS.includes(k))), hours: t.opening_hours ?? null, hoursFrom: t.opening_hours ? "OpenStreetMap" : null, website: t.website ?? t["contact:website"] ?? null, guide: null };
+});
+await writeFile("data/more.json", JSON.stringify(more, null, 1));
+console.log({ more: more.length, places: places.length, listings: all.length, matched, added: added.length, withoutPosition: lost.length, withHours: places.filter((p) => p.hours).length,
   hoursOnlyFromGuide: places.filter((p) => p.hoursFrom === "Wikivoyage").length, guideHoursRead: places.filter((p) => p.guide?.hours).length });
 console.log("Added:", added.join(", "));

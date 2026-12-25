@@ -1,5 +1,6 @@
 // Makes site/data/city.json: the places the planner can use, the map (1 unit = 1 metre) and the streets for walking.
 import { readFile, writeFile } from "node:fs/promises";
+import { kindOf, labelOf, listOf, openAir, stayOf } from "../src/kinds.ts";
 import { joinPlaces } from "../src/places.ts";
 import { MAX_WALK, rate, type Budget, type Occasion, type Place, type Role } from "../src/planner.ts";
 import { walker, type Point, type Streets } from "../src/streets.ts";
@@ -91,14 +92,29 @@ const texts = (await json("data/texts.json")) as Record<string, [string, string]
 const now = new Date(2027, 5, 17, 17), ROLES: Role[] = ["see", "play", "outside", "lunch", "coffee", "dinner", "drink"];
 const useful = (p: Place) => (["date", "friends", "family"] as Occasion[]).some((occasion) => (["low", "medium", "high"] as Budget[]).some((budget) => ROLES.some((role) =>
   (p.hours || p.checked?.hours || role === "outside") && rate(p, role, { occasion, budget, from: now, to: now }) > 1)));
+/** What the website needs to show a place in a list and to plan a visit. */
+const forSite = (p: Place) => {
+  const kind = kindOf(p) ?? "sight", { description: _, "description:en": english, ...tags } = p.tags, said = english; // the other descriptions are in Danish
+  return { ...p, tags, hoursFrom: null, at: toMap(p.lat, p.lon).map(Math.round), text: texts[p.id]?.[0], price: texts[p.id]?.[1], said: said && said.length <= 200 ? said : undefined,
+    list: listOf(kind), label: p.kind === "statue" ? "Statue" : labelOf(kind), stay: stayOf(kind), always: openAir(kind) };
+};
 const LEFT_OUT = new Set(["wikivoyage/Sea swimming course"]); // 500 metres of open water between buoys
-const places = all.filter((p) => !LEFT_OUT.has(p.id) && inside(toMap(p.lat, p.lon)) && useful(p)).map((p) => ({ ...p, hoursFrom: undefined, at: toMap(p.lat, p.lon).map(Math.round), text: texts[p.id]?.[0], price: texts[p.id]?.[1] }));
+const places = all.filter((p) => !LEFT_OUT.has(p.id) && inside(toMap(p.lat, p.lon)) && useful(p)).map(forSite);
 const walk = walking(), wide = (k: string) => /^(primary|secondary|tertiary|trunk)$/.test(k);
 const ways = (test: (k: string) => boolean) => streets.filter((s) => s.wkt.startsWith("LINESTRING") && test(s.kind)).map((s) => lines(s.wkt)[0]).filter((l) => l.some((p) => inside(p))).map((l) => flat(l, 1));
 // minutes on foot from every place to the ones after it; 0 is too far. Counted here, so that a phone does not have to.
 const w = walker(walk), minutes = places.map((a, i) => places.slice(i + 1).map((b) => { const m = w.minutes(a.at as Point, b.at as Point); return m <= MAX_WALK ? m : 0; }));
-const data = { size: SIZE, places, minutes, streets: walk, map: {
+// everything else that is in a list; the same place twice (from the map and from the guide) counts once
+const same = (a: Place, b: Place) => a.name.toLowerCase().replace(/\W/g, "") === b.name.toLowerCase().replace(/\W/g, "") && Math.hypot(...toMap(a.lat, a.lon).map((v, i) => v - toMap(b.lat, b.lon)[i])) < 150;
+// rooms inside a house, garden beds inside a museum or the botanical garden, and a cinema under its old name
+const NOT_ALONE = /^(Lille Sal|Store Sal|Symfonisk Sal|Rytmisk Sal|Frk\. Wahlstrøms have|Købmandsgårdens .*|Skolelærerens have|Præsteenkens have|Klatreplanter|Surbundsbedene|Staudehaven|Temahaverne|Stenpartiet|Danske Plantesamfund|Steno Museets lægeurtehave|Frederiksbjerg|CinemaxX)$/;
+const others: Place[] = [];
+for (const p of [...all, ...((await json("data/more.json")) as Place[])].sort((a, b) => Number(Boolean(b.hours)) - Number(Boolean(a.hours))))
+  if (inside(toMap(p.lat, p.lon)) && kindOf(p) && !NOT_ALONE.test(p.name) && !places.some((q) => q.id === p.id || same(p, q)) && !others.some((q) => same(p, q))) others.push(p);
+// the planner chooses from the first ones only
+const data = { size: SIZE, planned: places.length, places: [...places, ...others.map(forSite)], minutes, streets: walk, map: {
   sea: sea(), water: areas(water), green: areas(green, 1.5), buildings: buildings.flatMap((b) => [...b.wkt.matchAll(/\(\((?:[^()]|\)\s*,\s*\((?!\())+\)\)/g)].map((m) => [height(b), ...(areas([{ ...b, wkt: `POLYGON${m[0]}` }])[0] ?? []).map((r, i) => turn(r, i > 0))]).filter((x) => x.length > 1)),
   river: water.filter((w) => w.kind === "river" && w.wkt.startsWith("LINESTRING")).flatMap((w) => lines(w.wkt)).map((l) => flat(l)), wide: ways(wide) } };
 await writeFile("site/data/city.json", JSON.stringify(data));
-console.log({ places: places.length, withText: places.filter((p) => p.text).length, junctions: walk.n.length / 2, streets: walk.e.length, buildings: data.map.buildings.length, realHeight: buildings.filter((b) => parseFloat(b.height ?? "") || parseFloat(b.levels ?? "")).length });
+const lists: Record<string, number> = {}; for (const p of data.places) lists[p.list] = (lists[p.list] ?? 0) + 1;
+console.log({ places: places.length, all: data.places.length, lists, withHours: data.places.filter((p) => p.always || p.hours || p.checked?.hours).length, withWebsite: data.places.filter((p) => p.website).length, withText: places.filter((p) => p.text).length, junctions: walk.n.length / 2, streets: walk.e.length, buildings: data.map.buildings.length, realHeight: buildings.filter((b) => parseFloat(b.height ?? "") || parseFloat(b.levels ?? "")).length });

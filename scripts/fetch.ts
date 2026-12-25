@@ -17,6 +17,12 @@ const KINDS: Record<string, string[]> = {
   natural: ["beach"],
   place: ["square"],
 };
+// Places for the lists on the website. The planner does not choose them by itself, so they are kept apart.
+const MORE: Record<string, string[]> = {
+  tourism: ["artwork"], historic: ["memorial", "monument", "castle", "ruins", "city_gate", "ship"],
+  amenity: ["fountain", "place_of_worship", "public_bath"], leisure: ["fitness_centre"],
+  shop: ["books", "second_hand", "music", "antiques", "gift", "chocolate", "toys", "games", "art", "coffee", "tea"],
+};
 
 const PREFIXES = `PREFIX k: <https://www.openstreetmap.org/wiki/Key:>
 PREFIX geo: <http://www.opengis.net/ont/geosparql#>
@@ -41,9 +47,9 @@ SELECT ?s ?p ?o ?point WHERE {
   return (await r.json()).results.bindings as Record<"s" | "p" | "o" | "point", { value: string }>[];
 }
 
-async function osm() {
+async function osm(kinds: Record<string, string[]>, file: string) {
   const places = new Map<string, { id: string; lat: number; lon: number; edited?: string; tags: Record<string, string> }>();
-  const parts = await Promise.all(Object.entries(KINDS).map(([k, v]) => osmKey(k, v)));
+  const parts = await Promise.all(Object.entries(kinds).map(([k, v]) => osmKey(k, v)));
   for (const b of parts.flat()) {
     const id = b.s.value.replace("https://www.openstreetmap.org/", "");
     let place = places.get(id);
@@ -56,8 +62,8 @@ async function osm() {
     else if (b.p.value.endsWith("/meta/timestamp")) place.edited = b.o.value.slice(0, 10);
   }
   const list = [...places.values()].sort((a, b) => a.id.localeCompare(b.id));
-  await writeFile("data/raw/osm.json", JSON.stringify({ downloaded: new Date().toISOString().slice(0, 10), places: list }, null, 1));
-  console.log(`OpenStreetMap: ${list.length} places`);
+  await writeFile(file, JSON.stringify({ downloaded: new Date().toISOString().slice(0, 10), places: list }, null, 1));
+  console.log(`${file}: ${list.length} places`);
 }
 
 async function wikivoyage() {
@@ -69,4 +75,5 @@ async function wikivoyage() {
   console.log(`Wikivoyage: ${j.parse.wikitext.length} characters, revision ${j.parse.revid}`);
 }
 
-await Promise.all([osm(), wikivoyage()]);
+const only = process.argv[2]; // "more" downloads just the places for the lists
+await Promise.all([osm(MORE, "data/raw/more.json"), ...(only === "more" ? [] : [osm(KINDS, "data/raw/osm.json"), wikivoyage()])]);
