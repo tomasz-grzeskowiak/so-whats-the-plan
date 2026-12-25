@@ -6,7 +6,9 @@ The website draws its own map of the city and moves the light and the shadows wi
 
 ![The same outing at 17:00, 19:45 and 21:15 in June, and another one after dark in December](docs/light.jpg)
 
-**The plan** picks the stops for you. **All places** has everything else: 1,219 places on the map and in nine lists, from museums, restaurants and bars to statues, parks, gyms and second-hand shops. Pick up to eight of them, and the website puts them in the best order for the opening hours and the walks, says what does not fit, and can fill the free time. Every place has a link to Google Maps, and to its own website when the map knows it.
+**The plan** picks the stops for you. **All places** has everything else: 1,219 places on the map and in nine lists, from museums, restaurants and bars to statues, parks, gyms and second-hand shops. Pick up to eight of them, and the website puts them in the best order for the opening hours and the walks, says what does not fit, and can fill the free time. Every place has a link to Google Maps, and to its own website when the map knows it. Places that the Wikivoyage guide recommends are marked "Guide pick".
+
+A plan can be sent by text message, e-mail, WhatsApp or Facebook, or with any app on the phone. The link holds the whole plan, so the other person sees the same stops.
 
 ![All restaurants and bars on the map after dark](docs/places.jpg)
 
@@ -50,7 +52,7 @@ The AI assistant that helped to write the program also judged the plans, so this
 2. **Facts.** A language model (qwen3:8b, run locally) reads each of the 173 descriptions once: can you sit down, what kind of food, is it good for a date or for children. The planner itself never calls a model.
 3. **Checked hours.** The hours of 54 places were looked up on their own websites. `data/checked.json` keeps the page and the date.
 4. **Plan.** The program tries sequences such as "museum, dinner, drink" and keeps the best one that fits the time, the budget, the opening hours and walks of at most 15 minutes.
-5. **Website.** Everything runs in the browser: there is no server and no account, and the page sends nothing anywhere. One file holds the places in the city centre, the map, the streets and the walking times between places.
+5. **Website.** Everything runs in the browser: there is no server and no account, and the page sends nothing anywhere until you open a link or share a plan. A link shared on Facebook carries the plan after `?p=` instead of `#`, so GitHub Pages sees it; it holds only the day, the hours and the places. One file holds the places in the city centre, the map, the streets and the walking times between places.
 6. **Your own picks.** The planner above chooses from 362 places with known hours that suit an outing. For picked places the program tries every order, and waits for an opening or a meal time when that is better. The length of a visit is a usual length for that kind of place, not a fact.
 7. **Light.** The height and direction of the sun are calculated for the chosen minute. Every house throws its own shadow. OpenStreetMap knows the height of about 1,800 of the 6,000 houses; the others are drawn four floors high, sheds lower.
 

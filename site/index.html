@@ -6,10 +6,16 @@
 <title>So, What's the Plan? An outing in Aarhus, stop by stop</title>
 <meta name="description" content="Say when you are free and who you are with, or pick places from the lists. Get a plan for Aarhus: open when you get there and close enough to walk.">
 <meta name="theme-color" content="#e6ecf0">
+<meta property="og:type" content="website">
+<meta property="og:title" content="So, What's the Plan? An outing in Aarhus">
+<meta property="og:description" content="A plan for an outing in Aarhus, stop by stop: open when you get there and close enough to walk.">
+<meta property="og:image" content="https://tomasz-grzeskowiak.github.io/so-whats-the-plan/share.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="./style.css">
 </head>
-<body>
+<body data-view="places">
 <main>
   <section class="stage" aria-label="Map">
     <canvas id="map"></canvas>
@@ -17,11 +23,11 @@
     <header>
       <h1>So, What's the Plan?</h1>
       <form id="ask">
-        <select id="who" aria-label="Who is coming"><option value="date">With a date</option><option value="friends">With friends</option><option value="family">With the kids</option></select>
-        <input id="day" type="date" aria-label="Day" required>
-        <select id="from" aria-label="Start"></select>
-        <select id="to" aria-label="End"></select>
-        <select id="budget" aria-label="Budget"><option value="low">Cheap</option><option value="medium">Mid-price</option><option value="high">Fancy</option></select>
+        <label class="f f-who"><span>Who is coming</span><select id="who"><option value="date">With a date</option><option value="friends">With friends</option><option value="family">With the kids</option></select></label>
+        <label class="f f-day"><span>Day</span><input id="day" type="date" required></label>
+        <label class="f f-from"><span>From</span><select id="from"></select></label>
+        <label class="f f-to"><span>To</span><select id="to"></select></label>
+        <label class="f f-budget"><span>Budget</span><select id="budget"><option value="low">Cheap</option><option value="medium">Mid-price</option><option value="high">Fancy</option></select></label>
       </form>
     </header>
     <div class="zoom" role="group" aria-label="Map size"><button id="in" type="button" aria-label="Zoom in">+</button><button id="out" type="button" aria-label="Zoom out">−</button><button id="all" type="button" aria-label="Show everything">⤢</button></div>
@@ -29,10 +35,11 @@
     <div class="sun"><b id="clock"></b><span id="where"></span></div>
     <div class="time"><input id="hour" type="range" aria-label="Time of the outing" disabled></div>
   </section>
-  <nav class="views" aria-label="What to show"><button id="v-plan" type="button" aria-pressed="true">The plan</button><button id="v-places" type="button" aria-pressed="false">All places</button></nav>
-  <div class="bar"><p id="say" role="status">Making a plan…</p><div id="do"><button id="fill" type="button" hidden>Fill the free time</button><button id="again" type="button">Another plan</button><button id="share" type="button">Share</button></div></div>
-  <ol id="list"></ol>
-  <section id="places" hidden aria-label="All places">
+  <nav class="views" aria-label="What to show"><button id="v-places" type="button" aria-pressed="true">All places</button><button id="v-plan" type="button" aria-pressed="false">The plan</button></nav>
+  <div class="bar" hidden><p id="say" role="status">Making a plan…</p><div id="do"><button id="fill" type="button" hidden>Fill the free time</button><button id="again" type="button">Another plan</button><button id="share" type="button" aria-expanded="false" aria-controls="ways">Share the plan</button></div></div>
+  <div id="ways" role="group" aria-label="Share the plan" hidden></div>
+  <ol id="list" hidden></ol>
+  <section id="places" aria-label="All places">
     <div class="sieve"><div id="lists" role="group" aria-label="Lists"></div>
       <div class="find"><input id="word" type="search" placeholder="Search, for example pizza or statue" aria-label="Search the places"><label><input id="open" type="checkbox"> Open during the outing</label></div></div>
     <p id="count" role="status"></p>

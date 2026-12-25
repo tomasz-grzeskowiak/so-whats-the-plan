@@ -19,6 +19,8 @@ export function what(p: Spot) {
 export const words = (p: Spot) => p.text ?? /^.{30,170}?[.!](?= |$)/.exec(p.guide?.text ?? "")?.[0] ?? p.said ?? "";
 export const price = (p: Spot) => p.price ?? (p.guide?.price ?? "").split(/[.;]/)[0].slice(0, 90);
 
+/** A small mark for the places that the Wikivoyage guide to Aarhus recommends. */
+export const tip = (p: Spot) => (p.guide ? ' <span class="tip">Guide pick</span>' : "");
 /** The place's own website when there is one, and always Google Maps. Art has no name there, so it gets its position. */
 export function links(p: Spot) {
   const query = p.list === "art" ? `${p.lat.toFixed(6)},${p.lon.toFixed(6)}` : `${p.name}, Aarhus`;
