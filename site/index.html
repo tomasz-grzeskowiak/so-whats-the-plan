@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>So, What's the Plan? An outing in Aarhus, stop by stop</title>
-<meta name="description" content="Say when you are free and who you are with. Get two to four places in Aarhus, open when you get there and close enough to walk.">
+<meta name="description" content="Say when you are free and who you are with, or pick places from the lists. Get a plan for Aarhus: open when you get there and close enough to walk.">
 <meta name="theme-color" content="#e6ecf0">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="./style.css">
 </head>
 <body>
 <main>
-  <section class="stage" aria-label="The plan on a map">
+  <section class="stage" aria-label="Map">
     <canvas id="map"></canvas>
     <svg id="over" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
     <header>
@@ -24,12 +24,23 @@
         <select id="budget" aria-label="Budget"><option value="low">Cheap</option><option value="medium">Mid-price</option><option value="high">Fancy</option></select>
       </form>
     </header>
+    <div class="zoom" role="group" aria-label="Map size"><button id="in" type="button" aria-label="Zoom in">+</button><button id="out" type="button" aria-label="Zoom out">−</button><button id="all" type="button" aria-label="Show everything">⤢</button></div>
+    <div id="card" hidden></div>
     <div class="sun"><b id="clock"></b><span id="where"></span></div>
     <div class="time"><input id="hour" type="range" aria-label="Time of the outing" disabled></div>
   </section>
-  <div class="bar"><p id="say" role="status">Making a plan…</p><button id="again" type="button">Another plan</button><button id="share" type="button">Share</button></div>
+  <nav class="views" aria-label="What to show"><button id="v-plan" type="button" aria-pressed="true">The plan</button><button id="v-places" type="button" aria-pressed="false">All places</button></nav>
+  <div class="bar"><p id="say" role="status">Making a plan…</p><div id="do"><button id="fill" type="button" hidden>Fill the free time</button><button id="again" type="button">Another plan</button><button id="share" type="button">Share</button></div></div>
   <ol id="list"></ol>
+  <section id="places" hidden aria-label="All places">
+    <div class="sieve"><div id="lists" role="group" aria-label="Lists"></div>
+      <div class="find"><input id="word" type="search" placeholder="Search, for example pizza or statue" aria-label="Search the places"><label><input id="open" type="checkbox"> Open during the outing</label></div></div>
+    <p id="count" role="status"></p>
+    <ul id="rows"></ul>
+    <button id="more" type="button">Show more</button>
+  </section>
 </main>
+<aside id="tray" aria-label="Your picks" hidden></aside>
 <footer>
   <p>Aarhus is the first city. Hours marked as checked were read on each place's own website; the others come from the map or the guide, so look before you go. Hours can change on holidays.</p>
   <p>Shadows follow the real sun over Aarhus. Where the map does not know how high a house is, it is drawn four floors high, and very long shadows are cut short.</p>
