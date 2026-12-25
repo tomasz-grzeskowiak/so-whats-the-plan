@@ -9,7 +9,7 @@ import { fromHash, toHash, type Shared } from "../src/share.ts";
 import { walker, type Point, type Streets, type Way } from "../src/streets.ts";
 import { sunAt } from "../src/sun.ts";
 import { painter, track, type City } from "./light.ts";
-import { clock, colourOf, hoursText, links, price, safe, source, two, what, words, type Spot } from "./spot.ts";
+import { clock, colourOf, hoursText, links, price, safe, source, tip, two, what, words, type Spot } from "./spot.ts";
 
 type Data = { size: Point; planned: number; places: Spot[]; minutes: number[][]; streets: Streets; map: City };
 const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
@@ -33,7 +33,7 @@ const anyWalk = (a: Place, b: Place) => {
 const LONGEST = 8 * 60 * MIN;
 let request: Request, stops: Stop[] = [], ways: (Way | null)[] = [], shown = new Set<string>(), tried: Set<string>[] = [];
 let picks: Spot[] = [], mine: Mine | null = null; // the picked places, and the plan made of them when that is the plan on the screen
-let view: "plan" | "places" = "plan";
+let view: "plan" | "places" = "places";
 
 // ---- the form
 
@@ -41,7 +41,7 @@ const option = (h: number, text: string) => `<option value="${h}">${text} ${two(
 function fillHours(start: number, long: number) {
   from.innerHTML = Array.from({ length: 12 }, (_, i) => option(i + 9, "")).join("");
   from.value = String(start);
-  to.innerHTML = Array.from({ length: 9 }, (_, i) => start + 2 + i).filter((h) => h <= 25).map((h) => option(h, "to")).join("");
+  to.innerHTML = Array.from({ length: 9 }, (_, i) => start + 2 + i).filter((h) => h <= 25).map((h) => option(h, "")).join("");
   to.value = String(Math.min(start + long, 25));
 }
 function showRequest(r: Request) {
@@ -82,6 +82,7 @@ function show(next: Stop[], keep?: number) {
   if (keep === undefined) tried = stops.map((s) => new Set([s.place.id]));
   stops.forEach((s) => shown.add(s.place.id));
   history.replaceState(null, "", `#${toHash(request, stops, mine ? picks.map((p) => p.id) : undefined)}`);
+  if (!sharing.hidden) drawWays();
   hour.disabled = !stops.length; hour.min = "0"; hour.max = String((+request.to - +request.from) / MIN); hour.step = "5";
   hour.style.setProperty("--track", track(request.from, request.to));
   hour.value = String(keep === undefined ? 0 : (+stops[keep].from - +request.from) / MIN);
@@ -177,10 +178,32 @@ $("fill").addEventListener("click", () => {
   const before = picks.length; picks = fillFree(picks, planned, request, isOpen, anyWalk) as Spot[]; planPicks(request);
   if (picks.length === before) say("Nothing good is open and near enough for the time that is left.");
 });
-$("share").addEventListener("click", async (e) => {
-  const b = e.currentTarget as HTMLButtonElement;
-  try { await navigator.clipboard.writeText(location.href); b.textContent = "Link copied"; } catch { say("The link to this plan is in the address bar. Copy it from there."); return; }
-  setTimeout(() => (b.textContent = "Share"), 1800);
+// ---- sharing: the plan in a few words and its link, by message, e-mail, WhatsApp or Facebook
+
+const sharing = $("ways"), phone = matchMedia("(pointer: coarse)").matches;
+function shareText() {
+  const d = request.from.toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long" });
+  return stops.length ? `So, what's the plan? ${d} in Aarhus: ${stops.map((s) => `${clock(s.from)} ${s.place.name}`).join(", ")}.` : "So, what's the plan? An outing in Aarhus.";
+}
+function drawWays() {
+  const e = encodeURIComponent, url = location.href, both = `${shareText()}\n${url}`;
+  // Facebook does not keep the part after #, so its link carries the plan as ?p=
+  const fb = `${location.origin}${location.pathname}?p=${e(location.hash.slice(1))}`;
+  sharing.innerHTML = ("share" in navigator ? '<button type="button" id="send">Send with an app</button>' : "") + '<button type="button" id="copy">Copy the link</button>'
+    + (phone ? `<a href="sms:?&body=${e(both)}">Text message</a>` : "") + `<a href="mailto:?subject=${e("So, what's the plan?")}&body=${e(both)}">E-mail</a>`
+    + `<a href="https://wa.me/?text=${e(both)}" target="_blank" rel="noopener">WhatsApp</a><a href="https://www.facebook.com/sharer/sharer.php?u=${e(fb)}" target="_blank" rel="noopener">Facebook</a>`;
+}
+$("share").addEventListener("click", (e) => {
+  sharing.hidden = !sharing.hidden; (e.currentTarget as HTMLElement).setAttribute("aria-expanded", String(!sharing.hidden));
+  if (!sharing.hidden) { drawWays(); sharing.querySelector<HTMLElement>("button,a")?.focus(); }
+});
+sharing.addEventListener("click", async (e) => {
+  const b = (e.target as HTMLElement).closest("button"); if (!b) return;
+  if (b.id === "send") navigator.share({ title: "So, what's the plan?", text: shareText(), url: location.href }).catch(() => {});
+  if (b.id === "copy") {
+    try { await navigator.clipboard.writeText(location.href); b.textContent = "Link copied ✓"; } catch { say("The link to this plan is in the address bar. Copy it from there."); return; }
+    setTimeout(() => (b.textContent = "Copy the link"), 1800);
+  }
 });
 let waiting = 0;
 hour.addEventListener("input", () => { cancelAnimationFrame(waiting); waiting = requestAnimationFrame(light); });
@@ -254,14 +277,14 @@ function drawPlaces() {
   $("lists").innerHTML = `<button type="button" data-l="" aria-pressed="${!lists.size}">Everything</button>` + LISTS.map((l) => `<button type="button" data-l="${l.id}" aria-pressed="${lists.has(l.id)}"><i style="background:${l.colour}"></i>${safe(l.name)}</button>`).join("");
   const hidden = $<HTMLInputElement>("open").checked ? unknown : 0, also = hidden ? ` The hours of ${hidden} more are not known.` : "";
   $("count").textContent = (found.length ? `${found.length} ${found.length === 1 ? "place" : "places"}, all on the map. Tap one to see where it is.` : "No place fits. Try another word or another list.") + also;
-  $("rows").innerHTML = found.slice(0, rows).map((p) => `<li data-id="${safe(p.id)}"><i style="background:${colourOf(p)}"></i><div><h3><button type="button" class="name">${safe(p.name)}</button></h3><p class="what">${safe(what(p))}</p>${words(p) ? `<p>${safe(words(p))}</p>` : ""}
+  $("rows").innerHTML = found.slice(0, rows).map((p) => `<li data-id="${safe(p.id)}"><i style="background:${colourOf(p)}"></i><div><h3><button type="button" class="name">${safe(p.name)}</button></h3><p class="what">${safe(what(p))}${tip(p)}</p>${words(p) ? `<p>${safe(words(p))}</p>` : ""}
     <p class="hours">${hoursText(p, onDay(p, request.from))}</p><p class="links">${links(p)}</p></div>${button(p)}</li>`).join("");
   $("more").hidden = found.length <= rows;
   drawCard(); drawTray(); drawMap();
 }
 function drawCard() {
   const p = view === "places" ? chosen : null, card = $("card"); card.hidden = !p; document.body.classList.toggle("carded", Boolean(p)); if (!p) return;
-  card.innerHTML = `<button type="button" class="shut" aria-label="Close">×</button><h3>${safe(p.name)}</h3><p class="what">${safe(what(p))}. ${hoursText(p, onDay(p, request.from))}.</p>${words(p) ? `<p>${safe(words(p))}</p>` : ""}<div><span class="links">${links(p)}</span>${button(p)}</div>`;
+  card.innerHTML = `<button type="button" class="shut" aria-label="Close">×</button><h3>${safe(p.name)}</h3><p class="what">${safe(what(p))}. ${hoursText(p, onDay(p, request.from))}.${tip(p)}</p>${words(p) ? `<p>${safe(words(p))}</p>` : ""}<div><span class="links">${links(p)}</span>${button(p)}</div>`;
 }
 function choose(p: Spot | null, goThere = false) {
   chosen = p; drawCard();
@@ -282,11 +305,12 @@ function pick(p: Spot) {
 let trayText = "";
 const trayNote = (text: string) => { trayText = text; drawTray(); trayText = ""; };
 function drawTray() {
-  const tray = $("tray"); tray.hidden = view === "plan" || !picks.length; document.body.classList.toggle("trayed", !tray.hidden); if (tray.hidden) return;
+  const tray = $("tray"); tray.hidden = view === "plan"; document.body.classList.toggle("trayed", !tray.hidden); if (tray.hidden) return;
+  if (!picks.length) { tray.innerHTML = `<p role="status"><b>No picks yet.</b> ${trayText ? safe(trayText) : "Add places, or let us choose."}</p><button type="button" id="auto">Plan it for me</button>`; return; }
   tray.innerHTML = `<p role="status"><b>${picks.length} ${picks.length === 1 ? "pick" : "picks"}</b> ${trayText ? safe(trayText) : `<span>${safe(picks.map((p) => p.name).join(", "))}</span>`}</p><button type="button" id="clear">Clear</button><button type="button" id="make">${mine ? "See my plan" : "Make my plan"}</button>`;
 }
 function setView(next: typeof view) {
-  view = next; document.body.dataset.view = view; chosen = null;
+  view = next; document.body.dataset.view = view; chosen = null; sharing.hidden = true; $("share").setAttribute("aria-expanded", "false");
   $("v-plan").setAttribute("aria-pressed", String(view === "plan")); $("v-places").setAttribute("aria-pressed", String(view === "places"));
   list.hidden = view === "places"; document.querySelector<HTMLElement>(".bar")!.hidden = view === "places"; $("places").hidden = view === "plan";
   frame(view === "places"); if (view === "places") drawPlaces(); else { drawCard(); drawTray(); drawMap(); }
@@ -309,6 +333,7 @@ $("card").addEventListener("click", (e) => { const el = e.target as HTMLElement;
 $("tray").addEventListener("click", (e) => {
   const id = (e.target as HTMLElement).id;
   if (id === "clear") { picks = []; if (mine) plan(request); drawPlaces(); }
+  if (id === "auto") { if (mine) plan(request); setView("plan"); document.querySelector(".stage")!.scrollIntoView({ block: "start" }); $("v-plan").focus({ preventScroll: true }); }
   if (id === "make") { if (!mine) planPicks(request); setView("plan"); document.querySelector(".stage")!.scrollIntoView({ block: "start" }); $("v-plan").focus({ preventScroll: true }); }
 });
 addEventListener("hashchange", () => open(fromHash(location.hash)));
@@ -331,4 +356,10 @@ function open(link: Shared | null) {
   }
   plan(r);
 }
-open(fromHash(location.hash));
+// a link from Facebook has the plan after ?p= instead of #
+const fromFacebook = new URLSearchParams(location.search).get("p");
+if (fromFacebook) history.replaceState(null, "", `${location.pathname}#${fromFacebook}`);
+const first = fromHash(location.hash);
+open(first);
+// a shared plan opens as the plan; otherwise the website starts with all places
+setView(first?.stops.length || first?.mine?.length ? "plan" : "places");
