@@ -82,7 +82,7 @@ Twelve new situations, written down before the program saw them, in the week of 
 | 22, 23 | fail | "Mainly a takeout bakery", and the guide says the coffee is not worth it |
 | 24 | fail | Children, a low budget, and a tea room where a pot costs kr 95 |
 
-The plans were judged once, by the AI assistant that also wrote the program, so the count is not independent.
+The plans were judged once, by the AI assistant that also supported the coding, so the count is not independent.
 
 ## What else was measured
 
@@ -136,7 +136,7 @@ Twelve new situations, in the week of 19 to 25 April 2027. The same rules and th
 
 So the limit is met, with nothing to spare. Somebody who followed the plans would have had a good time in 8 of 12.
 
-- **The judge is not independent.** The AI assistant that wrote the program also judged the plans, once.
+- **The judge is not independent.** The AI assistant that supported the coding also judged the plans, once.
 - **Plan 33 was a mistake in the program.** The list of changes above says that the price counts for cafés too. The price was read, but it was used only for lunch and dinner. This was corrected after the round, with a test. The result above is from before the correction.
 - **What places are like is no longer the main problem.** No plan failed because of seats, two similar meals or a place that does not suit a date.
 - **Hours against websites.** For 11 of the 22 places the website showed hours that could be read. All visits fit, except the two above.
@@ -185,7 +185,7 @@ Twelve new situations, in the week of 14 to 20 June 2027. The same rules and the
 
 The limit is met again, this time with the stricter rule about real hours. In round 3 only 8 plans would have passed that rule.
 
-- **The judge is still not independent.** The AI assistant that wrote the program judged the plans, once.
+- **The judge is still not independent.** The AI assistant that supported the coding judged the plans, once.
 - **Hours.** 44 of 46 visits fit the hours on the places' own websites. The other two, an Indian restaurant and a café, could not be confirmed: one website did not answer, the other shows no hours.
 - **Repeats.** 46 stops, 23 different places. The roof terrace is still in 5 of 12 plans.
 

@@ -38,7 +38,7 @@ Every round had twelve new situations, written down before the program saw them,
 | 3 | A language model read the descriptions | 10 of 12, but only 8 with the real opening hours |
 | 4 | Hours checked on the places' own websites | 10 of 12, with a stricter rule |
 
-The AI assistant that helped to write the program also judged the plans, so this is not an independent test. All plans, verdicts and mistakes are in [TRIAL.md](TRIAL.md).
+The AI assistant that supported the coding also judged the plans, so this is not an independent test. All plans, verdicts and mistakes are in [TRIAL.md](TRIAL.md).
 
 **What I learned:**
 
@@ -88,4 +88,6 @@ npm run check     # types
 - Descriptions from [Wikivoyage](https://en.wikivoyage.org/wiki/Aarhus), CC BY-SA 4.0. The files in `data/` contain parts of both, so these licences apply to them.
 - The code is under the [MIT License](LICENSE). It uses [opening_hours.js](https://github.com/opening-hours/opening_hours.js) (LGPL-3.0), and the font [Schibsted Grotesk](https://github.com/schibsted/schibsted-grotesk) (SIL Open Font License).
 
-Built with AI-assisted development.
+## Credits
+
+**Author: Tomasz Grześkowiak** · [Portfolio](https://tomasz-grzeskowiak.github.io/) ([this project in my portfolio](https://tomasz-grzeskowiak.github.io/#/project/so-whats-the-plan)) · [LinkedIn](https://www.linkedin.com/in/tomasz-grzeskowiak)<br>Concept, design and code, with AI support in coding.

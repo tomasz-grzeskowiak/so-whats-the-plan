@@ -18,7 +18,7 @@ The model also copies the words it based the answer on. A program checks that th
 
 - **Sample:** 50 of 173 descriptions, drawn at random, answered before the model ran. Where two answers are fair, both count.
 - **Seats:** nine descriptions that talk about takeaway or seating, because this is where the plans failed.
-- The answers were written by the AI assistant that builds the project, not by an independent person.
+- The answers were written by the AI assistant that supports the coding, not by an independent person.
 
 **Limits, all needed:**
 
