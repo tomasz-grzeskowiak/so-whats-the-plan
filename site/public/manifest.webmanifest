@@ -1,0 +1,18 @@
+{
+  "id": "/so-whats-the-plan/",
+  "name": "So, What's the Plan?",
+  "short_name": "The Plan",
+  "description": "A plan for an outing in Aarhus, stop by stop: open when you get there and close enough to walk.",
+  "lang": "en",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#e6ecf0",
+  "theme_color": "#e6ecf0",
+  "categories": ["travel", "lifestyle"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-full-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

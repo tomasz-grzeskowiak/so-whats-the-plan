@@ -55,6 +55,7 @@ The AI assistant that supported the coding also judged the plans, so this is not
 5. **Website.** Everything runs in the browser: there is no server and no account, and the page sends nothing anywhere until you open a link or share a plan. A link shared on Facebook carries the plan after `?p=` instead of `#`, so GitHub Pages sees it; it holds only the day, the hours and the places. One file holds the places in the city centre, the map, the streets and the walking times between places.
 6. **Your own picks.** The planner above chooses from 362 places with known hours that suit an outing. For picked places the program tries every order, and waits for an opening or a meal time when that is better. The length of a visit is a usual length for that kind of place, not a fact.
 7. **Light.** The height and direction of the sun are calculated for the chosen minute. Every house throws its own shadow. OpenStreetMap knows the height of about 1,800 of the 6,000 houses; the others are drawn four floors high, sheds lower.
+8. **On the phone.** The website can be installed from the browser menu ("Add to Home screen") and then opens like an app. After the first visit it also works without the internet: the map, all places and new plans. Only the links to other websites need a connection.
 
 ## Run it
 

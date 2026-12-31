@@ -363,3 +363,6 @@ const first = fromHash(location.hash);
 open(first);
 // a shared plan opens as the plan; otherwise the website starts with all places
 setView(first?.stops.length || first?.mine?.length ? "plan" : "places");
+
+// ---- on the device: the finished website keeps itself, so it opens without the internet
+if (import.meta.env.PROD && "serviceWorker" in navigator) navigator.serviceWorker.register("./sw.js").catch(() => {});
